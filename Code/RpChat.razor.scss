@@ -1,0 +1,144 @@
+RpChat {
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	pointer-events: none;
+	z-index: 60;
+	font-family: Inter, Roboto, sans-serif;
+}
+
+RpChat.open {
+	pointer-events: all;
+}
+
+.chat-container {
+	position: absolute;
+	left: 28px;
+	bottom: 108px;
+	width: 440px;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.messages {
+	display: flex;
+	flex-direction: column;
+	gap: 3px;
+	max-height: 240px;
+	overflow: hidden;
+	justify-content: flex-end;
+}
+
+.msg {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 5px;
+	padding: 4px 8px;
+	background-color: rgba( 11, 13, 12, 0.78 );
+	border-left: 2px solid rgba( 230, 235, 224, 0.28 );
+	font-size: 12px;
+	line-height: 1.35;
+}
+
+.prefix {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 10px;
+	font-weight: 700;
+	letter-spacing: 0.6px;
+	color: #b8c9a9;
+}
+
+.author {
+	font-weight: 700;
+	color: #f0f4ec;
+}
+
+.text {
+	color: rgba( 235, 240, 230, 0.92 );
+}
+
+.suffix {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 11px;
+	font-weight: 700;
+	color: rgba( 200, 214, 185, 0.75 );
+}
+
+/* Варианты RP-каналов */
+.msg.whisper {
+	border-left-color: rgba( 180, 190, 180, 0.35 );
+	opacity: 0.85;
+}
+.msg.whisper .text { color: rgba( 205, 212, 200, 0.78 ); }
+
+.msg.yell {
+	border-left-color: #d99b52;
+}
+.msg.yell .prefix { color: #d99b52; }
+
+.msg.me {
+	border-left-color: #b8c9a9;
+}
+.msg.me .author,
+.msg.me .text { color: #cfe0be; }
+
+.msg.do {
+	border-left-color: #8ca8b8;
+}
+.msg.do .text { color: #c4d8e3; }
+
+.msg.try-ok { border-left-color: #7eb87a; }
+.msg.try-ok .suffix { color: #7eb87a; }
+
+.msg.try-fail { border-left-color: #c24d42; }
+.msg.try-fail .suffix { color: #d46a60; }
+
+.msg.roll { border-left-color: #c9b97a; }
+.msg.roll .prefix { color: #c9b97a; }
+
+.msg.radio {
+	border-left-color: #6ea89c;
+	background-color: rgba( 12, 18, 17, 0.86 );
+}
+.msg.radio .prefix { color: #7fc4b6; }
+
+.msg.ooc {
+	border-left-color: rgba( 160, 165, 160, 0.4 );
+	opacity: 0.75;
+}
+.msg.ooc .prefix { color: rgba( 190, 195, 190, 0.7 ); }
+
+.msg.sys { border-left-color: #c24d42; }
+.msg.sys .prefix { color: #d46a60; }
+
+/* Поле ввода */
+.input-bar {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 8px;
+	padding: 6px 10px;
+	background-color: rgba( 11, 13, 12, 0.92 );
+	border: 1px solid rgba( 230, 235, 224, 0.28 );
+	border-left: 2px solid #b8c9a9;
+}
+
+.input-prompt {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 13px;
+	font-weight: 700;
+	color: #b8c9a9;
+}
+
+.chat-input {
+	flex-grow: 1;
+	font-family: Inter, Roboto, sans-serif;
+	font-size: 12px;
+	color: #f0f4ec;
+	background-color: transparent;
+}

@@ -1,0 +1,2615 @@
+{
+  "__guid": "809a32aa-9ba0-4b77-8409-6dd6ccf73552",
+  "GameObjects": [
+    {
+      "__guid": "26ecb433-abbb-4cd8-9f71-8da48e5a11f9",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Sun",
+      "Position": "0,0,0",
+      "Rotation": "-0.0729314983,0.482239604,0.130543306,0.863182724",
+      "Scale": "1,1,1",
+      "Tags": "light_directional,light",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.DirectionalLight",
+          "__guid": "9fa41d2e-5015-49b9-b05a-cb8f34ec1a6e",
+          "__enabled": true,
+          "Flags": 0,
+          "__version": 1,
+          "AnimationCurve": [
+            {
+              "x": 0,
+              "y": 0,
+              "in": 0,
+              "out": 0,
+              "mode": "Mirrored"
+            },
+            {
+              "x": 0.5,
+              "y": 1,
+              "in": 0,
+              "out": 0,
+              "mode": "Mirrored"
+            },
+            {
+              "x": 1,
+              "y": 0,
+              "in": 0,
+              "out": 0,
+              "mode": "Mirrored"
+            }
+          ],
+          "AnimationDuration": 2,
+          "AnimationEnabled": false,
+          "AnimationGradient": {
+            "blend": "Linear",
+            "color": [
+              {
+                "t": 0.5,
+                "c": "1,1,1,1"
+              }
+            ],
+            "alpha": []
+          },
+          "AnimationPattern": "Flicker",
+          "AnimationSpeed": 1,
+          "AnimationTimeOffset": 0,
+          "BakeLightIndex": -1,
+          "ContactShadows": true,
+          "Contribution": "Diffuse, Specular, Transmissive",
+          "FogMode": "Enabled",
+          "FogStrength": 1,
+          "IncludeStaticShadowCasters": false,
+          "Intensity": 1,
+          "LightColor": "0.94419,0.97767,1,1",
+          "MixedShadows": false,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "ShadowBias": 0,
+          "ShadowCascadeCount": 4,
+          "ShadowCascadeSplitRatio": 0.91,
+          "ShadowHardness": 0,
+          "Shadows": true,
+          "SkyColor": "0.2532,0.32006,0.35349,1",
+          "Temperature": 6500,
+          "Visualizer": {}
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "7bd10c5b-c039-4490-9dd9-b6e22500839f",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "2D Skybox",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "skybox",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.SkyBox2D",
+          "__guid": "c7a42114-3f8f-4ecb-8e85-aa498c752f7f",
+          "__enabled": true,
+          "Flags": 0,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "SkyIndirectLighting": true,
+          "SkyMaterial": {
+            "Id": "e05fd285-6edd-4c7b-9b31-8a41a0265c3e",
+            "Path": "materials/skybox/skybox_day_01.vmat"
+          },
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "Sandbox.EnvmapProbe",
+          "__guid": "264b6f9e-0154-4e57-b8cb-cf7c836bcfdd",
+          "__enabled": true,
+          "Flags": 0,
+          "__version": 1,
+          "BakedTexture": null,
+          "Bounds": {
+            "Mins": "-512,-512,-512",
+            "Maxs": "512,512,512"
+          },
+          "DelayBetweenUpdates": 0.1,
+          "Feathering": 0.02,
+          "FrameInterval": 5,
+          "MaxDistance": 512,
+          "Mode": "CustomTexture",
+          "MultiBounce": false,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Priority": 0,
+          "Projection": "Sphere",
+          "RenderExcludeTags": "",
+          "Resolution": "Small",
+          "Texture": "textures/cubemaps/default2.vtex",
+          "TintColor": "1,1,1,1",
+          "UpdateStrategy": "OnEnabled",
+          "ZFar": 4096,
+          "ZNear": 16
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "bc5ff25b-42c2-4364-9d05-8184ca44908e",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Camera",
+      "Position": "-267.451996,-379.653015,297.790314",
+      "Rotation": "-0.144858196,0.286023915,0.427963108,0.845017076",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.CameraComponent",
+          "__guid": "c0227215-5b35-4183-8283-f26f265887e4",
+          "__enabled": true,
+          "Flags": 0,
+          "BackgroundColor": "0.33333,0.46275,0.52157,1",
+          "ClearFlags": "All",
+          "DisableAntiAliasing": false,
+          "EnablePostProcessing": true,
+          "FieldOfView": 60,
+          "FovAxis": "Horizontal",
+          "IsMainCamera": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Orthographic": false,
+          "OrthographicHeight": 1204,
+          "PostProcessAnchor": null,
+          "Priority": 1,
+          "RenderExcludeTags": "",
+          "RenderTags": "",
+          "RenderTexture": null,
+          "TargetEye": "None",
+          "Viewport": "0,0,1,1",
+          "ZFar": 10000,
+          "ZNear": 10
+        },
+        {
+          "__type": "Sandbox.Bloom",
+          "__guid": "b81a44ba-17af-4e1d-9e65-c1399824945a",
+          "__enabled": true,
+          "Flags": 0,
+          "__version": 1,
+          "Mode": "Additive",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Strength": 0.5,
+          "Threshold": 1.25,
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "Sandbox.Tonemapping",
+          "__guid": "ed7d9e54-20a1-4054-a4b9-5e06aa51805b",
+          "__enabled": true,
+          "Flags": 0,
+          "__version": 3,
+          "AutoExposureEnabled": true,
+          "ExposureCompensation": 0,
+          "ExposureMethod": "RGB",
+          "MaximumExposure": 2,
+          "MinimumExposure": 1,
+          "Mode": "HableFilmic",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Rate": 1
+        },
+        {
+          "__type": "Sandbox.Sharpen",
+          "__guid": "cdce7741-a59f-471f-9c1c-8bfe6d6fc346",
+          "__enabled": true,
+          "Flags": 0,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Scale": 0.2,
+          "TexelSize": 1
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "9e3f4476-e483-4846-8d3e-32cb49134b39",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Network Manager",
+      "Position": "0,0,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "GameNetworkManager",
+          "__guid": "cca0f9e5-9263-49ab-b33d-7f7b51f5b236",
+          "__enabled": true,
+          "Flags": 0,
+          "StartServer": true,
+          "LobbyName": "Project Quasar",
+          "MaxPlayers": 32,
+          "Privacy": "Public",
+          "PlayerPrefab": "prefabs/player.prefab",
+          "SpawnPoints": [],
+          "SpawnClearRadius": 48
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "29ac8af5-a3f0-4706-8db3-aba86ed90e18",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Spawn Point",
+      "Position": "0,0,4",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.SpawnPoint",
+          "__guid": "6b8468a5-6dbb-4886-beaa-7943f0b5ba3b",
+          "__enabled": true,
+          "Flags": 0
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "0a5e7826-29b8-4f96-b7bc-d4d67a672185",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Floor",
+      "Position": "600,0,-10",
+      "Rotation": "0,0,0,1",
+      "Scale": "72,60,0.4",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "013fdb60-8668-4544-8085-55cddbf774c6",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.36,0.37,0.35,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "893430b7-b52c-4845-9006-8774b21608f9",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "a76a4dcc-abc8-4547-bb30-efab778f022e",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label СТУПЕНИ (автошаг ≤ 19)",
+      "Position": "200,-600,60",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "22943a29-d065-444e-9e1e-e468a08b8755",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "СТУПЕНИ (автошаг ≤ 19)",
+          "Offset": "0,0,0",
+          "Size": 16,
+          "MaxDistance": 1400
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "603d05d0-3a60-4ae5-8e1e-6f27cec1a2f4",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Step 8",
+      "Position": "250,-600,4",
+      "Rotation": "0,0,0,1",
+      "Scale": "1.28,1.92,0.16",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "496daff9-474b-4003-a4b7-8e3eb116f769",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.55,0.68,0.5,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "e4f4b30e-4c19-42b9-b291-dec25466a576",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "08f3fa7f-0486-4dbf-9ede-db73d6f0ed7c",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label Step 8",
+      "Position": "250,-600,26",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "6d6e4e8c-9241-464e-a710-b508a8f41b65",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "8",
+          "Offset": "0,0,0",
+          "Size": 14,
+          "MaxDistance": 900
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "3336c801-2b7c-419d-8a79-89e0457f324b",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Step 16",
+      "Position": "400,-600,8",
+      "Rotation": "0,0,0,1",
+      "Scale": "1.28,1.92,0.32",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "1a1c4196-42a9-4f6d-9186-4a46b449cab7",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.55,0.68,0.5,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "27d7ce5e-8318-412c-bf70-f8f018ddd270",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "d1dfc714-cc97-454f-aae6-94afbe7d365f",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label Step 16",
+      "Position": "400,-600,34",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "e47f1465-1950-451b-93da-4445b6277ef8",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "16",
+          "Offset": "0,0,0",
+          "Size": 14,
+          "MaxDistance": 900
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "139ec1f3-71b8-4ccc-b3f1-2d77f4682cc1",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Step 19",
+      "Position": "550,-600,9.5",
+      "Rotation": "0,0,0,1",
+      "Scale": "1.28,1.92,0.38",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "5e408883-8bc6-4375-ac7a-0c668dd808b2",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.55,0.68,0.5,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "b3c38847-53b7-4bff-94d9-eb4114bac370",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "2b11b4e0-5080-4792-8714-5cc320a3244d",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label Step 19",
+      "Position": "550,-600,37",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "17760fd3-20bd-462f-b456-0df11917c845",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "19",
+          "Offset": "0,0,0",
+          "Size": 14,
+          "MaxDistance": 900
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "29d39c9f-83ac-48af-b2b3-9385865f8bd5",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Step 24",
+      "Position": "700,-600,12",
+      "Rotation": "0,0,0,1",
+      "Scale": "1.28,1.92,0.48",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "7c79d694-d47f-4206-91c6-5e745b62cef7",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.75,0.45,0.4,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "a0d491e9-7147-4855-81e4-8179729924b1",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "d8bfe109-ea8a-4a98-bdf7-2d39f44ba5a0",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label Step 24",
+      "Position": "700,-600,42",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "110dba35-2040-4d25-a0ef-f2cb6ef5455a",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "24",
+          "Offset": "0,0,0",
+          "Size": 14,
+          "MaxDistance": 900
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "3cfd15b3-dd56-49e0-9e58-ff19c636b6e7",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label ВОЛЬТ (тонкие, ≤ 46)",
+      "Position": "200,-400,80",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "63826580-1f4d-40fd-96ac-1a69432b2bff",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "ВОЛЬТ (тонкие, ≤ 46)",
+          "Offset": "0,0,0",
+          "Size": 16,
+          "MaxDistance": 1400
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "c02c8912-2dde-4b20-9921-f8dd56058b6c",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Vault 24",
+      "Position": "300,-400,12",
+      "Rotation": "0,0,0,1",
+      "Scale": "0.48,2.56,0.48",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "2b2f130a-65e8-4412-9025-2d50e0c8ceeb",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.5,0.6,0.72,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "1641dd06-6326-45de-a779-5a57d251001a",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "0dfcfaab-82ae-471a-bdc7-1d4c20c6421a",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label Vault 24",
+      "Position": "300,-400,42",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "12334827-4500-441e-9223-d3993c6712d7",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "вольт 24",
+          "Offset": "0,0,0",
+          "Size": 14,
+          "MaxDistance": 900
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "9ef95c5c-df1a-4dcb-b03e-a4fbcc5cce91",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Vault 36",
+      "Position": "500,-400,18",
+      "Rotation": "0,0,0,1",
+      "Scale": "0.48,2.56,0.72",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "f38a1282-3b7f-43e4-b429-822aaac6e18e",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.5,0.6,0.72,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "afd6365e-247a-459c-a138-77009ffa416f",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "e7439a60-7380-4c75-b340-9e4d997f6ea2",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label Vault 36",
+      "Position": "500,-400,54",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "b96f4236-5d1f-4218-85d4-4b7eb4b49406",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "вольт 36",
+          "Offset": "0,0,0",
+          "Size": 14,
+          "MaxDistance": 900
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "9db679ff-886e-4c9c-be66-e8b4fd39aa11",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Vault 46",
+      "Position": "700,-400,23",
+      "Rotation": "0,0,0,1",
+      "Scale": "0.48,2.56,0.92",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "3cfc1b40-d2e5-4257-a6fc-25024375fed9",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.5,0.6,0.72,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "a06c64d7-b050-42a0-96bd-400bc2b89ec0",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "d71b4d3b-d412-421e-8062-91cff75280e9",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label Vault 46",
+      "Position": "700,-400,64",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "7bd05b6a-505f-4ad4-ae59-50069818aace",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "вольт 46",
+          "Offset": "0,0,0",
+          "Size": 14,
+          "MaxDistance": 900
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "1c4fd131-24fe-4ca1-b83c-ec6f239fa4c8",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label ПЕРЕЛАЗКА (уступы ≤ 80)",
+      "Position": "200,-200,120",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "e028b2cd-5ae9-4714-a7c6-c14310b84420",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "ПЕРЕЛАЗКА (уступы ≤ 80)",
+          "Offset": "0,0,0",
+          "Size": 16,
+          "MaxDistance": 1400
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "4d1db765-92b6-4772-9394-717d812658da",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Mantle 56",
+      "Position": "320,-200,28",
+      "Rotation": "0,0,0,1",
+      "Scale": "1.92,2.56,1.12",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "e41c6447-934f-4d85-84f1-8145c29e39d3",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.72,0.66,0.52,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "3db28e95-4bd8-4254-ab47-285f09ea9ae3",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "f887a257-63e6-44bf-9c8c-87f5583db7d5",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label Mantle 56",
+      "Position": "320,-200,74",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "ca2ba46a-c5d3-4e4b-a9f1-fa92abde6a64",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "уступ 56",
+          "Offset": "0,0,0",
+          "Size": 14,
+          "MaxDistance": 900
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "6c352e50-4d35-4605-a030-aff04507b071",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Mantle 72",
+      "Position": "540,-200,36",
+      "Rotation": "0,0,0,1",
+      "Scale": "1.92,2.56,1.44",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "e1247655-391e-48e0-afff-73bf17da26e6",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.72,0.66,0.52,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "03d1211c-fcb1-4c02-a21d-c5121ca6dbc0",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "dc2863e0-01a9-48e5-9fe9-93ed93a2338a",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label Mantle 72",
+      "Position": "540,-200,90",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "0cea6d23-90e9-4c9a-a1bf-87c0ef1ad37b",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "уступ 72",
+          "Offset": "0,0,0",
+          "Size": 14,
+          "MaxDistance": 900
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "3f729641-85f3-4c13-918a-879c39d5eaaf",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Mantle 80",
+      "Position": "760,-200,40",
+      "Rotation": "0,0,0,1",
+      "Scale": "1.92,2.56,1.6",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "64909446-6909-4884-871a-c27989f34a69",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.72,0.66,0.52,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "559ee071-15c5-4a56-9e6d-09bfa57b8246",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "6f00ce8f-7b2a-4ad3-a9f9-839cb9bf02f4",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label Mantle 80",
+      "Position": "760,-200,98",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "30bd0f9e-5a94-48a7-b37e-ecf71f02d1bd",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "уступ 80",
+          "Offset": "0,0,0",
+          "Size": 14,
+          "MaxDistance": 900
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "f8b8d49d-5b13-46e3-83a1-3753cff0fb39",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Mantle 96",
+      "Position": "980,-200,48",
+      "Rotation": "0,0,0,1",
+      "Scale": "1.92,2.56,1.92",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "7efe3b5d-f2e6-422b-b7b4-385e887d5167",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.75,0.45,0.4,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "a37b2ec5-0a97-43b7-98e0-4250164f32f0",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "99b68496-e4ca-4419-8f22-0ee56330c13d",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label Mantle 96",
+      "Position": "980,-200,114",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "c30af550-9f81-40c6-8984-04e1f926979b",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "96 (нельзя)",
+          "Offset": "0,0,0",
+          "Size": 14,
+          "MaxDistance": 900
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "bc6c8188-c7a2-4e14-8e10-eb63d3be3bc9",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label КОРИДОР 2000 (бег, такт. спринт, слайд, рыбка)",
+      "Position": "200,0,140",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "56942f87-6d0f-4cd4-b2c2-938057c87af1",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "КОРИДОР 2000 (бег, такт. спринт, слайд, рыбка)",
+          "Offset": "0,0,0",
+          "Size": 16,
+          "MaxDistance": 1400
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "343355d2-ed20-4c41-9adb-2a09e752db4c",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Corridor L",
+      "Position": "1200,96,48",
+      "Rotation": "0,0,0,1",
+      "Scale": "40,0.32,1.92",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "dc0f5bdd-527c-4c6d-b287-6ee9cf4de743",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.55,0.57,0.53,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "5b20ebc5-da39-4d3a-956d-db24a182250b",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "4a8c6df4-76f6-42ea-b08b-99fe73eafee0",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Corridor R",
+      "Position": "1200,-96,48",
+      "Rotation": "0,0,0,1",
+      "Scale": "40,0.32,1.92",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "67a38622-a7d9-4193-81a0-010c614d704b",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.55,0.57,0.53,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "eb16d62b-7409-4d51-a78c-69843fd96d1a",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "d076fe62-77b4-461e-b507-f853981ef3c4",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label 500",
+      "Position": "700,0,110",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "3b921616-252c-42d4-b056-db2c88cbd156",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "500",
+          "Offset": "0,0,0",
+          "Size": 16,
+          "MaxDistance": 1400
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "267ed227-d4b8-4005-93a7-f361b7f592ae",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label 1000",
+      "Position": "1200,0,110",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "a0d8b33b-ebd7-4079-9012-9758216f5ff3",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "1000",
+          "Offset": "0,0,0",
+          "Size": 16,
+          "MaxDistance": 1400
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "2fcc8455-ca92-43f5-b166-57b801572d30",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label 1500",
+      "Position": "1700,0,110",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "d7c5affc-322a-482b-8d6b-f2e9072cb5a7",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "1500",
+          "Offset": "0,0,0",
+          "Size": 16,
+          "MaxDistance": 1400
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "853cd965-5cef-43ee-bd45-efd3e601c557",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label 2000",
+      "Position": "2200,0,110",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "d82ca99c-55f9-4114-b6da-f62be8c5273d",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "2000",
+          "Offset": "0,0,0",
+          "Size": 16,
+          "MaxDistance": 1400
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "62b3b6d5-671e-4825-8599-a6552116224a",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label ЩЕЛИ: присед (40) и лёжа (24)",
+      "Position": "200,300,120",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "fd8e471a-ffa4-43ff-a5ca-54d6c6e873d5",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "ЩЕЛИ: присед (40) и лёжа (24)",
+          "Offset": "0,0,0",
+          "Size": 16,
+          "MaxDistance": 1400
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "613df990-a4ef-448c-8f6d-ebe069d5b978",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Crouch L",
+      "Position": "400,356,28",
+      "Rotation": "0,0,0,1",
+      "Scale": "5.12,0.32,1.12",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "b29f73a6-7888-4754-bc28-1dcac6c1ede5",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.55,0.57,0.53,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "9eeeb4de-942d-4a85-b3aa-0dd1ce4dd853",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "617ee675-ebdc-42c0-8bf0-df2752ed89a0",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Crouch R",
+      "Position": "400,244,28",
+      "Rotation": "0,0,0,1",
+      "Scale": "5.12,0.32,1.12",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "79290959-1777-4bf7-8428-b5ca881f01ce",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.55,0.57,0.53,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "390b7cab-e8ba-46d1-9fed-6ead709b567f",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "e65bc456-f23e-40e0-b71a-3f5aab03d19d",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Crouch Roof",
+      "Position": "400,300,48",
+      "Rotation": "0,0,0,1",
+      "Scale": "5.12,2.56,0.32",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "5484a9fb-3764-43ad-985d-b85cc006d9d2",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.75,0.45,0.4,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "ca791b6c-7b8b-4104-971d-5e05bad26c20",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "a508672e-6f7d-4845-b0ee-e58ca57414d7",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label Crouch Roof",
+      "Position": "400,300,74",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "16dfa8dc-0759-4b39-89ba-e49bb43781a5",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "Crouch: потолок 40",
+          "Offset": "0,0,0",
+          "Size": 14,
+          "MaxDistance": 900
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "bef30aab-6b08-44ef-ae85-9b64737c439e",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Prone L",
+      "Position": "800,356,20",
+      "Rotation": "0,0,0,1",
+      "Scale": "5.12,0.32,0.8",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "ab3aafae-8cd8-4cc6-bdb0-ff9e09bc78e8",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.55,0.57,0.53,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "4a32a567-6ecd-46a4-93e5-52deb326e39f",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "5a50aea8-0495-4a38-ae19-9044bf0463ea",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Prone R",
+      "Position": "800,244,20",
+      "Rotation": "0,0,0,1",
+      "Scale": "5.12,0.32,0.8",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "42dbfaa7-670f-4e94-8000-f611158c08b4",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.55,0.57,0.53,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "fe1fe721-6e32-4b06-9db1-1cc5ec95e3bb",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "203f04ae-82cf-45d0-a22d-9ee9684d5fcf",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Prone Roof",
+      "Position": "800,300,32",
+      "Rotation": "0,0,0,1",
+      "Scale": "5.12,2.56,0.32",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "fb27aa5b-577c-41ac-83da-cb592ba6d281",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.75,0.45,0.4,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "e01a8085-2379-4c26-a4c3-83571f2ecadf",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "b54490d8-c698-4567-af39-a032f62decf0",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label Prone Roof",
+      "Position": "800,300,58",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "e1846ec1-58ca-4085-91a1-3956910c557a",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "Prone: потолок 24",
+          "Offset": "0,0,0",
+          "Size": 14,
+          "MaxDistance": 900
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "7ebcd1e1-166b-4369-b5f7-93e806c6d023",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label СКЛОНЫ 20° / 30° / 45°",
+      "Position": "200,550,120",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "660638ea-cf6f-42c2-badb-248fae6b8c1d",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "СКЛОНЫ 20° / 30° / 45°",
+          "Offset": "0,0,0",
+          "Size": 16,
+          "MaxDistance": 1400
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "169a72ac-9532-4999-a920-5488138f66c6",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Ramp 20",
+      "Position": "350,550,43.7786",
+      "Rotation": "0,-0.1736,0,0.9848",
+      "Scale": "5.12,2.56,0.32",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "098531de-b9a2-4fbf-8230-6759313762fd",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.55,0.68,0.5,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "6392d14c-e710-41b5-bccf-85b036922f80",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "ecabe92a-0807-4542-8510-97f234afe55f",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label Ramp 20",
+      "Position": "350,550,69.7786",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "b52f3534-5991-407e-889d-9bf1a6e87921",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "20°",
+          "Offset": "0,0,0",
+          "Size": 14,
+          "MaxDistance": 900
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "75a61a73-b2a1-4c0c-8284-c1ea785e75ce",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Ramp 30",
+      "Position": "680,550,64",
+      "Rotation": "0,-0.2588,0,0.9659",
+      "Scale": "5.12,2.56,0.32",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "e21282d3-181b-4b46-839b-0c03088d9f8a",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.55,0.68,0.5,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "60e7d80b-3dac-45f6-86d3-13cc2d3066c6",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "c212203f-5301-42c5-ac7f-e95af4c38287",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label Ramp 30",
+      "Position": "680,550,90",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "a4ad3698-3186-4e4f-a385-ebeb535c40e6",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "30°",
+          "Offset": "0,0,0",
+          "Size": 14,
+          "MaxDistance": 900
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "37fa5fef-3531-4385-a506-d8af403ae4cf",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Ramp 45",
+      "Position": "1010,550,90.5097",
+      "Rotation": "0,-0.3827,0,0.9239",
+      "Scale": "5.12,2.56,0.32",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "298d0457-eaeb-4630-b251-72990255fbbe",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.55,0.68,0.5,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "2fe88ac3-2b8b-4b6b-b41a-0ccf6f55829a",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "f9063fe5-7138-4f5c-9393-c893e2c9fcb6",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label Ramp 45",
+      "Position": "1010,550,116.5097",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "75d2baf6-946f-4dad-a531-c8866645af2e",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "45°",
+          "Offset": "0,0,0",
+          "Size": 14,
+          "MaxDistance": 900
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "f1230296-12ca-43b4-b7ad-b79b4729da14",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label УГОЛ ДЛЯ НАКЛОНОВ Q/E, укрытия 40 / 64",
+      "Position": "200,820,140",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "ee342d20-762f-4432-ab67-d7797134c844",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "УГОЛ ДЛЯ НАКЛОНОВ Q/E, укрытия 40 / 64",
+          "Offset": "0,0,0",
+          "Size": 16,
+          "MaxDistance": 1400
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "57100ead-bf7b-4233-925c-ac5150a0fcdf",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Lean Wall A",
+      "Position": "400,820,64",
+      "Rotation": "0,0,0,1",
+      "Scale": "0.32,5.12,2.56",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "52c6b6aa-23e5-44ff-97a4-757e605c0041",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.55,0.57,0.53,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "fbff10dc-8303-4e72-a454-9cd167ba97e5",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "2eb5cd91-b25a-4113-90e4-ff4c31385aae",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Lean Wall B",
+      "Position": "528,940,64",
+      "Rotation": "0,0,0,1",
+      "Scale": "5.12,0.32,2.56",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "70d6f271-01c8-4069-ae38-65d6cd678439",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.55,0.57,0.53,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "88389ccd-7086-4d4c-8905-288a7df091d6",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "a98e2f53-18da-40f2-943c-d92b966e22e1",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Cover 40",
+      "Position": "700,820,20",
+      "Rotation": "0,0,0,1",
+      "Scale": "0.64,2.56,0.8",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "5c5aece7-12ef-484c-94fc-265f02edcfc3",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.72,0.66,0.52,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "4602df8a-82ec-4387-bab2-bba7f9ae41b2",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "31a2f4ed-246d-4a0c-b60e-424083f0eeb4",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label Cover 40",
+      "Position": "700,820,58",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "b8e2efc6-42d6-443b-8747-2f0bb8086f8e",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "укрытие 40 (присед)",
+          "Offset": "0,0,0",
+          "Size": 14,
+          "MaxDistance": 900
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "4109d38b-0c57-4ac0-a5b1-b6127aee6f20",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Cover 64",
+      "Position": "900,820,32",
+      "Rotation": "0,0,0,1",
+      "Scale": "0.64,2.56,1.28",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "940ab303-630b-4372-adf4-8ac2bbacd5c1",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.72,0.66,0.52,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "17cbc0d2-b823-421e-9dd6-28f71ed4200d",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "464c9bfc-164b-4376-8a0c-2733d3dabf46",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label Cover 64",
+      "Position": "900,820,82",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "1182e28e-be3a-4d55-8688-e9dd3e18fc2f",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "укрытие 64 (стоя)",
+          "Offset": "0,0,0",
+          "Size": 14,
+          "MaxDistance": 900
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "8cdfa607-5a52-401e-abbd-2305ae59e3dd",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label ПАДЕНИЕ: 128 / 256",
+      "Position": "200,-850,300",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "f4815db9-5aee-4369-bf36-4b308906718b",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "ПАДЕНИЕ: 128 / 256",
+          "Offset": "0,0,0",
+          "Size": 16,
+          "MaxDistance": 1400
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "b782e6b5-3f6c-4b99-a1af-2df419e31b9f",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Drop 128",
+      "Position": "400,-850,64",
+      "Rotation": "0,0,0,1",
+      "Scale": "2.56,2.56,2.56",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "2b8ceecb-6881-499a-a5c4-365ff97ccf82",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.5,0.6,0.72,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "fc6ea6c2-eeb4-4996-a722-a88a9c62a865",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "171697e2-5f63-484c-a154-f1e2e2ecaafd",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label Drop 128",
+      "Position": "400,-850,146",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "336dbc7e-9d24-4cf1-80bb-764fd40010f4",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "128",
+          "Offset": "0,0,0",
+          "Size": 14,
+          "MaxDistance": 900
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "7bef6cb7-41e7-4ad6-8e66-fd7e31dcc1c0",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Drop 256",
+      "Position": "592,-850,128",
+      "Rotation": "0,0,0,1",
+      "Scale": "2.56,2.56,5.12",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "a2331fd5-0300-4dda-add6-bb408849f968",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.75,0.45,0.4,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "32b32f01-86ce-4197-bab2-6ccaf523c18e",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "d25e4c09-5759-4bb3-9a09-873350d89680",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label Drop 256",
+      "Position": "592,-850,274",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "76b736e1-aca8-42df-985d-ad2e1cd68f06",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "256",
+          "Offset": "0,0,0",
+          "Size": 14,
+          "MaxDistance": 900
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "5eb19f63-e7bb-4b02-8175-9bdacb1cef23",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Drop Stair 64",
+      "Position": "300,-850,32",
+      "Rotation": "0,0,0,1",
+      "Scale": "1.44,2.56,1.28",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "69c709cb-91e4-40f9-8e28-a37780af80ec",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.72,0.66,0.52,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "5ea1b66a-5c14-4721-94ef-399c7592e6e5",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "e1c3336c-9cb8-41dc-801b-a95934c78eab",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label Drop Stair 64",
+      "Position": "300,-850,82",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "a93c1c49-2994-47af-b223-28e6b1378df9",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "подъём 64",
+          "Offset": "0,0,0",
+          "Size": 14,
+          "MaxDistance": 900
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "ea72a35d-be53-44f5-9492-af55bb644379",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Drop Stair 192",
+      "Position": "496,-850,96",
+      "Rotation": "0,0,0,1",
+      "Scale": "1.28,1.28,3.84",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "c9097059-c73a-41c5-8ac8-b69434dd0dfd",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.72,0.66,0.52,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "7c5a218d-0be0-48f8-9612-93d9d8268654",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "21a4726b-29d7-499d-8c78-13fdff4783f8",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label Drop Stair 192",
+      "Position": "496,-850,210",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "c86bb5e6-6f34-4a96-bb47-edb166d1f082",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "192 (подъём с 128)",
+          "Offset": "0,0,0",
+          "Size": 14,
+          "MaxDistance": 900
+        }
+      ],
+      "Children": []
+    }
+  ],
+  "SceneProperties": {
+    "NetworkInterpolation": true,
+    "PhysicsMode": "Physics3D",
+    "TimeScale": 1,
+    "WantsSystemScene": true,
+    "Metadata": {
+      "Title": "test_range"
+    },
+    "NavMesh": {
+      "Enabled": false,
+      "IncludeStaticBodies": true,
+      "IncludeKeyframedBodies": true,
+      "EditorAutoUpdate": true,
+      "AgentHeight": 64,
+      "AgentRadius": 16,
+      "AgentStepSize": 18,
+      "AgentMaxSlope": 40,
+      "GenerateLinks": false,
+      "AgentMaxDrop": 192,
+      "AgentMaxJumpDistance": 250,
+      "AgentMaxJumpHeight": 80,
+      "ExcludedBodies": "",
+      "IncludedBodies": "",
+      "DeferGeneration": false,
+      "CustomBounds": false
+    },
+    "GameObjectSystems": {
+      "Sandbox.SelectionSetsSystem": {
+        "Data": {
+          "SelectionSets": []
+        }
+      }
+    }
+  },
+  "ResourceVersion": 3,
+  "Title": "test_range",
+  "Description": "Полигон с эталонными размерами для настройки передвижения",
+  "__references": [],
+  "__version": 3
+}

@@ -1,0 +1,24 @@
+{
+  "files.associations": {
+    "*.shader": "slang",
+    "*.hlsl": "slang"
+  },
+  "slang.additionalSearchPaths": [
+    "F:\\launch\\Steam\\steamapps\\common\\sbox\\core\\shaders",
+    "F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\citizen\\Assets\\shaders",
+    "F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\content\\Assets\\shaders",
+    "F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\flatgrass\\Assets\\shaders",
+    "F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\menu\\Assets\\shaders",
+    "F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\sandbox\\Assets\\shaders",
+    "F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\tools\\Assets\\shaders",
+    "F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\ActionGraph\\Assets\\shaders",
+    "F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\AnimGraph\\Assets\\shaders",
+    "F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\DooEditor\\Assets\\shaders",
+    "F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\Hammer\\Assets\\shaders",
+    "F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\MovieMaker\\Assets\\shaders",
+    "F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\ShaderGraph\\Assets\\shaders",
+    "F:\\project_quasar\\Assets\\shaders"
+  ],
+  "slang.predefinedMacros": [],
+  "slang.workspaceFlavor": "vfx"
+}

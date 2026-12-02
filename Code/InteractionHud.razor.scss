@@ -1,0 +1,242 @@
+InteractionHud {
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	pointer-events: none;
+	z-index: 50;
+}
+
+.prompt {
+	position: absolute;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 10px;
+	transform: translate( -16px, -50% );
+	transition: transform 0.08s ease-out;
+}
+
+.prompt.pulse {
+	transform: translate( -16px, -50% ) scale( 0.96 );
+}
+
+.reticle-dot {
+	width: 6px;
+	height: 6px;
+	background-color: #e6ebe0;
+	border: 1px solid #0d0f0d;
+	flex-shrink: 0;
+}
+
+.card {
+	display: flex;
+	flex-direction: column;
+	min-width: 190px;
+	background-color: rgba( 11, 13, 12, 0.9 );
+	border: 1px solid rgba( 230, 235, 224, 0.2 );
+	border-left: 2px solid #c8d6b9;
+	transition: border-color 0.12s ease-out;
+}
+
+.card-header {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	align-items: center;
+	padding: 4px 10px;
+	background-color: rgba( 230, 235, 224, 0.05 );
+	border-bottom: 1px solid rgba( 230, 235, 224, 0.1 );
+	gap: 12px;
+}
+
+.obj-name {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 10px;
+	font-weight: 700;
+	letter-spacing: 1.4px;
+	color: rgba( 200, 214, 185, 0.85 );
+}
+
+.scroll-hint {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 10px;
+	color: rgba( 230, 235, 224, 0.45 );
+}
+
+.actions-list {
+	display: flex;
+	flex-direction: column;
+	padding: 4px;
+	gap: 3px;
+}
+
+.action-row {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 9px;
+	padding: 4px 8px 4px 4px;
+	opacity: 0.48;
+	transition: opacity 0.1s ease-out, background-color 0.1s ease-out;
+}
+
+.action-row.selected {
+	opacity: 1;
+	background-color: rgba( 200, 214, 185, 0.1 );
+}
+
+.keycap {
+	width: 28px;
+	height: 28px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	background-color: rgba( 230, 235, 224, 0.06 );
+	border: 1px solid rgba( 230, 235, 224, 0.25 );
+	flex-shrink: 0;
+	transition: background-color 0.1s ease-out, border-color 0.1s ease-out;
+}
+
+.action-row.selected .keycap {
+	border-color: rgba( 230, 235, 224, 0.7 );
+	background-color: rgba( 230, 235, 224, 0.12 );
+}
+
+.key-text {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 15px;
+	font-weight: 700;
+	color: #f2f5ee;
+	line-height: 1;
+}
+
+.tag-text {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 8px;
+	font-weight: 700;
+	color: rgba( 230, 235, 224, 0.65 );
+}
+
+.hold-badge {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 6px;
+	font-weight: 700;
+	color: #c8d6b9;
+	margin-top: 1px;
+}
+
+.info {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 2px;
+}
+
+.title {
+	font-family: Inter, Roboto, sans-serif;
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 1px;
+	color: #f2f5ee;
+	white-space: nowrap;
+}
+
+.subtitle {
+	font-family: Inter, Roboto, sans-serif;
+	font-size: 10px;
+	color: rgba( 220, 226, 215, 0.65 );
+	white-space: nowrap;
+}
+
+.progress-track {
+	width: 120px;
+	height: 3px;
+	background-color: rgba( 255, 255, 255, 0.15 );
+	margin-top: 3px;
+}
+
+.progress-fill {
+	height: 100%;
+	background-color: #c8d6b9;
+}
+
+/* Удержание */
+.prompt.holding .action-row.selected .keycap {
+	background-color: #c8d6b9;
+	border-color: #c8d6b9;
+}
+
+.prompt.holding .action-row.selected .key-text {
+	color: #0d0f0d;
+}
+
+/* Заблокировано */
+.prompt.locked .card {
+	border-left-color: #a8443a;
+}
+
+.action-row.row-locked.selected .keycap {
+	border-color: rgba( 168, 68, 58, 0.7 );
+}
+
+.action-row.row-locked.selected .subtitle {
+	color: #d46a60;
+}
+
+/* HUD когда тащишь предмет */
+.carry-hud {
+	position: absolute;
+	left: 50%;
+	bottom: 52px;
+	transform: translateX( -50% );
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 6px;
+	padding: 8px 14px;
+	background-color: rgba( 11, 13, 12, 0.88 );
+	border: 1px solid rgba( 230, 235, 224, 0.2 );
+	border-bottom: 2px solid #c8d6b9;
+}
+
+.carry-name {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 1.5px;
+	color: #c8d6b9;
+}
+
+.carry-hints {
+	display: flex;
+	flex-direction: row;
+	gap: 14px;
+}
+
+.hint-chip {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 6px;
+}
+
+.mini-key {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 11px;
+	font-weight: 700;
+	color: #f2f5ee;
+	padding: 2px 6px;
+	background-color: rgba( 230, 235, 224, 0.1 );
+	border: 1px solid rgba( 230, 235, 224, 0.45 );
+}
+
+.mini-text {
+	font-family: Inter, Roboto, sans-serif;
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: 0.8px;
+	color: rgba( 230, 235, 224, 0.8 );
+}

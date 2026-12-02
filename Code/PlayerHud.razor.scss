@@ -1,0 +1,351 @@
+PlayerHud {
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	pointer-events: none;
+	z-index: 40;
+	font-family: Inter, Roboto, sans-serif;
+}
+
+/* ================= Компас сверху ================= */
+.compass-wrap {
+	position: absolute;
+	top: 22px;
+	left: 50%;
+	transform: translateX( -50% );
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 8px;
+}
+
+.compass-line {
+	width: 56px;
+	height: 1px;
+	background-color: rgba( 230, 235, 224, 0.22 );
+}
+
+.compass-box {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 6px;
+	padding: 3px 10px;
+	background-color: rgba( 11, 13, 12, 0.82 );
+	border: 1px solid rgba( 230, 235, 224, 0.2 );
+	border-top: 2px solid #b8c9a9;
+}
+
+.compass-dir {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 11px;
+	font-weight: 700;
+	color: #b8c9a9;
+	letter-spacing: 1px;
+}
+
+.compass-deg {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 11px;
+	font-weight: 700;
+	color: #f0f4ec;
+	letter-spacing: 1px;
+}
+
+/* ================= Левый нижний угол: стойка + виталы ================= */
+.bottom-left {
+	position: absolute;
+	left: 28px;
+	bottom: 26px;
+	display: flex;
+	flex-direction: row;
+	align-items: flex-end;
+	gap: 10px;
+}
+
+.stance-panel {
+	display: flex;
+	flex-direction: row;
+	align-items: flex-end;
+	gap: 8px;
+	padding: 8px 9px;
+	background-color: rgba( 11, 13, 12, 0.84 );
+	border: 1px solid rgba( 230, 235, 224, 0.18 );
+	border-left: 2px solid #b8c9a9;
+}
+
+.stance-figure {
+	width: 18px;
+	height: 44px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 2px;
+	transition: all 0.14s ease-out;
+}
+
+.fig-head {
+	width: 7px;
+	height: 7px;
+	background-color: #e8ece4;
+	border-radius: 50%;
+}
+
+.fig-torso {
+	width: 11px;
+	height: 15px;
+	background-color: rgba( 232, 236, 228, 0.88 );
+	transition: height 0.14s ease-out;
+}
+
+.fig-legs {
+	width: 9px;
+	height: 16px;
+	border-left: 3px solid rgba( 232, 236, 228, 0.75 );
+	border-right: 3px solid rgba( 232, 236, 228, 0.75 );
+	transition: height 0.14s ease-out;
+}
+
+/* Присед: силуэт компактно сжимается */
+.stance-figure.crouch .fig-torso {
+	height: 12px;
+}
+
+.stance-figure.crouch .fig-legs {
+	height: 7px;
+}
+
+/* Лёжа: силуэт ложится горизонтально */
+.stance-figure.prone {
+	flex-direction: row;
+	align-items: flex-end;
+	justify-content: center;
+	width: 44px;
+	height: 44px;
+	gap: 1px;
+}
+
+.stance-figure.prone .fig-torso {
+	width: 15px;
+	height: 7px;
+}
+
+.stance-figure.prone .fig-legs {
+	width: 15px;
+	height: 5px;
+	border-left: 0;
+	border-right: 0;
+	border-top: 2px solid rgba( 232, 236, 228, 0.75 );
+	border-bottom: 2px solid rgba( 232, 236, 228, 0.75 );
+}
+
+.stance-figure.prone .fig-head {
+	order: 2;
+}
+
+/* Переход в лёжку / из лёжки: силуэт приглушён */
+.stance-figure.busy {
+	opacity: 0.55;
+}
+
+/* Паркур / вольт */
+.stance-figure.climb .fig-head,
+.stance-figure.climb .fig-torso {
+	background-color: #b8c9a9;
+}
+
+.speed-meter {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 4px;
+}
+
+.speed-track {
+	width: 4px;
+	height: 32px;
+	background-color: rgba( 230, 235, 224, 0.14 );
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+}
+
+.speed-fill {
+	width: 100%;
+	background-color: #b8c9a9;
+	transition: height 0.08s ease-out, background-color 0.12s ease-out;
+}
+
+.speed-fill.fast {
+	background-color: #f0f4ec;
+}
+
+.stance-label {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 8px;
+	font-weight: 700;
+	letter-spacing: 0.6px;
+	color: rgba( 230, 235, 224, 0.6 );
+}
+
+/* Виталы */
+.vitals-panel {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	padding: 8px 11px;
+	background-color: rgba( 11, 13, 12, 0.84 );
+	border: 1px solid rgba( 230, 235, 224, 0.18 );
+}
+
+.vital-row {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 8px;
+}
+
+.vital-tag {
+	width: 18px;
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 10px;
+	font-weight: 700;
+	color: rgba( 230, 235, 224, 0.55 );
+}
+
+.vital-track {
+	width: 112px;
+	height: 4px;
+	background-color: rgba( 255, 255, 255, 0.12 );
+}
+
+.vital-fill {
+	height: 100%;
+	transition: width 0.12s ease-out, background-color 0.15s ease-out;
+}
+
+.vital-fill.hp {
+	background-color: #b8c9a9;
+}
+
+.vital-fill.stamina {
+	background-color: #9ab3c2;
+}
+
+.vital-track.thin {
+	height: 2px;
+}
+
+.vital-fill.tac {
+	background-color: #e8ece4;
+}
+
+.vital-fill.tac.empty {
+	background-color: rgba( 232, 236, 228, 0.25 );
+}
+
+.vital-fill.low {
+	background-color: #c24d42;
+}
+
+.vital-val {
+	width: 24px;
+	text-align: right;
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 10px;
+	font-weight: 700;
+	color: rgba( 240, 244, 236, 0.85 );
+}
+
+/* ================= Правый нижний угол: RP и связь ================= */
+.bottom-right {
+	position: absolute;
+	right: 28px;
+	bottom: 26px;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: 6px;
+}
+
+.rp-header {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 6px;
+	padding: 4px 10px;
+	background-color: rgba( 11, 13, 12, 0.84 );
+	border: 1px solid rgba( 230, 235, 224, 0.18 );
+	border-right: 2px solid #b8c9a9;
+}
+
+.rp-faction {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 10px;
+	font-weight: 700;
+	letter-spacing: 1.2px;
+	color: #b8c9a9;
+}
+
+.rp-sep {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 10px;
+	color: rgba( 230, 235, 224, 0.3 );
+}
+
+.rp-callsign {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: 1.2px;
+	color: #f0f4ec;
+}
+
+.comms-row {
+	display: flex;
+	flex-direction: row;
+	gap: 6px;
+}
+
+.comm-chip {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 6px;
+	padding: 4px 8px;
+	background-color: rgba( 11, 13, 12, 0.84 );
+	border: 1px solid rgba( 230, 235, 224, 0.16 );
+	transition: border-color 0.12s ease-out;
+}
+
+.comm-dot {
+	width: 5px;
+	height: 5px;
+	background-color: rgba( 230, 235, 224, 0.25 );
+}
+
+.comm-chip.active {
+	border-color: rgba( 184, 201, 169, 0.65 );
+}
+
+.comm-chip.active .comm-dot {
+	background-color: #b8c9a9;
+}
+
+.comm-label {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 9px;
+	font-weight: 700;
+	color: rgba( 230, 235, 224, 0.45 );
+}
+
+.comm-val {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 10px;
+	font-weight: 700;
+	color: #e8ece4;
+	letter-spacing: 0.5px;
+}

@@ -1,0 +1,319 @@
+@using System
+@using System.Collections.Generic
+@using Sandbox
+@using Sandbox.UI
+@inherits PanelComponent
+
+<root class="@( _isOpen ? "open" : "" )">
+	<div class="chat-container">
+		<div class="messages">
+			@foreach ( var msg in _messages )
+			{
+				bool visible = _isOpen || msg.Age < FadeSeconds;
+				if ( !visible ) continue;
+
+				<div class="msg @msg.CssClass">
+					@if ( !string.IsNullOrEmpty( msg.Prefix ) )
+					{
+						<span class="prefix">@msg.Prefix</span>
+					}
+					@if ( !string.IsNullOrEmpty( msg.Author ) )
+					{
+						<span class="author">@msg.Author</span>
+					}
+					<span class="text">@msg.Text</span>
+					@if ( !string.IsNullOrEmpty( msg.Suffix ) )
+					{
+						<span class="suffix">@msg.Suffix</span>
+					}
+				</div>
+			}
+		</div>
+
+		@if ( _isOpen )
+		{
+			<div class="input-bar">
+				<span class="input-prompt">&gt;</span>
+				<TextEntry @ref="_input"
+						   class="chat-input"
+						   Placeholder="Сказать... (/me /do /try /roll /w /y /r /looc /ooc)"
+						   onsubmit="@SubmitMessage" />
+			</div>
+		}
+	</div>
+</root>
+
+@code {
+	public enum ChatChannel { Say, Whisper, Yell, Me, Do, Try, Roll, Radio, Looc, Ooc, System }
+
+	private sealed class ChatEntry
+	{
+		public string Prefix;
+		public string Author;
+		public string Text;
+		public string Suffix;
+		public string CssClass;
+		public TimeSince Age;
+	}
+
+	[Property, Group( "Input" )] public string OpenChatAction { get; set; } = "Chat";
+
+	[Property, Group( "Proximity" )] public float SayDistance { get; set; } = 500f;
+	[Property, Group( "Proximity" )] public float WhisperDistance { get; set; } = 160f;
+	[Property, Group( "Proximity" )] public float YellDistance { get; set; } = 1100f;
+	[Property, Group( "Proximity" )] public float ActionDistance { get; set; } = 550f;
+
+	[Property, Group( "UI" )] public int MaxMessages { get; set; } = 35;
+	[Property, Group( "UI" )] public float FadeSeconds { get; set; } = 12f;
+
+	[Property, Group( "Sound" )] public SoundEvent MessageSound { get; set; }
+	[Property, Group( "Sound" )] public SoundEvent RadioBeepSound { get; set; }
+
+	// Общая лента сообщений для локального клиента
+	private static readonly List<ChatEntry> _messages = new();
+	private static int _feedVersion;
+
+	private FpsPlayer _player;
+	private PlayerHud _hud;
+	private TextEntry _input;
+	private bool _isOpen;
+	private bool _focusPending;
+
+	protected override void OnStart()
+	{
+		_player = Components.GetInAncestorsOrSelf<FpsPlayer>();
+		_hud = Components.GetInAncestorsOrSelf<PlayerHud>();
+	}
+
+	protected override void OnUpdate()
+	{
+		if ( IsProxy ) return;
+
+		if ( !_isOpen )
+		{
+			if ( Input.Pressed( OpenChatAction ) )
+				OpenChat();
+		}
+		else
+		{
+			if ( _focusPending && _input is not null )
+			{
+				_input.Focus();
+				_focusPending = false;
+			}
+
+			if ( Input.EscapePressed )
+				CloseChat();
+		}
+	}
+
+	private void OpenChat()
+	{
+		_isOpen = true;
+		_focusPending = true;
+
+		if ( _player is not null )
+		{
+			_player.LockInput = true;
+			_player.LockLook = true;
+		}
+
+		StateHasChanged();
+	}
+
+	private void CloseChat()
+	{
+		_isOpen = false;
+		_focusPending = false;
+
+		if ( _input is not null )
+		{
+			_input.Text = "";
+			_input.Blur();
+		}
+
+		if ( _player is not null )
+		{
+			_player.LockInput = false;
+			_player.LockLook = false;
+		}
+
+		StateHasChanged();
+	}
+
+	private void SubmitMessage()
+	{
+		var raw = _input?.Text?.Trim();
+		CloseChat();
+
+		if ( string.IsNullOrWhiteSpace( raw ) )
+			return;
+
+		ParseAndSend( raw );
+	}
+
+	private void ParseAndSend( string raw )
+	{
+		string author = !string.IsNullOrWhiteSpace( _hud?.Callsign )
+			? _hud.Callsign
+			: (Connection.Local?.DisplayName ?? "ОПЕРАТИВНИК");
+
+		string freq = _hud?.RadioFrequency ?? "148.50 MHz";
+		Vector3 pos = _player?.WorldPosition ?? WorldPosition;
+
+		ChatChannel channel = ChatChannel.Say;
+		string body = raw;
+		string extra = "";
+
+		if ( raw.StartsWith( "//" ) )
+		{
+			channel = ChatChannel.Ooc;
+			body = raw.Substring( 2 ).Trim();
+		}
+		else if ( raw.StartsWith( "/" ) )
+		{
+			int space = raw.IndexOf( ' ' );
+			string cmd = (space > 0 ? raw.Substring( 1, space - 1 ) : raw.Substring( 1 )).ToLowerInvariant();
+			body = space > 0 ? raw.Substring( space + 1 ).Trim() : "";
+
+			switch ( cmd )
+			{
+				case "w":
+				case "whisper":
+					channel = ChatChannel.Whisper;
+					break;
+				case "y":
+				case "s":
+				case "yell":
+				case "shout":
+					channel = ChatChannel.Yell;
+					_player?.AddCameraPunch( -6f, 0f, -8f );
+					break;
+				case "me":
+					channel = ChatChannel.Me;
+					break;
+				case "do":
+					channel = ChatChannel.Do;
+					break;
+				case "try":
+					channel = ChatChannel.Try;
+					extra = Random.Shared.Next( 0, 2 ) == 1 ? "УДАЧНО" : "НЕУДАЧНО";
+					break;
+				case "roll":
+					channel = ChatChannel.Roll;
+					int max = 100;
+					if ( int.TryParse( body, out int parsed ) && parsed > 1 )
+						max = Math.Clamp( parsed, 2, 1000 );
+					int rolled = Random.Shared.Next( 1, max + 1 );
+					body = $"выбрасывает {rolled} из {max}";
+					break;
+				case "r":
+				case "radio":
+					channel = ChatChannel.Radio;
+					extra = freq;
+					_player?.AddCameraPunch( 2.5f, -0.4f, 0f );
+					break;
+				case "looc":
+					channel = ChatChannel.Looc;
+					break;
+				case "ooc":
+					channel = ChatChannel.Ooc;
+					break;
+				default:
+					PushLocal( new ChatEntry
+					{
+						Prefix = "[SYS]",
+						Text = $"Неизвестная команда: /{cmd}",
+						CssClass = "sys",
+						Age = 0
+					} );
+					return;
+			}
+		}
+
+		if ( string.IsNullOrWhiteSpace( body ) )
+			return;
+
+		BroadcastChat( (int)channel, author, body, extra, pos );
+	}
+
+	[Rpc.Broadcast]
+	private void BroadcastChat( int channelInt, string author, string text, string extra, Vector3 senderPos )
+	{
+		var channel = (ChatChannel)channelInt;
+
+		// Находим позицию локального игрока на этом клиенте
+		var localCam = Scene.Camera;
+		Vector3 listenerPos = localCam is not null ? localCam.WorldPosition : WorldPosition;
+		float dist = (listenerPos - senderPos).Length;
+
+		// Проверяем дистанцию или частоту рации
+		if ( channel == ChatChannel.Radio )
+		{
+			var localHud = Scene.GetAllComponents<PlayerHud>().FirstOrDefault( h => !h.IsProxy );
+			string myFreq = localHud?.RadioFrequency ?? "148.50 MHz";
+			if ( !string.Equals( myFreq, extra, StringComparison.OrdinalIgnoreCase ) )
+				return;
+
+			if ( RadioBeepSound is not null )
+				Sound.Play( RadioBeepSound );
+		}
+		else if ( channel != ChatChannel.Ooc && channel != ChatChannel.System )
+		{
+			float maxDist = channel switch
+			{
+				ChatChannel.Whisper => WhisperDistance,
+				ChatChannel.Yell => YellDistance,
+				ChatChannel.Say => SayDistance,
+				_ => ActionDistance
+			};
+
+			if ( dist > maxDist )
+				return;
+
+			if ( MessageSound is not null )
+				Sound.Play( MessageSound );
+		}
+
+		var entry = BuildEntry( channel, author, text, extra );
+		PushLocal( entry );
+	}
+
+	private static ChatEntry BuildEntry( ChatChannel ch, string author, string text, string extra )
+	{
+		return ch switch
+		{
+			ChatChannel.Whisper => new ChatEntry { Prefix = "[ШЁПОТ]", Author = author + ":", Text = text, CssClass = "whisper", Age = 0 },
+			ChatChannel.Yell    => new ChatEntry { Prefix = "[КРИК]", Author = author + ":", Text = text.ToUpperInvariant(), CssClass = "yell", Age = 0 },
+			ChatChannel.Me      => new ChatEntry { Prefix = "*", Author = author, Text = text, CssClass = "me", Age = 0 },
+			ChatChannel.Do      => new ChatEntry { Text = text, Suffix = $"(( {author} ))", CssClass = "do", Age = 0 },
+			ChatChannel.Try     => new ChatEntry { Prefix = "*", Author = author, Text = text, Suffix = $"[{extra}]", CssClass = extra == "УДАЧНО" ? "try-ok" : "try-fail", Age = 0 },
+			ChatChannel.Roll    => new ChatEntry { Prefix = "[ROLL]", Author = author, Text = text, CssClass = "roll", Age = 0 },
+			ChatChannel.Radio   => new ChatEntry { Prefix = $"[{extra}]", Author = author + ":", Text = text, CssClass = "radio", Age = 0 },
+			ChatChannel.Looc    => new ChatEntry { Prefix = "[LOOC]", Author = author + ":", Text = text, CssClass = "ooc", Age = 0 },
+			ChatChannel.Ooc     => new ChatEntry { Prefix = "[OOC]", Author = author + ":", Text = text, CssClass = "ooc", Age = 0 },
+			_                   => new ChatEntry { Author = author + ":", Text = text, CssClass = "say", Age = 0 }
+		};
+	}
+
+	private void PushLocal( ChatEntry entry )
+	{
+		_messages.Add( entry );
+		while ( _messages.Count > MaxMessages )
+			_messages.RemoveAt( 0 );
+
+		_feedVersion++;
+	}
+
+	protected override int BuildHash()
+	{
+		int visibleCount = 0;
+		if ( !_isOpen )
+		{
+			foreach ( var m in _messages )
+				if ( m.Age < FadeSeconds ) visibleCount++;
+		}
+
+		return HashCode.Combine( _isOpen, _feedVersion, visibleCount );
+	}
+}

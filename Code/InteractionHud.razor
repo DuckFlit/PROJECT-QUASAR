@@ -1,0 +1,556 @@
+@using System
+@using System.Collections.Generic
+@using Sandbox
+@using Sandbox.UI
+@inherits PanelComponent
+
+<root style="display: @( (_carriedObject is not null && !ShowCarryHints) || (_carriedObject is null && (_current is null || _visibleActions.Count == 0)) ? "none" : "flex" );">
+	@if ( _carriedObject is not null )
+	{
+		@if ( ShowCarryHints )
+		{
+			<div class="carry-hud">
+				<div class="carry-name">@_carriedInteractable.ObjectName.ToUpperInvariant()</div>
+				<div class="carry-hints">
+					<div class="hint-chip">
+						<span class="mini-key">@GetKeyLabel( _carriedInteractable )</span>
+						<span class="mini-text">ОТПУСТИТЬ / ЗАЖАТЬ: ВРАЩАТЬ</span>
+					</div>
+					<div class="hint-chip">
+						<span class="mini-key">R</span>
+						<span class="mini-text">ВЫРОВНЯТЬ</span>
+					</div>
+					<div class="hint-chip">
+						<span class="mini-key">ЛКМ</span>
+						<span class="mini-text">БРОСИТЬ</span>
+					</div>
+				</div>
+			</div>
+		}
+	}
+	else if ( _current is not null && _visibleActions.Count > 0 )
+	{
+		var active = _visibleActions[_selectedIndex];
+		bool isPulse = _sinceTrigger < 0.16f;
+
+		<div class="prompt @( active.IsLocked ? "locked" : "" ) @( _isHolding ? "holding" : "" ) @( isPulse ? "pulse" : "" )"
+			 style="@GetPositionStyle()">
+
+			@if ( AnchorToObject )
+			{
+				<div class="reticle-dot"></div>
+			}
+
+			<div class="card">
+				<div class="card-header">
+					<span class="obj-name">@_current.ObjectName.ToUpperInvariant()</span>
+					@if ( _visibleActions.Count > 1 )
+					{
+						<span class="scroll-hint">↕ @(_selectedIndex + 1)/@_visibleActions.Count</span>
+					}
+				</div>
+
+				<div class="actions-list">
+					@for ( int i = 0; i < _visibleActions.Count; i++ )
+					{
+						var act = _visibleActions[i];
+						bool isSel = i == _selectedIndex;
+						var sub = act.IsLocked ? act.LockedSubtitle : act.Subtitle;
+
+						<div class="action-row @( isSel ? "selected" : "" ) @( act.IsLocked ? "row-locked" : "" )">
+							<div class="keycap">
+								@if ( isSel )
+								{
+									<span class="key-text">@GetKeyLabel( _current )</span>
+									@if ( act.HoldToInteract && !act.IsLocked )
+									{
+										<span class="hold-badge">HOLD</span>
+									}
+								}
+								else
+								{
+									<span class="tag-text">@act.GetTag()</span>
+								}
+							</div>
+
+							<div class="info">
+								<div class="title">@act.Title.ToUpperInvariant()</div>
+								@if ( isSel && !string.IsNullOrWhiteSpace( sub ) )
+								{
+									<div class="subtitle">@sub</div>
+								}
+
+								@if ( isSel && act.HoldToInteract && !act.IsLocked )
+								{
+									<div class="progress-track">
+										<div class="progress-fill" style="width: @( (_holdProgress * 100f).ToString( "F1" ) )%;"></div>
+									</div>
+								}
+							</div>
+						</div>
+					}
+				</div>
+			</div>
+		</div>
+	}
+</root>
+
+@code {
+	[Property, Group( "Input" )] public string InteractAction { get; set; } = "use";
+	[Property, Group( "Input" )] public string ThrowAction { get; set; } = "attack1";
+	[Property, Group( "Input" )] public string AlignAction { get; set; } = "reload";
+
+	[Property, Group( "Detection" ), Range( 0.5f, 0.99f )] public float MinLookDot { get; set; } = 0.88f;
+
+	[Property, Group( "UI" )] public bool AnchorToObject { get; set; } = true;
+	[Property, Group( "UI" )] public bool ShowCarryHints { get; set; } = false;
+	[Property, Group( "UI" ), Range( 5f, 40f )] public float ScreenFollowSpeed { get; set; } = 22f;
+
+	[Property, Group( "Carry" )] public float RotateHoldDelay { get; set; } = 0.16f;
+	[Property, Group( "Carry" )] public float RotateSensitivity { get; set; } = 1.6f;
+	[Property, Group( "Carry" )] public float MinCarryDistance { get; set; } = 36f;
+	[Property, Group( "Carry" )] public float MaxCarryDistance { get; set; } = 95f;
+	[Property, Group( "Carry" )] public float DistanceScrollStep { get; set; } = 6f;
+
+	private FpsPlayer _player;
+	private Interactable _current;
+	private readonly List<InteractAction> _visibleActions = new();
+	private int _selectedIndex;
+
+	private float _holdProgress;
+	private bool _isHolding;
+	private TimeSince _sinceTrigger = 10f;
+	private Vector2 _screenPos = new Vector2( 0.5f, 0.62f );
+	private bool _hasScreenPos;
+
+	// Таскание
+	private GameObject _carriedObject;
+	private Interactable _carriedInteractable;
+	private Rigidbody _carriedBody;
+	private Rotation _carryLocalRot = Rotation.Identity;
+	private float _currentCarryDist;
+	private float _carryKeyHoldTime;
+	private bool _carryKeyDown;
+	private bool _isRotatingCarried;
+
+	protected override void OnStart()
+	{
+		_player = Components.GetInAncestorsOrSelf<FpsPlayer>();
+	}
+
+	protected override void OnUpdate()
+	{
+		if ( IsProxy ) return;
+
+		if ( _player is not null && _player.IsClimbing )
+		{
+			DropCarried( false );
+			ClearTarget();
+			return;
+		}
+
+		if ( _carriedObject is not null )
+		{
+			HandleCarryInput();
+			return;
+		}
+
+		var best = FindBestInteractable();
+
+		if ( best != _current )
+		{
+			_current = best;
+			_selectedIndex = 0;
+			_holdProgress = 0f;
+			_isHolding = false;
+			_hasScreenPos = false;
+		}
+
+		RefreshVisibleActions();
+
+		if ( _current is null || _visibleActions.Count == 0 )
+			return;
+
+		HandleScrollSelection();
+		UpdateScreenPosition();
+		HandleInteractInput();
+	}
+
+	protected override void OnFixedUpdate()
+	{
+		if ( IsProxy || _carriedObject is null ) return;
+
+		if ( !_carriedObject.IsValid() || _carriedBody is null || !_carriedBody.IsValid() )
+		{
+			DropCarried( false );
+			return;
+		}
+
+		var cam = Scene.Camera;
+		if ( cam is null ) return;
+
+		var targetPos = cam.WorldPosition + cam.WorldRotation.Forward * _currentCarryDist;
+		var delta = targetPos - _carriedObject.WorldPosition;
+
+		if ( delta.Length > _carriedInteractable.MaxCarryBreakDistance )
+		{
+			DropCarried( false );
+			return;
+		}
+
+		// Позиция через физическую пружину (не проходит сквозь стены)
+		_carriedBody.Velocity = delta * _carriedInteractable.CarryStrength;
+
+		// Плавная ротация относительно взгляда игрока
+		var yawBase = Rotation.FromYaw( cam.WorldRotation.Yaw() );
+		var targetRot = yawBase * _carryLocalRot;
+
+		_carriedBody.WorldRotation = Rotation.Slerp( _carriedBody.WorldRotation, targetRot, Time.Delta * 14f );
+		_carriedBody.AngularVelocity = Vector3.Zero;
+	}
+
+	private void RefreshVisibleActions()
+	{
+		_visibleActions.Clear();
+		if ( _current is null || _current.Actions is null ) return;
+
+		var playerRoot = _player?.GameObject ?? GameObject;
+
+		foreach ( var act in _current.Actions )
+		{
+			if ( act is null ) continue;
+
+			if ( _current.CanInteractCondition is not null && !_current.CanInteractCondition( playerRoot, act ) )
+				continue;
+
+			_visibleActions.Add( act );
+		}
+
+		if ( _visibleActions.Count > 0 )
+			_selectedIndex = Math.Clamp( _selectedIndex, 0, _visibleActions.Count - 1 );
+		else
+			_selectedIndex = 0;
+	}
+
+	private void HandleScrollSelection()
+	{
+		if ( _visibleActions.Count <= 1 ) return;
+
+		float wheel = Input.MouseWheel.y;
+		if ( MathF.Abs( wheel ) < 0.01f ) return;
+
+		int dir = wheel > 0f ? -1 : 1;
+		_selectedIndex = (_selectedIndex + dir + _visibleActions.Count) % _visibleActions.Count;
+		_holdProgress = 0f;
+		_isHolding = false;
+	}
+
+	private void HandleInteractInput()
+	{
+		var act = _visibleActions[_selectedIndex];
+		if ( act.IsLocked )
+		{
+			_holdProgress = 0f;
+			_isHolding = false;
+			return;
+		}
+
+		if ( act.HoldToInteract )
+		{
+			if ( Input.Down( InteractAction ) )
+			{
+				_isHolding = true;
+				_holdProgress += Time.Delta / MathF.Max( act.HoldDuration, 0.05f );
+
+				if ( _holdProgress >= 1f )
+				{
+					ExecuteAction( _current, act );
+					_holdProgress = 0f;
+					_isHolding = false;
+				}
+			}
+			else
+			{
+				_isHolding = false;
+				_holdProgress = MathF.Max( 0f, _holdProgress - Time.Delta * 5f );
+			}
+		}
+		else if ( Input.Pressed( InteractAction ) )
+		{
+			ExecuteAction( _current, act );
+		}
+	}
+
+	private void ExecuteAction( Interactable target, InteractAction act )
+	{
+		var playerRoot = _player?.GameObject ?? GameObject;
+		_sinceTrigger = 0f;
+
+		if ( act.Type == InteractionType.Carry )
+		{
+			TryStartCarry( target );
+			target.Trigger( playerRoot, act );
+			_player?.AddCameraPunch( 4f, 0.4f, -6f );
+			return;
+		}
+
+		target.Trigger( playerRoot, act );
+	}
+
+private void TryStartCarry( Interactable target )
+	{
+		var rb = target.Components.GetInAncestorsOrSelf<Rigidbody>();
+		if ( rb is null ) return;
+
+		_carriedObject = rb.GameObject;
+		_carriedInteractable = target;
+		_carriedBody = rb;
+		_carriedBody.Gravity = false;
+
+		_currentCarryDist = MathX.Clamp( target.CarryDistance, MinCarryDistance, MaxCarryDistance );
+
+		var cam = Scene.Camera;
+		if ( cam is not null )
+		{
+			var yawBase = Rotation.FromYaw( cam.WorldRotation.Yaw() );
+			_carryLocalRot = yawBase.Inverse * _carriedBody.WorldRotation;
+		}
+		else
+		{
+			_carryLocalRot = Rotation.Identity;
+		}
+
+		_carryKeyDown = false;
+		_carryKeyHoldTime = 0f;
+		_isRotatingCarried = false;
+
+		ClearTarget();
+		_player?.AddCameraPunch( 8f, 0f, -18f ); // вес предмета при поднятии
+		StateHasChanged(); // <-- вот сюда
+	}
+
+	private void HandleCarryInput()
+	{
+		// Колёсико — приблизить/отдалить предмет
+		float wheel = Input.MouseWheel.y;
+		if ( MathF.Abs( wheel ) > 0.01f )
+		{
+			_currentCarryDist = MathX.Clamp(
+				_currentCarryDist + MathF.Sign( wheel ) * DistanceScrollStep,
+				MinCarryDistance,
+				MaxCarryDistance
+			);
+		}
+
+		// R — выровнять предмет ровно перед собой
+		if ( Input.Pressed( AlignAction ) )
+		{
+			_carryLocalRot = Rotation.Identity;
+		}
+
+		// ЛКМ — бросить вперёд
+		if ( Input.Pressed( ThrowAction ) )
+		{
+			DropCarried( true );
+			return;
+		}
+
+		// E: короткое нажатие = отпустить, удержание = вращать мышкой
+		if ( Input.Pressed( InteractAction ) )
+		{
+			_carryKeyDown = true;
+			_carryKeyHoldTime = 0f;
+			_isRotatingCarried = false;
+		}
+
+		if ( _carryKeyDown && Input.Down( InteractAction ) )
+		{
+			_carryKeyHoldTime += Time.Delta;
+
+			if ( _carryKeyHoldTime >= RotateHoldDelay )
+			{
+				_isRotatingCarried = true;
+				if ( _player is not null ) _player.LockLook = true;
+
+				var cam = Scene.Camera;
+				if ( cam is not null )
+				{
+					var look = Input.AnalogLook;
+					var yawBase = Rotation.FromYaw( cam.WorldRotation.Yaw() );
+					var currentWorldRot = yawBase * _carryLocalRot;
+
+					var rotYaw = Rotation.FromAxis( Vector3.Up, -look.yaw * RotateSensitivity );
+					var rotPitch = Rotation.FromAxis( cam.WorldRotation.Right, -look.pitch * RotateSensitivity );
+
+					var newWorldRot = rotYaw * rotPitch * currentWorldRot;
+					_carryLocalRot = yawBase.Inverse * newWorldRot;
+				}
+			}
+		}
+
+		if ( _carryKeyDown && Input.Released( InteractAction ) )
+		{
+			bool wasRotating = _isRotatingCarried;
+			_carryKeyDown = false;
+			_carryKeyHoldTime = 0f;
+			_isRotatingCarried = false;
+
+			if ( _player is not null ) _player.LockLook = false;
+
+			// Если это было короткое нажатие, а не вращение — отпускаем предмет
+			if ( !wasRotating )
+			{
+				DropCarried( false );
+			}
+		}
+	}
+
+private void DropCarried( bool throwForward )
+	{
+		if ( _player is not null )
+			_player.LockLook = false;
+
+		if ( _carriedBody is not null && _carriedBody.IsValid() )
+		{
+			_carriedBody.Gravity = true;
+
+			if ( throwForward && Scene.Camera is not null )
+			{
+				_carriedBody.Velocity = Scene.Camera.WorldRotation.Forward * _carriedInteractable.ThrowForce;
+			}
+		}
+
+		_carriedObject = null;
+		_carriedInteractable = null;
+		_carriedBody = null;
+		_carryKeyDown = false;
+		_isRotatingCarried = false;
+
+if ( throwForward )
+    _player?.AddCameraPunch( -14f, 0.8f, 12f ); // отдача при броске
+else
+    _player?.AddCameraPunch( 3f, 0f, -4f ); // мягкий сброс
+		StateHasChanged(); // <-- и вот сюда
+	}
+
+	private Interactable FindBestInteractable()
+	{
+		var cam = Scene.Camera;
+		if ( cam is null ) return null;
+
+		var camPos = cam.WorldPosition;
+		var camFwd = cam.WorldRotation.Forward;
+		var playerRoot = _player?.GameObject ?? GameObject;
+
+		Interactable best = null;
+		float bestScore = float.MinValue;
+
+		foreach ( var item in Scene.GetAllComponents<Interactable>() )
+		{
+			if ( !item.Active || !item.GameObject.Active )
+				continue;
+
+			var targetPos = item.TargetPosition;
+			var toTarget = targetPos - camPos;
+			float dist = toTarget.Length;
+
+			if ( dist > item.MaxDistance || dist < 0.01f )
+				continue;
+
+			float dot = Vector3.Dot( camFwd, toTarget / dist );
+			if ( dot < MinLookDot )
+				continue;
+
+			if ( item.RequireLineOfSight )
+			{
+				var trace = Scene.Trace.Ray( camPos, targetPos )
+					.IgnoreGameObjectHierarchy( playerRoot )
+					.Run();
+
+				if ( trace.Hit )
+				{
+					var hitInteractable = trace.GameObject?.Components.GetInAncestorsOrSelf<Interactable>();
+					if ( hitInteractable != item )
+						continue;
+				}
+			}
+
+			float score = dot - (dist / item.MaxDistance) * 0.15f;
+			if ( score > bestScore )
+			{
+				bestScore = score;
+				best = item;
+			}
+		}
+
+		return best;
+	}
+
+	private void UpdateScreenPosition()
+	{
+		if ( !AnchorToObject || _current is null || Scene.Camera is null )
+			return;
+
+		var pos = Scene.Camera.PointToScreenNormal( _current.TargetPosition, out bool isBehind );
+		if ( isBehind ) return;
+
+		var clamped = new Vector2(
+			MathX.Clamp( pos.x, 0.12f, 0.88f ),
+			MathX.Clamp( pos.y, 0.12f, 0.88f )
+		);
+
+		if ( !_hasScreenPos )
+		{
+			_screenPos = clamped;
+			_hasScreenPos = true;
+		}
+		else
+		{
+			float k = 1f - MathF.Exp( -Time.Delta * ScreenFollowSpeed );
+			_screenPos = Vector2.Lerp( _screenPos, clamped, k );
+		}
+	}
+
+	private void ClearTarget()
+	{
+		_current = null;
+		_visibleActions.Clear();
+		_selectedIndex = 0;
+		_holdProgress = 0f;
+		_isHolding = false;
+		_hasScreenPos = false;
+	}
+
+	private string GetKeyLabel( Interactable item )
+	{
+		if ( !string.IsNullOrWhiteSpace( item?.KeyLabelOverride ) )
+			return item.KeyLabelOverride.ToUpperInvariant();
+
+		var bound = Input.GetButtonOrigin( InteractAction );
+		return string.IsNullOrWhiteSpace( bound ) ? "E" : bound.ToUpperInvariant();
+	}
+
+	private string GetPositionStyle()
+	{
+		if ( !AnchorToObject )
+			return "left: 50%; top: 62%; transform: translate( -50%, -50% );";
+
+		return $"left: {(_screenPos.x * 100f):F2}%; top: {(_screenPos.y * 100f):F2}%;";
+	}
+
+protected override int BuildHash()
+	{
+		var hc = new HashCode();
+		hc.Add( _current );
+		hc.Add( _carriedObject );
+		hc.Add( ShowCarryHints );
+		hc.Add( _selectedIndex );
+		hc.Add( _visibleActions.Count );
+		hc.Add( _isHolding );
+		hc.Add( _sinceTrigger < 0.16f );
+		hc.Add( (int)(_holdProgress * 100f) );
+		hc.Add( AnchorToObject ? (int)(_screenPos.x * 1000f) : 0 );
+		hc.Add( AnchorToObject ? (int)(_screenPos.y * 1000f) : 0 );
+		return hc.ToHashCode();
+	}
+}

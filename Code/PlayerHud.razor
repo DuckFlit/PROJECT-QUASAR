@@ -1,0 +1,225 @@
+@using System
+@using Sandbox
+@using Sandbox.UI
+@inherits PanelComponent
+
+<root>
+	@if ( ShowCompass )
+	{
+		<div class="compass-wrap">
+			<div class="compass-line"></div>
+			<div class="compass-box">
+				<span class="compass-dir">@GetCardinal( _heading )</span>
+				<span class="compass-deg">@_heading.ToString( "000" )°</span>
+			</div>
+			<div class="compass-line"></div>
+		</div>
+	}
+
+	<!-- Левый нижний угол: стойка, темп, виталы -->
+	<div class="bottom-left">
+		<div class="stance-panel">
+			<div class="stance-figure @( _isCrouching ? "crouch" : "" ) @( _isProne ? "prone" : "" ) @( _isClimbing ? "climb" : "" ) @( _isBusy ? "busy" : "" )">
+				<div class="fig-head"></div>
+				<div class="fig-torso"></div>
+				<div class="fig-legs"></div>
+			</div>
+
+			<div class="speed-meter">
+				<div class="speed-track">
+					<div class="speed-fill @( _isFastRunning ? "fast" : "" )" style="height: @( (_speedRatio * 100f).ToString( "F0" ) )%;"></div>
+				</div>
+				<div class="stance-label">@GetStanceLabel()</div>
+			</div>
+		</div>
+
+		<div class="vitals-panel">
+			<div class="vital-row">
+				<span class="vital-tag">HP</span>
+				<div class="vital-track">
+					<div class="vital-fill hp @( _healthFrac <= 0.3f ? "low" : "" )" style="width: @( (_healthFrac * 100f).ToString( "F0" ) )%;"></div>
+				</div>
+				<span class="vital-val">@Health.ToString( "F0" )</span>
+			</div>
+
+			<div class="vital-row">
+				<span class="vital-tag">ST</span>
+				<div class="vital-track">
+					<div class="vital-fill stamina @( _staminaFrac <= 0.2f || _isExhausted ? "low" : "" )" style="width: @( (_staminaFrac * 100f).ToString( "F0" ) )%;"></div>
+				</div>
+				<span class="vital-val">@Stamina.ToString( "F0" )</span>
+			</div>
+
+			<div class="vital-row">
+				<span class="vital-tag">TS</span>
+				<div class="vital-track thin">
+					<div class="vital-fill tac @( _tacFuel <= 0.05f ? "empty" : "" )" style="width: @( (_tacFuel * 100f).ToString( "F0" ) )%;"></div>
+				</div>
+				<span class="vital-val"></span>
+			</div>
+		</div>
+	</div>
+
+	<!-- Правый нижний угол: RP-идентификация, рация и голос -->
+	@if ( ShowRpBlock )
+	{
+		<div class="bottom-right">
+			<div class="rp-header">
+				<span class="rp-faction">@FactionTag.ToUpperInvariant()</span>
+				<span class="rp-sep">/</span>
+				<span class="rp-callsign">@Callsign.ToUpperInvariant()</span>
+			</div>
+
+			<div class="comms-row">
+				<div class="comm-chip @( IsRadioActive ? "active" : "" )">
+					<span class="comm-dot"></span>
+					<span class="comm-label">CH</span>
+					<span class="comm-val">@RadioFrequency</span>
+				</div>
+
+				<div class="comm-chip @( IsSpeaking ? "active" : "" )">
+					<span class="comm-dot"></span>
+					<span class="comm-label">VOX</span>
+					<span class="comm-val">@GetVoiceLabel()</span>
+				</div>
+			</div>
+		</div>
+	}
+</root>
+
+@code {
+	public enum VoiceMode { Whisper, Normal, Shout }
+
+	// ================= Отображение =================
+	[Property, Group( "UI" )] public bool ShowCompass { get; set; } = true;
+	[Property, Group( "UI" )] public bool ShowRpBlock { get; set; } = true;
+
+	// ================= Виталы (берутся из FpsPlayer автоматически) =================
+	[Property, Group( "Vitals" ), Range( 0f, 100f )] public float Health { get; set; } = 100f;
+	[Property, Group( "Vitals" ), Range( 0f, 100f )] public float Stamina { get; set; } = 100f;
+
+	// ================= RP-данные (подвяжешь к профилю/рации) =================
+	[Property, Group( "Roleplay" )] public string FactionTag { get; set; } = "USEC-2";
+	[Property, Group( "Roleplay" )] public string Callsign { get; set; } = "GHOST-04";
+	[Property, Group( "Roleplay" )] public string RadioFrequency { get; set; } = "148.50 MHz";
+	[Property, Group( "Roleplay" )] public VoiceMode Voice { get; set; } = VoiceMode.Normal;
+	[Property, Group( "Roleplay" )] public bool IsRadioActive { get; set; } = false;
+	[Property, Group( "Roleplay" )] public bool IsSpeaking { get; set; } = false;
+
+	private FpsPlayer _player;
+
+	private int _heading;
+	private float _speedRatio;
+	private float _healthFrac = 1f;
+	private float _staminaFrac = 1f;
+	private float _tacFuel = 1f;
+	private bool _isCrouching;
+	private bool _isProne;
+	private bool _isBusy;
+	private bool _isRunning;
+	private bool _isFastRunning;
+	private bool _isSliding;
+	private bool _isDiving;
+	private bool _isSlowWalking;
+	private bool _isClimbing;
+	private bool _isExhausted;
+
+	protected override void OnStart()
+	{
+		_player = Components.GetInAncestorsOrSelf<FpsPlayer>();
+	}
+
+	protected override void OnUpdate()
+	{
+		if ( IsProxy || _player is null ) return;
+
+		Health = _player.Health;
+		Stamina = _player.Stamina;
+		_healthFrac = MathX.Clamp( _player.Health / MathF.Max( _player.MaxHealth, 1f ), 0f, 1f );
+		_staminaFrac = MathX.Clamp( _player.Stamina / MathF.Max( _player.MaxStamina, 1f ), 0f, 1f );
+		_tacFuel = _player.TacticalSprintFuel;
+
+		_isCrouching = _player.IsCrouching || _player.IsSliding;
+		_isProne = _player.IsProne;
+		_isBusy = _player.IsStanceBusy;
+		_isRunning = _player.IsRunning;
+		_isFastRunning = _player.IsFastRunning;
+		_isSliding = _player.IsSliding;
+		_isDiving = _player.IsDiving;
+		_isSlowWalking = _player.IsSlowWalking;
+		_isClimbing = _player.IsClimbing;
+		_isExhausted = _player.IsExhausted;
+
+		float rawYaw = (360f - _player.EyeAngles.yaw) % 360f;
+		if ( rawYaw < 0f ) rawYaw += 360f;
+		_heading = (int)MathF.Round( rawYaw ) % 360;
+
+		float maxSpeed = MathF.Max( _player.FastRunSpeed, 1f );
+		float curSpeed = _player.Velocity.WithZ( 0 ).Length;
+		float targetRatio = MathX.Clamp( curSpeed / maxSpeed, 0f, 1f );
+		_speedRatio = MathX.Lerp( _speedRatio, targetRatio, Time.Delta * 12f );
+	}
+
+	private string GetStanceLabel()
+	{
+		if ( _isClimbing ) return "CLMB";
+		if ( _isDiving ) return "DIVE";
+		if ( _isSliding ) return "SLDE";
+		if ( _isProne ) return "PRN";
+		if ( _isCrouching ) return "CRCH";
+		if ( _isFastRunning ) return "TAC";
+		if ( _isRunning ) return "RUN";
+		if ( _isSlowWalking ) return "SLOW";
+		return "STD";
+	}
+
+	private string GetVoiceLabel() => Voice switch
+	{
+		VoiceMode.Whisper => "ШЁПОТ",
+		VoiceMode.Shout => "КРИК",
+		_ => "ОБЫЧН."
+	};
+
+	private static string GetCardinal( int deg ) => deg switch
+	{
+		>= 338 or < 23 => "N",
+		< 68 => "NE",
+		< 113 => "E",
+		< 158 => "SE",
+		< 203 => "S",
+		< 248 => "SW",
+		< 293 => "W",
+		_ => "NW"
+	};
+
+	protected override int BuildHash()
+	{
+		var hc = new HashCode();
+		hc.Add( ShowCompass );
+		hc.Add( ShowRpBlock );
+		hc.Add( _heading );
+		hc.Add( (int)(_speedRatio * 100f) );
+		hc.Add( (int)(_healthFrac * 100f) );
+		hc.Add( (int)(_staminaFrac * 100f) );
+		hc.Add( (int)(_tacFuel * 100f) );
+		hc.Add( _isCrouching );
+		hc.Add( _isProne );
+		hc.Add( _isBusy );
+		hc.Add( _isRunning );
+		hc.Add( _isFastRunning );
+		hc.Add( _isSliding );
+		hc.Add( _isDiving );
+		hc.Add( _isSlowWalking );
+		hc.Add( _isClimbing );
+		hc.Add( _isExhausted );
+		hc.Add( (int)Health );
+		hc.Add( (int)Stamina );
+		hc.Add( FactionTag );
+		hc.Add( Callsign );
+		hc.Add( RadioFrequency );
+		hc.Add( Voice );
+		hc.Add( IsRadioActive );
+		hc.Add( IsSpeaking );
+		return hc.ToHashCode();
+	}
+}
