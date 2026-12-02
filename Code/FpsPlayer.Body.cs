@@ -69,6 +69,35 @@ public sealed partial class FpsPlayer
 		UpdateBodyVisibility();
 	}
 
+	ModelPhysics ragdoll;
+
+	/// <summary>Рэгдолл у лежащего игрока (на каждой машине локально, по синхронизированному Life).</summary>
+	void UpdateRagdoll()
+	{
+		if ( !Body.IsValid() ) return;
+
+		bool want = UseRagdoll && Life != LifeState.Alive;
+
+		if ( want && ragdoll is null )
+		{
+			if ( anim is not null ) anim.Enabled = false;
+
+			ragdoll = Body.GameObject.Components.Create<ModelPhysics>();
+			ragdoll.Model = Body.Model;
+			ragdoll.Renderer = Body;
+			ragdoll.MotionEnabled = true;
+		}
+		else if ( !want && ragdoll is not null )
+		{
+			ragdoll.Destroy();
+			ragdoll = null;
+
+			Body.GameObject.LocalPosition = Vector3.Zero;
+			Body.GameObject.LocalRotation = Rotation.Identity;
+			if ( anim is not null ) anim.Enabled = true;
+		}
+	}
+
 	/// <summary>Своё тело скрыто от своей камеры (только тень). Чужие тела видны всегда.</summary>
 	void UpdateBodyVisibility()
 	{
@@ -141,7 +170,7 @@ public sealed partial class FpsPlayer
 	// ---------------------------------------------------------------
 	void UpdateBodyAnimation( Vector3 velocity, Vector3 wish, bool grounded )
 	{
-		if ( anim is null ) return;
+		if ( anim is null || ragdoll is not null ) return;
 
 		// У Citizen нет анимации лёжа: пока показываем глубокий присед.
 		// Для своей модели с позой prone подключи параметр анимграфа здесь (см. ROADMAP).

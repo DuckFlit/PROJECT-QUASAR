@@ -334,7 +334,16 @@ public sealed partial class FpsPlayer
 
 		wishVelocity = Rotation.FromYaw( EyeAngles.yaw ) * dir;
 		wishVelocity = wishVelocity.WithZ( 0 ) * speed;
+		moveSpeedCap = speed;
 	}
+
+	float moveSpeedCap = 120f;
+
+	/// <summary>
+	/// Порог трения (stopSpeed) под текущую скорость стойки. Стандартные 140 гасили разгон на малых скоростях:
+	/// лёжа (40) и в медленном приседе трение съедало больше, чем добавлял разгон, и игрок стоял на месте.
+	/// </summary>
+	float GroundStopSpeed => MathX.Clamp( moveSpeedCap * 0.75f, 15f, 140f );
 
 	void UpdateTacticalSprint( float dt )
 	{

@@ -255,4 +255,13 @@ public sealed class Interactable : Component
 	{
 		SetHighlighted( false );
 	}
+
+	protected override void OnStart()
+	{
+		// Переносимые предметы: любой игрок должен уметь забрать владение (иначе другие не видят, как предмет несут).
+		// Менять режим может только владелец (обычно хост), поэтому делаем это у него.
+		bool carryable = Actions.Exists( a => a is not null && a.Type == InteractionType.Carry );
+		if ( carryable && Network.Active && !IsProxy )
+			GameObject.Network.SetOwnerTransfer( OwnerTransfer.Takeover );
+	}
 }

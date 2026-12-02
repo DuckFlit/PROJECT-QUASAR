@@ -1,0 +1,248 @@
+@using System
+@using System.Linq
+@using Sandbox
+@using Sandbox.UI
+@inherits PanelComponent
+
+@*
+	Экран смерти и боевые индикаторы.
+	 - направление попаданий (дуги вокруг центра)
+	 - лежит: кардиомонитор с бегущей ЭКГ, пульс угасает и обрывается; затем "клиническая смерть"
+	 - ожидание помощи / удержание прыжка для возрождения
+	 - затемнение при возрождении, надпись "вас поднял ..."
+	Данные берёт из FpsPlayer (FpsPlayer.Death.cs). Добавляется к HUD автоматически.
+*@
+
+<root>
+	@* ---------- Индикаторы направления урона ---------- *@
+	@if ( _player is not null && !_player.IsDead )
+	{
+		<div class="hit-ring">
+			@foreach ( var hit in _player.HitIndicators )
+			{
+				float a = MathX.Clamp( 1f - hit.Age / 1.6f, 0f, 1f ) * hit.Strength;
+				<div class="hit-pivot" style="transform: rotate( @( hit.WorldYaw.ToString( "F0" ) )deg ); opacity: @( a.ToString( "F2" ) );">
+					<div class="hit-arc"></div>
+				</div>
+			}
+		</div>
+	}
+
+	@* ---------- Экран смерти ---------- *@
+	@if ( _player is not null && _player.IsDead )
+	{
+		<div class="death-root @( _flat ? "flat" : "" )" style="opacity: @( _deathIn.ToString( "F2" ) );">
+			<div class="death-shade"></div>
+
+			<div class="death-center">
+				<div class="death-kicker">@( _flat ? "ПУЛЬС НЕ ОПРЕДЕЛЯЕТСЯ" : "ТЯЖЁЛОЕ РАНЕНИЕ" )</div>
+				<div class="death-title">@( _flat ? "КЛИНИЧЕСКАЯ СМЕРТЬ" : "КРИТИЧЕСКОЕ СОСТОЯНИЕ" )</div>
+
+				<div class="monitor">
+					<div class="monitor-head">
+						<span class="mon-label">ECG · II</span>
+						<span class="mon-time">@FormatTime( _player.TimeDown )</span>
+						<div class="mon-hr">
+							<span class="mon-hr-label">ЧСС</span>
+							<span class="mon-hr-val @( _beatFlash > 0.5f ? "beat" : "" )">@( _flat ? "---" : _player.HeartRate.ToString( "F0" ) )</span>
+						</div>
+					</div>
+
+					<div class="monitor-screen">
+						<div class="grid-h" style="top: 22px;"></div>
+						<div class="grid-h" style="top: 55px;"></div>
+						<div class="grid-h" style="top: 88px;"></div>
+
+						@for ( int i = 0; i < Cols; i++ )
+						{
+							if ( !_has[i] || InGap( i ) ) continue;
+
+							int prev = (i - 1 + Cols) % Cols;
+							float y1 = ToY( _ys[i] );
+							float y0 = _has[prev] && !InGap( prev ) ? ToY( _ys[prev] ) : y1;
+							float top = MathF.Min( y0, y1 );
+							float hgt = MathF.Abs( y1 - y0 ) + 2.2f;
+							int age = (_headCol - i + Cols) % Cols;
+							float op = 1f - age / (float)Cols * 0.75f;
+
+							<div class="trace" style="left: @( (i * ColW).ToString( "F1" ) )px; top: @( top.ToString( "F1" ) )px; height: @( hgt.ToString( "F1" ) )px; opacity: @( op.ToString( "F2" ) );"></div>
+						}
+
+						<div class="sweep" style="left: @( (_headCol * ColW + ColW).ToString( "F1" ) )px;"></div>
+					</div>
+
+					<div class="monitor-foot">
+						<span class="mon-status">@( _flat ? "АСИСТОЛИЯ" : _player.HeartRate > 100f ? "ТАХИКАРДИЯ" : "БРАДИКАРДИЯ" )</span>
+						<span class="mon-spo">SpO₂ @( _flat ? "--" : MathX.Lerp( 97f, 71f, MathX.Clamp( _player.TimeDown / MathF.Max( _player.DyingDuration, 0.1f ), 0f, 1f ) ).ToString( "F0" ) )%</span>
+					</div>
+				</div>
+
+				@if ( _player.AllowRevive )
+				{
+					<div class="death-hint">Союзники могут поднять вас: удержание [@_useKey] рядом с телом</div>
+				}
+			</div>
+
+			<div class="respawn-box @( _canRespawn ? "" : "locked" )">
+				<div class="respawn-row">
+					<span class="respawn-key">@_jumpKey</span>
+					<span class="respawn-text">@( _player.Life == LifeState.Respawning ? "ВОЗРОЖДЕНИЕ..." : _canRespawn ? "УДЕРЖИВАЙТЕ, ЧТОБЫ ВОЗРОДИТЬСЯ" : "ПОДОЖДИТЕ..." )</span>
+				</div>
+				<div class="respawn-track">
+					<div class="respawn-fill" style="width: @( (_player.RespawnProgress * 100f).ToString( "F1" ) )%;"></div>
+				</div>
+			</div>
+		</div>
+	}
+
+	@* ---------- Подняли ---------- *@
+	@if ( _player is not null && !_player.IsDead && _player.SinceRevived < 3f && !string.IsNullOrEmpty( _player.LastRevivedBy ) )
+	{
+		<div class="toast" style="opacity: @( MathX.Clamp( 3f - _player.SinceRevived, 0f, 1f ).ToString( "F2" ) );">
+			<span class="toast-tag">МЕД</span>
+			<span class="toast-text">ВАС ПОДНЯЛ: @_player.LastRevivedBy.ToUpperInvariant()</span>
+		</div>
+	}
+
+	@* ---------- Затемнение ---------- *@
+	@if ( _player is not null && _player.ScreenFade > 0.001f )
+	{
+		<div class="fade" style="opacity: @( _player.ScreenFade.ToString( "F3" ) );"></div>
+	}
+</root>
+
+@code {
+	const int Cols = 150;
+	const float ColW = 3.2f;
+	const float ScreenH = 110f;
+	const float Mid = 66f;
+	const float SweepSeconds = 2.6f;
+	const int GapCols = 7;
+
+	private FpsPlayer _player;
+
+	private readonly float[] _ys = new float[Cols];
+	private readonly bool[] _has = new bool[Cols];
+	private float _headPos;
+	private int _headCol;
+	private float _lastCycles;
+	private float _lastAmp;
+	private bool _wasDead;
+	private float _deathIn;
+	private float _beatFlash;
+	private bool _flat;
+	private bool _canRespawn;
+	private int _frame;
+	private string _jumpKey = "SPACE";
+	private string _useKey = "F";
+
+	protected override void OnStart()
+	{
+		_player = Components.GetInAncestorsOrSelf<FpsPlayer>();
+		_jumpKey = KeyLabel( "Jump", "SPACE" );
+		_useKey = KeyLabel( "Use", "F" );
+	}
+
+	static string KeyLabel( string action, string fallback )
+	{
+		var k = Input.GetButtonOrigin( action );
+		return string.IsNullOrWhiteSpace( k ) ? fallback : k.ToUpperInvariant();
+	}
+
+	protected override void OnUpdate()
+	{
+		if ( IsProxy || _player is null ) return;
+
+		_frame++;
+		float dt = Time.Delta;
+		bool dead = _player.IsDead;
+
+		if ( !dead )
+		{
+			_wasDead = false;
+			_deathIn = 0f;
+			return;
+		}
+
+		if ( !_wasDead )
+		{
+			// Новый экран смерти: чистый монитор
+			_wasDead = true;
+			Array.Clear( _has );
+			_headPos = 0f;
+			_headCol = 0;
+			_lastCycles = _player.HeartCycles;
+			_lastAmp = _player.HeartAmplitude;
+		}
+
+		_deathIn = MathF.Min( 1f, _deathIn + dt * 2.5f );
+		_flat = _player.IsFlatlined;
+		_canRespawn = _player.TimeDown >= _player.RespawnMinDelay;
+		_beatFlash = _player.HeartbeatPulse;
+
+		// Развёртка: заполняем все столбцы, через которые прошла "голова" за кадр
+		float c1 = _player.HeartCycles;
+		float a1 = _player.HeartAmplitude;
+		float advance = dt * Cols / SweepSeconds;
+		int startCol = (int)MathF.Floor( _headPos );
+		int steps = (int)MathF.Floor( _headPos + advance ) - startCol;
+
+		for ( int k = 1; k <= steps; k++ )
+		{
+			float f = k / (float)steps;
+			float cyc = MathX.Lerp( _lastCycles, c1, f );
+			float amp = MathX.Lerp( _lastAmp, a1, f );
+			float noise = (MathF.Sin( (_frame + k) * 12.9898f ) * 43758.5453f) % 1f * 0.025f;
+
+			int col = (startCol + k) % Cols;
+			_ys[col] = Ecg( cyc - MathF.Floor( cyc ) ) * amp + noise;
+			_has[col] = true;
+		}
+
+		_headPos = (_headPos + advance) % Cols;
+		_headCol = (int)MathF.Floor( _headPos );
+		_lastCycles = c1;
+		_lastAmp = a1;
+	}
+
+	/// <summary>Форма комплекса P-QRS-T, фаза 0..1.</summary>
+	static float Ecg( float p )
+	{
+		return 0.12f * G( p, 0.10f, 0.025f )
+			- 0.14f * G( p, 0.20f, 0.009f )
+			+ 1.00f * G( p, 0.23f, 0.011f )
+			- 0.28f * G( p, 0.26f, 0.011f )
+			+ 0.32f * G( p, 0.45f, 0.040f );
+	}
+
+	static float G( float x, float mu, float sd )
+	{
+		float d = x - mu;
+		return MathF.Exp( -(d * d) / (2f * sd * sd) );
+	}
+
+	static float ToY( float v ) => MathX.Clamp( Mid - v * 48f, 2f, ScreenH - 4f );
+
+	bool InGap( int col ) => ((col - _headCol + Cols) % Cols) is > 0 and <= GapCols;
+
+	static string FormatTime( float s )
+	{
+		int t = (int)s;
+		return $"{t / 60:00}:{t % 60:00}";
+	}
+
+	protected override int BuildHash()
+	{
+		var hc = new HashCode();
+		hc.Add( _player?.IsDead ?? false );
+		hc.Add( _player?.HitIndicators.Count ?? 0 );
+		hc.Add( (int)((_player?.ScreenFade ?? 0f) * 100f) );
+		hc.Add( (int)(_player?.SinceRevived ?? 99f) );
+
+		// Пока что-то анимируется, перерисовываем каждый кадр
+		bool animating = _player is not null && (_player.IsDead || _player.HitIndicators.Count > 0 || _player.ScreenFade > 0.001f || _player.SinceRevived < 3f);
+		if ( animating ) hc.Add( _frame );
+
+		return hc.ToHashCode();
+	}
+}

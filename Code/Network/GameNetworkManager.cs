@@ -117,7 +117,8 @@ public sealed class GameNetworkManager : Component, Component.INetworkListener
 		return player;
 	}
 
-	Transform PickSpawnTransform()
+	/// <summary>Свободная точка появления (используется при спавне и возрождении).</summary>
+	public Transform PickSpawnTransform()
 	{
 		var points = SpawnPoints.Where( p => p.IsValid() ).Select( p => p.WorldTransform ).ToList();
 

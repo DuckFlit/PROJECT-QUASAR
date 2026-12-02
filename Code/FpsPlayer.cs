@@ -377,6 +377,7 @@ public sealed partial class FpsPlayer : Component
 		fov = BaseFov;
 
 		CreateBody();
+		SetupLife();
 		currentEyeHeight = EyeHeight;
 		eyeSmoothTime = CrouchSmoothTime;
 		smoothZ = WorldPosition.z;
@@ -395,6 +396,8 @@ public sealed partial class FpsPlayer : Component
 		Health = MaxHealth;
 		Stamina = MaxStamina;
 		Stance = PlayerStance.Stand;
+		Life = LifeState.Alive;
+		EnsureLifeOverlay();
 
 		// Проверяем, что действия существуют (иначе клавиши молча не работали бы)
 		leanActionsOk = ActionExists( LeanLeftAction ) && ActionExists( LeanRightAction );
@@ -421,6 +424,8 @@ public sealed partial class FpsPlayer : Component
 		if ( cc is null ) return;
 
 		UpdateBodyVisibility();
+		UpdateRagdoll();
+		UpdateReviveInteract();
 
 		if ( IsProxy )
 		{
@@ -429,6 +434,18 @@ public sealed partial class FpsPlayer : Component
 		}
 
 		float dt = Time.Delta;
+
+		UpdateLife( dt );
+
+		if ( IsDead )
+		{
+			// Лежим: ни взгляда, ни движения; камера смерти и экран смерти
+			leanInput = 0f;
+			fastRunLatched = false;
+			isSlowWalking = false;
+			UpdateCamera();
+			return;
+		}
 
 		UpdateLook( dt );
 
@@ -533,6 +550,12 @@ public sealed partial class FpsPlayer : Component
 
 		float dt = Time.Delta;
 
+		if ( IsDead )
+		{
+			UpdateDeadPhysics( dt );
+			return;
+		}
+
 		// Во время вольта/перелазки физику ведёт траектория (UpdateClimb)
 		if ( climb != ClimbState.None )
 		{
@@ -581,7 +604,7 @@ public sealed partial class FpsPlayer : Component
 			else
 			{
 				cc.Accelerate( wishVelocity );
-				cc.ApplyFriction( GroundFriction );
+				cc.ApplyFriction( GroundFriction, GroundStopSpeed );
 			}
 
 			bool wantsJump = !holdJump && (sinceJumpPressed < JumpBuffer || climbPending);
@@ -681,6 +704,14 @@ public sealed partial class FpsPlayer : Component
 			pitchVelocity = MathF.Min( impact * 0.22f, 120f ) * LandingPitchKick;
 
 			BroadcastMoveSound( (int)MoveSound.Land, MathX.Clamp( impact / 500f, 0.3f, 1.3f ) );
+
+			// Тяжёлое приземление: лёгкий крен на случайную ногу и тряска
+			float heavy = MathX.Clamp( (impact - 250f) / 400f, 0f, 1f );
+			if ( heavy > 0f )
+			{
+				roll += (Random.Shared.Next( 0, 2 ) == 0 ? -1f : 1f) * 2.5f * heavy * CameraMotion;
+				AddShake( 0.35f * heavy );
+			}
 
 			// Жёсткое приземление: на секунду тяжелее двигаться
 			if ( fallSpeed > HardLandingSpeed )

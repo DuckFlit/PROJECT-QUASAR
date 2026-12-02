@@ -142,7 +142,7 @@
 	{
 		if ( IsProxy ) return;
 
-		if ( _player is not null && _player.IsClimbing )
+		if ( _player is not null && (_player.IsClimbing || _player.IsDead) )
 		{
 			DropCarried( false );
 			ClearTarget();
@@ -302,6 +302,26 @@ private void TryStartCarry( Interactable target )
 		var rb = target.Components.GetInAncestorsOrSelf<Rigidbody>();
 		if ( rb is null ) return;
 
+		// Сеть: физику предмета считает только его владелец, остальные видят копию.
+		// Чтобы все видели, как ты несёшь предмет, сначала забираем владение им.
+		var net = rb.GameObject.Network;
+		if ( net.Active )
+		{
+			// Предмет уже несёт другой игрок
+			if ( rb.GameObject.Tags.Has( "carried" ) && net.IsProxy )
+				return;
+
+			if ( net.IsProxy )
+				net.TakeOwnership();
+
+			if ( net.IsProxy )
+			{
+				Log.Warning( $"[Carry] Не удалось забрать владение '{rb.GameObject.Name}': проверь Owner Transfer = Takeover у объекта." );
+				return;
+			}
+		}
+
+		rb.GameObject.Tags.Add( "carried" );
 		_carriedObject = rb.GameObject;
 		_carriedInteractable = target;
 		_carriedBody = rb;
@@ -420,6 +440,11 @@ private void DropCarried( bool throwForward )
 			}
 		}
 
+		// Владение оставляем у себя: полёт после броска досчитывает тот, кто бросил,
+		// и все видят одну и ту же траекторию. Следующий, кто возьмёт предмет, заберёт владение.
+		if ( _carriedObject is not null && _carriedObject.IsValid() )
+			_carriedObject.Tags.Remove( "carried" );
+
 		_carriedObject = null;
 		_carriedInteractable = null;
 		_carriedBody = null;
@@ -448,6 +473,10 @@ else
 		foreach ( var item in Scene.GetAllComponents<Interactable>() )
 		{
 			if ( !item.Active || !item.GameObject.Active )
+				continue;
+
+			// Свой игрок (например, "поднять раненого" на себе) не цель
+			if ( item.GameObject == playerRoot )
 				continue;
 
 			var targetPos = item.TargetPosition;

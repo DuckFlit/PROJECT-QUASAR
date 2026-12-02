@@ -1,0 +1,305 @@
+LifeOverlay {
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	pointer-events: none;
+	z-index: 60;
+	font-family: Inter, Roboto, sans-serif;
+}
+
+/* ================= Направление урона ================= */
+.hit-ring {
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	width: 0px;
+	height: 0px;
+}
+
+.hit-pivot {
+	position: absolute;
+	left: -120px;
+	top: -120px;
+	width: 240px;
+	height: 240px;
+	transform-origin: 50% 50%;
+}
+
+.hit-arc {
+	position: absolute;
+	left: 85px;
+	top: 0px;
+	width: 70px;
+	height: 7px;
+	border-radius: 4px;
+	background: linear-gradient( to right, rgba( 210, 40, 30, 0 ), rgba( 230, 50, 35, 0.95 ), rgba( 210, 40, 30, 0 ) );
+	box-shadow: 0 0 12px rgba( 230, 40, 30, 0.7 );
+}
+
+/* ================= Экран смерти ================= */
+.death-root {
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+
+.death-shade {
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: radial-gradient( circle, rgba( 20, 0, 0, 0.15 ) 0%, rgba( 8, 0, 0, 0.72 ) 70%, rgba( 0, 0, 0, 0.9 ) 100% );
+}
+
+.death-root.flat .death-shade {
+	background: radial-gradient( circle, rgba( 0, 0, 0, 0.35 ) 0%, rgba( 0, 0, 0, 0.82 ) 65%, rgba( 0, 0, 0, 0.95 ) 100% );
+}
+
+.death-center {
+	flex-direction: column;
+	align-items: center;
+	gap: 10px;
+	margin-top: 60px;
+}
+
+.death-kicker {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 4px;
+	color: rgba( 255, 120, 100, 0.85 );
+}
+
+.death-title {
+	font-size: 38px;
+	font-weight: 800;
+	letter-spacing: 6px;
+	color: #f2e9e6;
+	text-shadow: 0 0 24px rgba( 200, 30, 20, 0.6 );
+}
+
+.death-root.flat .death-title {
+	color: #d9d9d9;
+	text-shadow: 0 0 20px rgba( 255, 255, 255, 0.15 );
+}
+
+.death-hint {
+	margin-top: 6px;
+	font-size: 12px;
+	color: rgba( 230, 230, 225, 0.6 );
+	letter-spacing: 0.5px;
+}
+
+/* ---------- Кардиомонитор ---------- */
+.monitor {
+	flex-direction: column;
+	width: 508px;
+	padding: 10px 14px 10px 14px;
+	background-color: rgba( 6, 10, 8, 0.88 );
+	border: 1px solid rgba( 90, 255, 150, 0.18 );
+	border-top: 2px solid rgba( 90, 255, 150, 0.55 );
+	margin-top: 8px;
+}
+
+.death-root.flat .monitor {
+	border-color: rgba( 255, 70, 60, 0.25 );
+	border-top: 2px solid rgba( 255, 70, 60, 0.7 );
+}
+
+.monitor-head {
+	flex-direction: row;
+	align-items: center;
+	gap: 12px;
+	margin-bottom: 6px;
+}
+
+.mon-label,
+.mon-time {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 10px;
+	font-weight: 700;
+	color: rgba( 120, 255, 170, 0.6 );
+	letter-spacing: 1px;
+}
+
+.mon-hr {
+	margin-left: auto;
+	flex-direction: row;
+	align-items: flex-end;
+	gap: 6px;
+}
+
+.mon-hr-label {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 10px;
+	font-weight: 700;
+	color: rgba( 120, 255, 170, 0.6 );
+	margin-bottom: 4px;
+}
+
+.mon-hr-val {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 28px;
+	font-weight: 700;
+	color: #6dffa6;
+	transition: color 0.1s ease-out;
+}
+
+.mon-hr-val.beat {
+	color: #e9fff1;
+}
+
+.death-root.flat .mon-hr-val,
+.death-root.flat .mon-label,
+.death-root.flat .mon-time,
+.death-root.flat .mon-hr-label {
+	color: #ff5b4d;
+}
+
+.monitor-screen {
+	position: relative;
+	width: 480px;
+	height: 110px;
+	overflow: hidden;
+	background-color: rgba( 0, 0, 0, 0.55 );
+}
+
+.grid-h {
+	position: absolute;
+	left: 0;
+	right: 0;
+	height: 1px;
+	background-color: rgba( 90, 255, 150, 0.07 );
+}
+
+.trace {
+	position: absolute;
+	width: 3.8px;
+	background-color: #6dffa6;
+	box-shadow: 0 0 6px rgba( 80, 255, 150, 0.8 );
+}
+
+.death-root.flat .trace {
+	background-color: #ff5b4d;
+	box-shadow: 0 0 6px rgba( 255, 80, 60, 0.8 );
+}
+
+.sweep {
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	width: 2px;
+	background-color: rgba( 180, 255, 210, 0.35 );
+}
+
+.monitor-foot {
+	flex-direction: row;
+	justify-content: space-between;
+	margin-top: 6px;
+}
+
+.mon-status,
+.mon-spo {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 10px;
+	font-weight: 700;
+	letter-spacing: 1.5px;
+	color: rgba( 120, 255, 170, 0.75 );
+}
+
+.death-root.flat .mon-status,
+.death-root.flat .mon-spo {
+	color: #ff5b4d;
+}
+
+/* ---------- Возрождение ---------- */
+.respawn-box {
+	position: absolute;
+	bottom: 70px;
+	flex-direction: column;
+	align-items: center;
+	gap: 8px;
+}
+
+.respawn-box.locked {
+	opacity: 0.4;
+}
+
+.respawn-row {
+	flex-direction: row;
+	align-items: center;
+	gap: 10px;
+}
+
+.respawn-key {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 11px;
+	font-weight: 700;
+	color: #0b0d0c;
+	background-color: #e8ece4;
+	padding: 3px 8px;
+}
+
+.respawn-text {
+	font-size: 13px;
+	font-weight: 700;
+	letter-spacing: 2px;
+	color: #e8ece4;
+}
+
+.respawn-track {
+	width: 300px;
+	height: 3px;
+	background-color: rgba( 255, 255, 255, 0.15 );
+}
+
+.respawn-fill {
+	height: 100%;
+	background-color: #e8ece4;
+}
+
+/* ================= Подняли ================= */
+.toast {
+	position: absolute;
+	top: 90px;
+	left: 50%;
+	transform: translateX( -50% );
+	flex-direction: row;
+	align-items: center;
+	gap: 8px;
+	padding: 6px 14px;
+	background-color: rgba( 11, 13, 12, 0.85 );
+	border-left: 2px solid #6dffa6;
+}
+
+.toast-tag {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 10px;
+	font-weight: 700;
+	color: #6dffa6;
+}
+
+.toast-text {
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 1.5px;
+	color: #f0f4ec;
+}
+
+/* ================= Затемнение ================= */
+.fade {
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-color: black;
+}
