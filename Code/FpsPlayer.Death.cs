@@ -305,10 +305,62 @@ public sealed partial class FpsPlayer
 		hitIndicators.Clear();
 		DamageFlash = 0f;
 		RespawnProgress = 0f;
+		ResetSpawnSafety();
 		Life = LifeState.Alive;
 		SinceRespawned = 0;
 
 		OnRespawned?.Invoke();
+	}
+
+	// ---------------------------------------------------------------
+	// Защита при появлении
+	// ---------------------------------------------------------------
+
+	/// <summary>
+	/// Сколько секунд после появления игрок может висеть на месте, ожидая пол под ногами.
+	/// У подключившегося клиента коллизия карты может появиться на несколько кадров позже игрока.
+	/// </summary>
+	[Property, Group( "Spawn" ), Range( 0f, 15f )] public float SpawnSettleTimeout { get; set; } = 6f;
+
+	/// <summary>Упал ниже этой высоты (провалился сквозь карту) = перенос на точку появления.</summary>
+	[Property, Group( "Spawn" )] public float KillZ { get; set; } = -8000f;
+
+	bool spawnSettled;
+	TimeSince sinceSpawnStart;
+
+	void ResetSpawnSafety()
+	{
+		spawnSettled = false;
+		sinceSpawnStart = 0;
+	}
+
+	/// <summary>true = физику в этом тике не считаем (ждём пол или только что вернули на точку).</summary>
+	bool UpdateSpawnSafety()
+	{
+		if ( WorldPosition.z < KillZ )
+		{
+			Log.Warning( $"[FpsPlayer] Провалился под карту ({WorldPosition}), возвращаю на точку появления." );
+			DoRespawn();
+			return true;
+		}
+
+		if ( spawnSettled ) return false;
+
+		var from = WorldPosition + Vector3.Up * 16f;
+		var tr = TraceRay( from, from + Vector3.Down * 2048f );
+
+		if ( tr.Hit || sinceSpawnStart > SpawnSettleTimeout )
+		{
+			spawnSettled = true;
+			if ( !tr.Hit )
+				Log.Warning( "[FpsPlayer] Под точкой появления нет пола: проверь SpawnPoint и коллизию карты." );
+			return false;
+		}
+
+		// Пола ещё нет: висим, не набирая скорость падения
+		cc.Velocity = Vector3.Zero;
+		PublishNetState();
+		return true;
 	}
 
 	// ---------------------------------------------------------------

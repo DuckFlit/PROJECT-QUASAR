@@ -383,16 +383,43 @@ public sealed partial class FpsPlayer : Component
 		smoothZ = WorldPosition.z;
 		proxyLastPos = WorldPosition;
 
-		if ( IsProxy )
+		// Остальное (HUD, здоровье, экран смерти) настраивается в UpdateLocalPlayer(), когда
+		// известно, чей это игрок. Здесь это ещё неизвестно: хост клонирует префаб и только потом
+		// отдаёт его подключившемуся (NetworkSpawn), и в этот момент объект ещё "свой" для хоста.
+		UpdateLocalPlayer();
+	}
+
+	bool localReady;
+	bool panelsShown = true;
+
+	/// <summary>
+	/// Каждый кадр: HUD рисуется только у владельца, локальная инициализация выполняется один раз,
+	/// когда объект точно наш (офлайн или уже заспавнен в сети и не прокси).
+	/// </summary>
+	void UpdateLocalPlayer()
+	{
+		bool mine = !IsProxy && (!Networking.IsActive || GameObject.Network.Active);
+
+		// HUD, чат и подсказки чужого игрока не должны рисоваться на твоём экране.
+		// Выключаем только экранные панели: сами компоненты (например, RpChat) должны
+		// продолжать принимать Rpc, иначе чат от этого игрока не дойдёт.
+		if ( panelsShown != mine )
 		{
-			// HUD, чат и подсказки чужого игрока не должны рисоваться на твоём экране.
-			// Выключаем только экранные панели: сами компоненты (например, RpChat) должны
-			// продолжать принимать Rpc, иначе чат от этого игрока не дойдёт.
+			panelsShown = mine;
 			foreach ( var panel in Components.GetAll<ScreenPanel>( FindMode.EverythingInSelfAndDescendants ) )
-				panel.Enabled = false;
-			return;
+				panel.Enabled = mine;
 		}
 
+		if ( mine && !localReady )
+		{
+			localReady = true;
+			InitLocalPlayer();
+		}
+	}
+
+	void InitLocalPlayer()
+	{
+		ResetSpawnSafety();
 		Health = MaxHealth;
 		Stamina = MaxStamina;
 		Stance = PlayerStance.Stand;
@@ -426,12 +453,15 @@ public sealed partial class FpsPlayer : Component
 		UpdateBodyVisibility();
 		UpdateRagdoll();
 		UpdateReviveInteract();
+		UpdateLocalPlayer();
 
 		if ( IsProxy )
 		{
 			UpdateProxy();
 			return;
 		}
+
+		if ( !localReady ) return;
 
 		float dt = Time.Delta;
 
@@ -546,9 +576,12 @@ public sealed partial class FpsPlayer : Component
 	// ---------------------------------------------------------------
 	protected override void OnFixedUpdate()
 	{
-		if ( IsProxy || cc is null ) return;
+		if ( IsProxy || cc is null || !localReady ) return;
 
 		float dt = Time.Delta;
+
+		if ( UpdateSpawnSafety() )
+			return;
 
 		if ( IsDead )
 		{
