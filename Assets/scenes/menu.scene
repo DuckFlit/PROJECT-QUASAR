@@ -2388,6 +2388,14 @@
               },
               "TrackName": "Кино - Кончится Лето",
               "Frequency": "93.4 FM"
+            },
+            {
+              "Sound": {
+                "Id": "2bba9d79-f5b9-4578-bedf-a30e93b7db4b",
+                "Path": "sounds/menu_radio/in_the_end.sound"
+              },
+              "TrackName": "Linkin Park - In the end",
+              "Frequency": "238.4 FM"
             }
           ],
           "Volume": 1.5
@@ -2543,7 +2551,7 @@
           ],
           "DebrisScaleMax": 4.5,
           "DebrisScaleMin": 1.5,
-          "FlashColor": "0.74884,0.17415,0.26993,1",
+          "FlashColor": "0.09504,0.42559,0.88837,1",
           "HeightSpread": 700,
           "HoverReactionStrength": 0.85,
           "HoverTremorStrength": 0.14,
