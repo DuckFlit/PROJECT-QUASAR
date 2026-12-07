@@ -1,0 +1,13 @@
+// THIS FILE IS AUTO-GENERATED
+
+Layer0
+{
+	shader "shaders/anomaly_aura.shader"
+
+	//---- Aura ----
+	g_flDarkness "1.000"
+	g_flMistIntensity "3.000"
+	g_flSpeed "0.316"
+	g_vMistColor "[0.450980 0.521569 0.560784 0.000000]"
+	g_vShadowColor "[0.039216 0.050980 0.070588 0.000000]"
+}

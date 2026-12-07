@@ -1,0 +1,26 @@
+{
+  "guid": "0308a629-ebe4-4b8b-b25e-b627f7f577d7",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Riftaura",
+      "Type": "material",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "riftaura",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {}
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

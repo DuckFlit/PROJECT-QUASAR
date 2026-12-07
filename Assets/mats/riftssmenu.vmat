@@ -1,0 +1,18 @@
+// THIS FILE IS AUTO-GENERATED
+
+Layer0
+{
+	shader "shaders/anomaly_rift.shader"
+
+	//---- Atmosphere ----
+	g_flFogBlend "0.487"
+	g_flRadiationGrain "0.055"
+	g_vRiftFogColor "[0.443137 0.447059 0.470588 1.000000]"
+
+	//---- Rift ----
+	g_flCoreWidth "0.303"
+	g_flEdgeIntensity "2.517"
+	g_flSpeed "0.606"
+	g_vDeepColor "[0.141176 0.121569 0.180392 0.000000]"
+	g_vEdgeColor "[0.521569 0.619608 0.658824 0.000000]"
+}
