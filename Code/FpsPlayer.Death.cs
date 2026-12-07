@@ -146,7 +146,9 @@ public sealed partial class FpsPlayer
 			return;
 		}
 
-		hud.GameObject.Components.Create<LifeOverlay>();
+		// Локальный компонент: не должен уйти в снимок объекта для подключившихся позже
+		var overlay = hud.GameObject.Components.Create<LifeOverlay>();
+		overlay.Flags |= ComponentFlags.NotNetworked;
 	}
 
 	/// <summary>Физика лежащего: только гравитация и трение (тело осталось там, где упало).</summary>
@@ -283,6 +285,8 @@ public sealed partial class FpsPlayer
 		ResetSpawnSafety();
 		Life = LifeState.Alive;
 		SinceRespawned = 0;
+		HandsUp = false;
+		HostOnRespawned(); // стяжки и конвой снимает хост
 
 		OnRespawned?.Invoke();
 	}
@@ -462,6 +466,9 @@ public sealed partial class FpsPlayer
 			fxVignette = cam.GameObject.Components.GetOrCreate<Vignette>();
 			fxColor = cam.GameObject.Components.GetOrCreate<ColorAdjustments>();
 			fxChroma = cam.GameObject.Components.GetOrCreate<ChromaticAberration>();
+			fxVignette.Flags |= ComponentFlags.NotNetworked;
+			fxColor.Flags |= ComponentFlags.NotNetworked;
+			fxChroma.Flags |= ComponentFlags.NotNetworked;
 			fxColor.Brightness = 1f;
 			fxColor.Contrast = 1f;
 		}

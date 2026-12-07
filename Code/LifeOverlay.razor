@@ -95,6 +95,26 @@
 		</div>
 	}
 
+	@* ---------- Своё состояние: руки вверх, связан, ведут ---------- *@
+	@if ( Show && !_player.IsDead && (_player.HandsUp || _player.IsRestrained) )
+	{
+		<div class="self-status @( _player.IsRestrained ? "bad" : "" )">
+			<div class="self-line">
+				<span class="self-tag">@( _player.IsRestrained ? "СТЯЖКИ" : "ПОЗА" )</span>
+				<span class="self-text">@SelfStatusText()</span>
+			</div>
+			@if ( _player.IsRestrained && _player.BreakFreeTime > 0f )
+			{
+				<div class="self-hint">УДЕРЖИВАЙТЕ @_useKey, ЧТОБЫ ВЫРВАТЬСЯ</div>
+				<div class="self-track"><div class="self-fill" style="width: @( (_player.BreakFreeProgress * 100f).ToString( "F1" ) )%;"></div></div>
+			}
+			else if ( _player.HandsUp )
+			{
+				<div class="self-hint">@_surrenderKey — ОПУСТИТЬ РУКИ</div>
+			}
+		</div>
+	}
+
 	@* ---------- Уведомления (подняли, знакомство, осмотр, отказ) ---------- *@
 	@if ( Show && _player.Notices.Count > 0 )
 	{
@@ -144,12 +164,25 @@
 	private int _frame;
 	private string _jumpKey = "SPACE";
 	private string _useKey = "F";
+	private string _surrenderKey = "H";
+
+	string SelfStatusText()
+	{
+		if ( _player.IsRestrained )
+		{
+			if ( !_player.IsEscorted ) return "РУКИ СВЯЗАНЫ";
+			var esc = FpsPlayer.FindPlayer( Scene, _player.EscortedBy );
+			return "РУКИ СВЯЗАНЫ · ВАС ВЕДЁТ: " + (esc is not null ? esc.NameFor( _player ).ToUpperInvariant() : "КТО-ТО");
+		}
+		return "РУКИ ПОДНЯТЫ";
+	}
 
 	protected override void OnStart()
 	{
 		_player = Components.GetInAncestorsOrSelf<FpsPlayer>();
 		_jumpKey = KeyLabel( "Jump", "SPACE" );
 		_useKey = KeyLabel( "Use", "F" );
+		_surrenderKey = KeyLabel( _player?.SurrenderAction ?? "Surrender", "H" );
 	}
 
 	static string KeyLabel( string action, string fallback )
@@ -247,6 +280,10 @@
 		hc.Add( _player?.HitIndicators.Count ?? 0 );
 		hc.Add( (int)((_player?.ScreenFade ?? 0f) * 100f) );
 		hc.Add( _player?.NoticeVersion ?? 0 );
+		hc.Add( _player?.HandsUp ?? false );
+		hc.Add( _player?.IsRestrained ?? false );
+		hc.Add( _player?.EscortedBy ?? default );
+		hc.Add( (int)((_player?.BreakFreeProgress ?? 0f) * 100f) );
 
 		// Пока что-то анимируется, перерисовываем каждый кадр
 		bool animating = _player is not null && (_player.IsDead || _player.HitIndicators.Count > 0 || _player.ScreenFade > 0.001f || _player.Notices.Count > 0);

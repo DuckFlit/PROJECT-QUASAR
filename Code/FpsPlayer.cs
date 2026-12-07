@@ -285,7 +285,7 @@ public sealed partial class FpsPlayer : Component
 	/// Растёт до 1 за SprintOutTime / FastSprintOutTime. Будущее оружие стреляет только при 1.
 	/// </summary>
 	public float WeaponReadiness { get; private set; } = 1f;
-	public bool CanUseWeapon => WeaponReadiness >= 0.999f && !IsDead;
+	public bool CanUseWeapon => WeaponReadiness >= 0.999f && !IsDead && !HandsUp && !IsRestrained;
 
 	/// <summary>Скорость, которую видят все (у других игроков считается по движению модели).</summary>
 	public Vector3 Velocity => IsProxy ? proxyVel : (cc?.Velocity ?? Vector3.Zero);
@@ -426,6 +426,7 @@ public sealed partial class FpsPlayer : Component
 		Stance = PlayerStance.Stand;
 		Life = LifeState.Alive;
 		EnsureLifeOverlay();
+		InitRestraintInput();
 
 		// Проверяем, что действия существуют (иначе клавиши молча не работали бы)
 		leanActionsOk = ActionExists( LeanLeftAction ) && ActionExists( LeanRightAction );
@@ -454,6 +455,7 @@ public sealed partial class FpsPlayer : Component
 		UpdateBodyVisibility();
 		UpdateRagdoll();
 		UpdatePersonInteract();
+		UpdateRestraintHost();
 		UpdateLocalPlayer();
 
 		if ( IsProxy )
@@ -468,6 +470,7 @@ public sealed partial class FpsPlayer : Component
 
 		UpdateLife( dt );
 		UpdateNotices();
+		UpdateRestraintOwner( dt );
 
 		if ( IsDead )
 		{
@@ -602,12 +605,13 @@ public sealed partial class FpsPlayer : Component
 		cc.Acceleration = Acceleration * StanceAccelerationScale;
 		UpdateStance();
 		BuildWishVelocity( dt );
+		ApplyEscortMovement();
 		UpdateTacticalSprint( dt );
 		UpdateStamina( dt );
 
 		// Прыжок на препятствие = вольт или перелазка. Если препятствие впереди, но ещё далеко,
 		// прыжок откладывается: подходим к нему, а не прыгаем сразу.
-		bool climbIntent = EnableClimbing && sinceJumpPressed < ClimbIntentWindow && sinceClimbEnd > ClimbCooldown;
+		bool climbIntent = EnableClimbing && !IsRestrained && sinceJumpPressed < ClimbIntentWindow && sinceClimbEnd > ClimbCooldown;
 		var probe = climbIntent ? TryStartClimb() : ClimbProbe.None;
 
 		if ( probe == ClimbProbe.Started )
@@ -702,7 +706,7 @@ public sealed partial class FpsPlayer : Component
 		PublishNetState();
 	}
 
-	bool CanJump => !IsExhausted && !IsStanceBusy && Stance != PlayerStance.Prone && !isDiving && !IsDead;
+	bool CanJump => !IsRestrained && !IsExhausted && !IsStanceBusy && Stance != PlayerStance.Prone && !isDiving && !IsDead;
 
 	void DoJump()
 	{

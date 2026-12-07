@@ -296,7 +296,7 @@ public sealed partial class FpsPlayer
 		bool tacAvailable = TacticalSprintDuration <= 0f || tacFuel > 0.01f;
 
 		bool wantsRun = !LockInput && !IsDead && Stance == PlayerStance.Stand && DesiredStance == PlayerStance.Stand
-			&& !BlockSprint && !IsExhausted && !IsStanceBusy && !isDiving
+			&& !BlockSprint && !HandsUp && !IsRestrained && !IsExhausted && !IsStanceBusy && !isDiving
 			&& Input.Down( "Run" ) && (!ForwardOnlySprint || movingForward);
 
 		isFastRunning = wantsRun && fastRunLatched && tacAvailable;
@@ -327,6 +327,8 @@ public sealed partial class FpsPlayer
 
 		// Модификаторы
 		speed *= MoveSpeedMultiplier;
+		if ( IsRestrained ) speed *= RestrainedSpeedScale;
+		else if ( HandsUp ) speed *= HandsUpSpeedScale;
 		speed *= MathX.Lerp( 1f, LeanMoveSpeedScale, MathF.Abs( sideLean ) );
 		if ( IsExhausted ) speed *= ExhaustedSpeedScale;
 		if ( IsStanceBusy ) speed *= 0.25f;

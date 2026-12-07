@@ -50,6 +50,11 @@
 					}
 				</div>
 
+				@if ( !string.IsNullOrWhiteSpace( _current.Status ) )
+				{
+					<div class="obj-status tone-@_current.StatusTone">@_current.Status</div>
+				}
+
 				<div class="actions-list">
 					@for ( int i = 0; i < _visibleActions.Count; i++ )
 					{
@@ -144,7 +149,7 @@
 	{
 		if ( IsProxy ) return;
 
-		if ( _player is not null && (_player.IsClimbing || _player.IsDead) )
+		if ( _player is not null && (_player.IsClimbing || _player.IsDead || _player.IsRestrained) )
 		{
 			DropCarried( false );
 			ClearTarget();
@@ -590,6 +595,13 @@ protected override int BuildHash()
 		hc.Add( _selectedIndex );
 		hc.Add( _visibleActions.Count );
 		hc.Add( _current?.ObjectName );
+		hc.Add( _current?.Status );
+		hc.Add( _current?.StatusTone ?? 0 );
+		foreach ( var a in _visibleActions )
+		{
+			hc.Add( a.Title );
+			hc.Add( a.Subtitle );
+		}
 		foreach ( var r in _lockReasons ) hc.Add( r );
 		hc.Add( _isHolding );
 		hc.Add( _sinceTrigger < 0.16f );

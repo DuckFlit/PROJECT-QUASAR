@@ -118,6 +118,12 @@ public sealed class Interactable : Component
 	/// <summary>Название самого объекта в шапке карточки (например: "ЯЩИК БК", "ДВЕРЬ КПП").</summary>
 	[Property, Group( "UI" )] public string ObjectName { get; set; } = "ОБЪЕКТ";
 
+	/// <summary>Строка состояния под названием в карточке ("РАНЕН", "ЗАПЕРТО"...). Пусто = не показывается. Меняется из кода.</summary>
+	public string Status { get; set; }
+
+	/// <summary>Оттенок строки состояния: 0 обычный, 1 хороший, 2 тревожный.</summary>
+	public int StatusTone { get; set; }
+
 	/// <summary>
 	/// Принудительная подпись клавиши. Пусто (рекомендуется) = берётся реальная клавиша из настроек ввода,
 	/// поэтому ребинды и геймпад показываются правильно.
@@ -183,6 +189,12 @@ public sealed class Interactable : Component
 	/// </summary>
 	public Func<GameObject, InteractAction, bool> CanInteractCondition { get; set; }
 
+	/// <summary>
+	/// Причина блокировки из кода (для конкретного игрока). Вернёт текст = действие видно, но заблокировано
+	/// с этой причиной; null или пусто = не блокирует. Проверяется и у клиента (карточка), и у хоста.
+	/// </summary>
+	public Func<GameObject, InteractAction, string> LockCondition { get; set; }
+
 	public Vector3 TargetPosition => WorldPosition + TargetOffset;
 
 	private HighlightOutline _outline;
@@ -207,6 +219,16 @@ public sealed class Interactable : Component
 					return ActionState.Hidden;
 
 				reason = string.IsNullOrWhiteSpace( action.RequirementSubtitle ) ? "НЕТ ДОСТУПА" : action.RequirementSubtitle;
+				return ActionState.Locked;
+			}
+		}
+
+		if ( LockCondition is not null )
+		{
+			var why = LockCondition( interactor, action );
+			if ( !string.IsNullOrEmpty( why ) )
+			{
+				reason = why;
 				return ActionState.Locked;
 			}
 		}
@@ -348,7 +370,10 @@ public sealed class Interactable : Component
 		if ( on )
 		{
 			if ( !_outline.IsValid() )
+				{
 				_outline = GameObject.Components.GetOrCreate<HighlightOutline>();
+				_outline.Flags |= ComponentFlags.NotNetworked; // подсветка у каждого своя
+			}
 
 			_outline.Color = HighlightColor;
 			_outline.ObscuredColor = HighlightColor.WithAlpha( 0.12f );

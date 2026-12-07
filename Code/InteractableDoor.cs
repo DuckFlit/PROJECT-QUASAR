@@ -54,7 +54,13 @@ public sealed class InteractableDoor : Component
 	{
 		closedRotation = LocalRotation;
 
-		interact = Components.Get<Interactable>() ?? Components.Create<Interactable>();
+		interact = Components.Get<Interactable>();
+		if ( interact is null )
+		{
+			// Создаётся на каждой машине своя (не уходит в снимок сцены для подключившихся)
+			interact = Components.Create<Interactable>();
+			interact.Flags |= ComponentFlags.NotNetworked;
+		}
 		interact.ObjectName = DoorName;
 		interact.AllowConeAssist = false;
 		interact.RequireLineOfSight = true;

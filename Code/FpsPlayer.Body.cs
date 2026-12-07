@@ -170,6 +170,7 @@ public sealed partial class FpsPlayer
 	// ---------------------------------------------------------------
 	void UpdateBodyAnimation( Vector3 velocity, Vector3 wish, bool grounded )
 	{
+		UpdateHandPose();
 		if ( anim is null || ragdoll is not null ) return;
 
 		// У Citizen нет анимации лёжа: пока показываем глубокий присед.

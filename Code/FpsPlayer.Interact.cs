@@ -88,6 +88,12 @@ public sealed partial class FpsPlayer
 	{
 		if ( IsProxy || target is null || action is null ) return false;
 
+		if ( IsRestrained && !action.LocalOnly )
+		{
+			Notify( "ОТКАЗ", "РУКИ СВЯЗАНЫ", NoticeKind.Bad, 2f );
+			return false;
+		}
+
 		if ( target.GetState( GameObject, action, out var reason ) != ActionState.Available )
 		{
 			if ( !string.IsNullOrEmpty( reason ) )
@@ -114,12 +120,24 @@ public sealed partial class FpsPlayer
 	{
 		// Просить можно только за своего игрока
 		if ( Rpc.Calling && Rpc.Caller is not null && GameObject.Network.Active && Rpc.Caller.Id != GameObject.Network.OwnerId )
+		{
+			Log.Warning( $"[Interact] {Rpc.Caller.DisplayName} пытался действовать за чужого игрока {GameObject.Name}" );
 			return;
+		}
 
 		var target = Interactable.Resolve( Scene, objectId, componentIndex );
 		var action = target?.GetAction( actionIndex );
 		if ( target is null || action is null || action.LocalOnly )
+		{
+			Log.Info( $"[Interact] {GameObject.Name}: цель не найдена ({objectId} #{componentIndex}, действие {actionIndex})" );
 			return;
+		}
+
+		if ( IsRestrained )
+		{
+			DenyInteract( "РУКИ СВЯЗАНЫ" );
+			return;
+		}
 
 		if ( IsDead )
 		{
@@ -129,6 +147,7 @@ public sealed partial class FpsPlayer
 
 		if ( !target.HostValidate( GameObject, EyePosition, action, out var reason ) )
 		{
+			Log.Info( $"[Interact] отказ {GameObject.Name} → {target.GameObject.Name} {action.ActionId}: {reason} (дист {EyePosition.Distance( target.TargetPosition ):F0})" );
 			DenyInteract( reason );
 			return;
 		}
