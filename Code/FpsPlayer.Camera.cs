@@ -374,6 +374,7 @@ public sealed partial class FpsPlayer
 			EyeAngles.yaw + lagYaw + shakeRot.y + (gaitRot.y + idleYaw + climbCamRot.y) * life,
 			deathRoll + shakeRot.z + (roll + gaitRot.z + idleRoll + climbCamRot.z + leanRollNow + busySway + slideRoll * m) * life ).ToRotation();
 
-		cam.FieldOfView = fov;
+		cam.FieldOfView = fov * WeaponFovScale;
+		PlaceWeaponViewModel( cam, Time.Delta );
 	}
 }

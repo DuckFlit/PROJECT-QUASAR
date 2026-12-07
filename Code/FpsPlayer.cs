@@ -427,6 +427,8 @@ public sealed partial class FpsPlayer : Component
 		Life = LifeState.Alive;
 		EnsureLifeOverlay();
 		InitRestraintInput();
+		InitWeaponInput();
+		EnsureWeaponHud();
 
 		// Проверяем, что действия существуют (иначе клавиши молча не работали бы)
 		leanActionsOk = ActionExists( LeanLeftAction ) && ActionExists( LeanRightAction );
@@ -456,6 +458,7 @@ public sealed partial class FpsPlayer : Component
 		UpdateRagdoll();
 		UpdatePersonInteract();
 		UpdateRestraintHost();
+		UpdateWeaponsShared();
 		UpdateLocalPlayer();
 
 		if ( IsProxy )
@@ -471,6 +474,7 @@ public sealed partial class FpsPlayer : Component
 		UpdateLife( dt );
 		UpdateNotices();
 		UpdateRestraintOwner( dt );
+		UpdateWeaponsOwner( dt );
 
 		if ( IsDead )
 		{
@@ -506,7 +510,7 @@ public sealed partial class FpsPlayer : Component
 
 	void UpdateLook( float dt )
 	{
-		var look = LockLook ? Angles.Zero : Input.AnalogLook;
+		var look = LockLook ? Angles.Zero : Input.AnalogLook * WeaponLookScale;
 
 		// Лёжа тело разворачивается на локтях: при желании ограничиваем скорость поворота
 		if ( Stance == PlayerStance.Prone && ProneMaxTurnRate > 0f )

@@ -341,6 +341,7 @@ private void TryStartCarry( Interactable target )
 
 		rb.GameObject.Tags.Add( "carried" );
 		_carriedObject = rb.GameObject;
+		if ( _player is not null ) _player.BlockWeapon = true; // с предметом в руках не стреляем
 		_carriedInteractable = target;
 		_carriedBody = rb;
 		_carriedBody.Gravity = false;
@@ -445,8 +446,15 @@ private void TryStartCarry( Interactable target )
 
 private void DropCarried( bool throwForward )
 	{
+		// Нечего бросать: иначе каждый кадр (лежим, лезем, связаны) камера получала толчок
+		if ( _carriedObject is null && _carriedBody is null )
+			return;
+
 		if ( _player is not null )
+		{
 			_player.LockLook = false;
+			_player.BlockWeapon = false;
+		}
 
 		if ( _carriedBody is not null && _carriedBody.IsValid() )
 		{

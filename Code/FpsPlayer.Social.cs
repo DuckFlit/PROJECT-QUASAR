@@ -279,6 +279,13 @@ public sealed partial class FpsPlayer
 
 		if ( personInteract is null ) return;
 
+		// После горячей перезагрузки кода в редакторе новые поля действий пустые: пересоздаём карточку
+		if ( actBandage is null || actPush is null || !personInteract.IsValid() )
+		{
+			CreatePersonInteract();
+			return;
+		}
+
 		bool alive = Life == LifeState.Alive;
 
 		actRevive.HoldDuration = ReviveHoldTime;

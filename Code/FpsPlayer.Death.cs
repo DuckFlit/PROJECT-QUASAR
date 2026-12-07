@@ -151,6 +151,15 @@ public sealed partial class FpsPlayer
 		overlay.Flags |= ComponentFlags.NotNetworked;
 	}
 
+	void EnsureWeaponHud()
+	{
+		if ( Components.Get<WeaponHud>( FindMode.EverythingInSelfAndDescendants ) is not null ) return;
+		var hud = Components.Get<PlayerHud>( FindMode.EverythingInSelfAndDescendants );
+		if ( hud is null ) return;
+		var wh = hud.GameObject.Components.Create<WeaponHud>();
+		wh.Flags |= ComponentFlags.NotNetworked;
+	}
+
 	/// <summary>Физика лежащего: только гравитация и трение (тело осталось там, где упало).</summary>
 	void UpdateDeadPhysics( float dt )
 	{
@@ -286,6 +295,7 @@ public sealed partial class FpsPlayer
 		Life = LifeState.Alive;
 		SinceRespawned = 0;
 		HandsUp = false;
+		ResetWeaponsAfterRespawn();
 		HostOnRespawned(); // стяжки и конвой снимает хост
 
 		OnRespawned?.Invoke();

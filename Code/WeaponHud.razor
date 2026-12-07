@@ -1,0 +1,101 @@
+@using System
+@using Sandbox
+@using Sandbox.UI
+@inherits PanelComponent
+
+@* Оружие своего игрока: патроны, режим огня, перезарядка и прицел от бедра (раствор = конус разброса). *@
+<root>
+	@if ( Visible )
+	{
+		var w = _player.CurrentWeapon;
+
+		@if ( ShowCrosshair )
+		{
+			float gap = CrosshairGap( w );
+			<div class="crosshair" style="opacity: @( (1f - w.AimDelta).ToString( "F2" ) );">
+				<div class="ch-line top" style="bottom: @( gap.ToString( "F1" ) )px;"></div>
+				<div class="ch-line bottom" style="top: @( gap.ToString( "F1" ) )px;"></div>
+				<div class="ch-line left" style="right: @( gap.ToString( "F1" ) )px;"></div>
+				<div class="ch-line right" style="left: @( gap.ToString( "F1" ) )px;"></div>
+			</div>
+		}
+
+		<div class="weapon-panel">
+			<div class="weapon-row">
+				<span class="weapon-name">@w.Data.DisplayName.ToUpperInvariant()</span>
+				<span class="fire-mode">@Weapon.FireModeName( w.FireMode )</span>
+			</div>
+
+			<div class="ammo-row">
+				<span class="clip @( LowAmmo( w ) ? "low" : "" ) @( w.Clip <= 0 ? "empty" : "" )">@w.Clip</span>
+				<span class="sep">/</span>
+				<span class="reserve">@w.Reserve</span>
+			</div>
+
+			@if ( w.IsReloading )
+			{
+				<div class="reload-track"><div class="reload-fill" style="width: @( (w.TaskProgress * 100f).ToString( "F1" ) )%;"></div></div>
+			}
+			else if ( w.Clip <= 0 && w.Reserve > 0 )
+			{
+				<div class="hint">@_reloadKey — ПЕРЕЗАРЯДКА</div>
+			}
+			else if ( w.Clip <= 0 )
+			{
+				<div class="hint bad">НЕТ ПАТРОНОВ</div>
+			}
+			else if ( LowAmmo( w ) && w.Reserve > 0 )
+			{
+				<div class="hint">МАЛО ПАТРОНОВ</div>
+			}
+		</div>
+	}
+</root>
+
+@code {
+	/// <summary>Показывать прицел от бедра (выключить для хардкорного режима).</summary>
+	[Property] public bool ShowCrosshair { get; set; } = true;
+
+	FpsPlayer _player;
+	string _reloadKey = "R";
+
+	bool Visible => _player is not null && !_player.IsProxy && !_player.IsDead && _player.CurrentWeapon is { IsOut: true };
+
+	protected override void OnStart()
+	{
+		_player = Components.GetInAncestorsOrSelf<FpsPlayer>();
+		var k = Input.GetButtonOrigin( "Reload" );
+		if ( !string.IsNullOrWhiteSpace( k ) ) _reloadKey = k.ToUpperInvariant();
+	}
+
+	static bool LowAmmo( Weapon w ) => w.Clip <= MathF.Max( 1f, w.Data.ClipSize * 0.25f );
+
+	/// <summary>Раствор прицела в пикселях по конусу разброса и FOV камеры.</summary>
+	float CrosshairGap( Weapon w )
+	{
+		var cam = Scene.Camera;
+		float fov = cam?.FieldOfView ?? 80f;
+		float screenW = Screen.Width / MathF.Max( Panel?.ScaleToScreen ?? 1f, 0.01f );
+		float half = MathF.Tan( (w.Cone * 0.5f).DegreeToRadian() ) / MathF.Tan( (fov * 0.5f).DegreeToRadian() ) * screenW * 0.5f;
+		return MathX.Clamp( half, 4f, 140f );
+	}
+
+	protected override int BuildHash()
+	{
+		var w = _player?.CurrentWeapon;
+		var hc = new HashCode();
+		hc.Add( Visible );
+		if ( w is not null )
+		{
+			hc.Add( w.Clip );
+			hc.Add( w.Reserve );
+			hc.Add( w.FireMode );
+			hc.Add( w.IsReloading );
+			hc.Add( (int)(w.TaskProgress * 100f) );
+			hc.Add( (int)(w.Cone * 20f) );
+			hc.Add( (int)(w.AimDelta * 20f) );
+			hc.Add( (int)((Scene.Camera?.FieldOfView ?? 0f) * 2f) );
+		}
+		return hc.ToHashCode();
+	}
+}

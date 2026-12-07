@@ -327,6 +327,7 @@ public sealed partial class FpsPlayer
 
 		// Модификаторы
 		speed *= MoveSpeedMultiplier;
+		speed *= WeaponSpeedScale;
 		if ( IsRestrained ) speed *= RestrainedSpeedScale;
 		else if ( HandsUp ) speed *= HandsUpSpeedScale;
 		speed *= MathX.Lerp( 1f, LeanMoveSpeedScale, MathF.Abs( sideLean ) );

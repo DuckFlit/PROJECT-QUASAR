@@ -39,6 +39,10 @@
         "__type": "FpsPlayer",
         "__guid": "10c09ce4-24c4-4a41-9f6c-9cc8e8c9f98b",
         "__enabled": true,
+        "Loadout": [
+          "gear/weapons/m4a1.weapon",
+          "gear/weapons/mp5.weapon"
+        ],
         "Flags": 0,
         "Acceleration": 12,
         "AirControlSpeed": 50,

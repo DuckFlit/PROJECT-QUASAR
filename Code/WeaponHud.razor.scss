@@ -1,0 +1,126 @@
+WeaponHud {
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	pointer-events: none;
+}
+
+/* ================= Прицел от бедра ================= */
+.crosshair {
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	width: 0px;
+	height: 0px;
+}
+
+.ch-line {
+	position: absolute;
+	background-color: rgba( 240, 244, 236, 0.85 );
+	box-shadow: 0px 0px 2px rgba( 0, 0, 0, 0.8 );
+}
+
+.ch-line.top,
+.ch-line.bottom {
+	width: 2px;
+	height: 9px;
+	left: -1px;
+}
+
+.ch-line.left,
+.ch-line.right {
+	width: 9px;
+	height: 2px;
+	top: -1px;
+}
+
+/* ================= Патроны ================= */
+.weapon-panel {
+	position: absolute;
+	right: 28px;
+	bottom: 118px;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: 2px;
+	padding: 6px 12px;
+	background-color: rgba( 11, 13, 12, 0.6 );
+	border-right: 2px solid #c8d6b9;
+}
+
+.weapon-row {
+	flex-direction: row;
+	align-items: center;
+	gap: 10px;
+}
+
+.weapon-name {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 10px;
+	font-weight: 700;
+	letter-spacing: 1.4px;
+	color: rgba( 200, 214, 185, 0.9 );
+}
+
+.fire-mode {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 9px;
+	font-weight: 700;
+	letter-spacing: 1.2px;
+	padding: 1px 5px;
+	color: #0b0d0c;
+	background-color: rgba( 200, 214, 185, 0.85 );
+}
+
+.ammo-row {
+	flex-direction: row;
+	align-items: flex-end;
+	gap: 4px;
+}
+
+.clip {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 28px;
+	font-weight: 700;
+	color: #f0f4ec;
+}
+
+.clip.low {
+	color: #ffc861;
+}
+
+.clip.empty {
+	color: #ff5b4d;
+}
+
+.sep,
+.reserve {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 14px;
+	font-weight: 700;
+	color: rgba( 240, 244, 236, 0.55 );
+	padding-bottom: 4px;
+}
+
+.reload-track {
+	width: 120px;
+	height: 3px;
+	background-color: rgba( 240, 244, 236, 0.15 );
+}
+
+.reload-fill {
+	height: 100%;
+	background-color: #c8d6b9;
+}
+
+.hint {
+	font-family: Consolas, "Courier New", monospace;
+	font-size: 10px;
+	letter-spacing: 1.2px;
+	color: rgba( 255, 200, 97, 0.95 );
+}
+
+.hint.bad {
+	color: #ff5b4d;
+}
