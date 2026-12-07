@@ -2513,7 +2513,12 @@
           "Flags": 0,
           "AscentRatio": 0.45,
           "AscentSpeed": 160,
-          "AuraRenderer": null,
+          "AuraRenderer": {
+            "_type": "component",
+            "component_id": "4ed91ece-0276-4d70-8f86-4451b2429f16",
+            "go": "07c84122-468c-41bd-97c4-7d73e348e32f",
+            "component_type": "ModelRenderer"
+          },
           "BaseFlashIntensity": 0.15,
           "CameraShakeStrength": 0.35,
           "CursorHoverRadius": 650,

@@ -66,12 +66,15 @@ public sealed class AnomalyRift : Component
 	private float _hoverAmount;
 	private float _shakeAmount;
 	private float _nextPulseTimer;
+	private TimeSince _sincePulse = 100f;
 	private Vector3 _lastCamOffset;
 
 	protected override void OnStart()
 	{
 		if ( !RiftRenderer.IsValid() )
 			RiftRenderer = Components.Get<ModelRenderer>();
+
+		FindAuraRenderer();
 
 		_nextPulseTimer = Game.Random.Float( 3f, 7f );
 
@@ -199,6 +202,7 @@ public sealed class AnomalyRift : Component
 			float minT = MathF.Min( PulseMinTime, PulseMaxTime );
 			float maxT = MathF.Max( PulseMinTime, PulseMaxTime );
 			_nextPulseTimer = Game.Random.Float( minT, maxT );
+			_sincePulse = 0;
 
 			if ( PulseSound is not null )
 				Sound.Play( PulseSound );
@@ -272,26 +276,56 @@ public sealed class AnomalyRift : Component
 		}
 	}
 
+	/// <summary>
+	/// Передаёт шейдерам разлома и ауры состояние импульса. Базовый вид (ширина ядра, яркость кромки,
+	/// туман) задаётся в материалах (mats/riftssmenu.vmat, mats/riftaura.vmat) и здесь не перезаписывается:
+	/// шейдер сам прибавляет к нему импульс.
+	///  RiftPulse          0..1.5  сила импульса с "дыханием" (раскрытие ядра, яркость, трещины, линза)
+	///  RiftHover          0..1    курсор над разломом (дрожь, ускорение мглы)
+	///  RiftPulseAge       сек     время с последнего импульса (волна по разлому, ударное кольцо ауры)
+	///  RiftPulseCoreBoost / RiftPulseEdgeBoost / RiftPulseMistBoost — насколько сильно импульс меняет вид
+	/// </summary>
 	private void UpdateShaderImpulses( float t )
 	{
 		float tension = _shaderPulse + _hoverAmount * 0.4f;
 		float breathe = 0.5f + 0.5f * MathF.Sin( t * (2.5f + _hoverAmount * 6f) );
+		float pulse = Math.Clamp( tension * (0.65f + 0.35f * breathe), 0f, 1.5f );
+		float age = MathF.Min( _sincePulse, 100f );
 
-		if ( RiftRenderer.IsValid() && RiftRenderer.SceneObject.IsValid() )
+		ApplyShaderAttributes( RiftRenderer, pulse, age );
+		ApplyShaderAttributes( AuraRenderer, pulse, age );
+	}
+
+	private void ApplyShaderAttributes( ModelRenderer renderer, float pulse, float age )
+	{
+		if ( !renderer.IsValid() || !renderer.SceneObject.IsValid() )
+			return;
+
+		var attrs = renderer.SceneObject.Attributes;
+		attrs.Set( "RiftPulse", pulse );
+		attrs.Set( "RiftHover", _hoverAmount );
+		attrs.Set( "RiftPulseAge", age );
+		attrs.Set( "RiftPulseCoreBoost", PulseCoreBoost );
+		attrs.Set( "RiftPulseEdgeBoost", PulseIntensityBoost );
+		attrs.Set( "RiftPulseMistBoost", PulseIntensityBoost * 0.35f );
+	}
+
+	/// <summary>Если аура не назначена в инспекторе: ищем рендерер с материалом ауры в сцене.</summary>
+	private void FindAuraRenderer()
+	{
+		if ( AuraRenderer.IsValid() )
+			return;
+
+		foreach ( var mr in Scene.GetAllComponents<ModelRenderer>() )
 		{
-			var attrs = RiftRenderer.SceneObject.Attributes;
-			float coreVal = 0.11f + PulseCoreBoost * tension * (0.65f + 0.35f * breathe);
-			float edgeVal = 2.2f + PulseIntensityBoost * tension * (0.7f + 0.3f * breathe);
+			if ( mr == RiftRenderer ) continue;
 
-			attrs.Set( "g_flCoreWidth", coreVal );
-			attrs.Set( "g_flEdgeIntensity", edgeVal );
-		}
-
-		if ( AuraRenderer.IsValid() && AuraRenderer.SceneObject.IsValid() )
-		{
-			var attrs = AuraRenderer.SceneObject.Attributes;
-			float mistVal = 0.75f + (PulseIntensityBoost * 0.35f) * tension * (0.6f + 0.4f * breathe);
-			attrs.Set( "g_flMistIntensity", mistVal );
+			var path = mr.MaterialOverride?.ResourcePath ?? "";
+			if ( path.Contains( "aura", StringComparison.OrdinalIgnoreCase ) )
+			{
+				AuraRenderer = mr;
+				return;
+			}
 		}
 	}
 
