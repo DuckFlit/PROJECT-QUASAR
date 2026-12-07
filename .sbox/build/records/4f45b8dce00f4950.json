@@ -1,0 +1,82 @@
+{
+  "Source": "sounds/menu_radio/in_the_end.mp3",
+  "Job": "b8f8d63fe0944b839ba77363da3e855c",
+  "Outputs": {
+    "sounds/menu_radio/in_the_end.vsnd_c": {
+      "Size": 8854139,
+      "Time": 639322659915771242,
+      "Hash": "d4e7deb84ecb609b"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/in_the_end.flac",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/in_the_end.mp3",
+      "Exists": true,
+      "Checksum": 2276640737,
+      "Size": 8849681,
+      "Time": 639322657757714321
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/in_the_end.mp3.meta",
+      "Exists": true,
+      "Checksum": 4281661373,
+      "Size": 102504,
+      "Time": 639322659660777382
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/in_the_end.ogg",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/in_the_end.opus",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/in_the_end.vsnd",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/in_the_end.wav",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "CompileSound",
+      "Data": 0,
+      "Name": "Sound Compiler Version",
+      "Fingerprint": 4
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null
+  },
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.43
+}

@@ -1,0 +1,82 @@
+{
+  "Source": "sounds/menu_radio/kletka.mp3",
+  "Job": "d677ae95cd254a458766cbaef9d72f3f",
+  "Outputs": {
+    "sounds/menu_radio/kletka.vsnd_c": {
+      "Size": 11343423,
+      "Time": 639322659916501225,
+      "Hash": "743ce31075d8ec06"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/kletka.flac",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/kletka.mp3",
+      "Exists": true,
+      "Checksum": 3047668765,
+      "Size": 11428511,
+      "Time": 639322657758394333
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/kletka.mp3.meta",
+      "Exists": true,
+      "Checksum": 374014921,
+      "Size": 54,
+      "Time": 639322657758404357
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/kletka.ogg",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/kletka.opus",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/kletka.vsnd",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/kletka.wav",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "CompileSound",
+      "Data": 0,
+      "Name": "Sound Compiler Version",
+      "Fingerprint": 4
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null
+  },
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.49
+}

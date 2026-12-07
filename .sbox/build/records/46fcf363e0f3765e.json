@@ -1,0 +1,39 @@
+{
+  "Source": "sounds/menu_radio/in_the_end.sound",
+  "Job": "e3f80fc2bab44b2a80f423a703e49bbb",
+  "Outputs": {
+    "sounds/menu_radio/in_the_end.sound_c": {
+      "Size": 1295,
+      "Time": 639322659917531190,
+      "Hash": "4ba2ed4c6b9ce348"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/in_the_end.sound",
+      "Exists": true,
+      "Checksum": 385493121,
+      "Size": 1163,
+      "Time": 639322657757734363
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/in_the_end.sound_d",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.12
+}

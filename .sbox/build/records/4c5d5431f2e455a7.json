@@ -1,0 +1,39 @@
+{
+  "Source": "gear/weapons/mp5.weapon",
+  "Job": "b47280e9633d41cf8388a1baeed9169f",
+  "Outputs": {
+    "gear/weapons/mp5.weapon_c": {
+      "Size": 2515,
+      "Time": 639322659914711183,
+      "Hash": "f8031c9cbff11171"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/project-quasar/assets/gear/weapons/mp5.weapon",
+      "Exists": true,
+      "Checksum": 3877048388,
+      "Size": 1906,
+      "Time": 639322657756874332
+    },
+    {
+      "Path": "f:/project-quasar/assets/gear/weapons/mp5.weapon_d",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.05
+}

@@ -1,0 +1,82 @@
+{
+  "Source": "sounds/ambient_sounds/pulse_test.wav",
+  "Job": "0462d02aee284ae68ee1429371decf93",
+  "Outputs": {
+    "sounds/ambient_sounds/pulse_test.vsnd_c": {
+      "Size": 102586,
+      "Time": 639322659923831194,
+      "Hash": "7efef96f6802fe34"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/project-quasar/assets/sounds/ambient_sounds/pulse_test.flac",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/ambient_sounds/pulse_test.mp3",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/ambient_sounds/pulse_test.ogg",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/ambient_sounds/pulse_test.opus",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/ambient_sounds/pulse_test.vsnd",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/ambient_sounds/pulse_test.wav",
+      "Exists": true,
+      "Checksum": 4014848247,
+      "Size": 895830,
+      "Time": 639322657756984326
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/ambient_sounds/pulse_test.wav.meta",
+      "Exists": true,
+      "Checksum": 1732658844,
+      "Size": 54,
+      "Time": 639322657756994338
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "CompileSound",
+      "Data": 0,
+      "Name": "Sound Compiler Version",
+      "Fingerprint": 4
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null
+  },
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.6
+}

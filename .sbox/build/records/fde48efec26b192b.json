@@ -1,0 +1,39 @@
+{
+  "Source": "prefabs/Block.prefab",
+  "Job": "5c7b34ec6319478d99db650d84f94027",
+  "Outputs": {
+    "prefabs/block.prefab_c": {
+      "Size": 272683,
+      "Time": 639322673731091132,
+      "Hash": "6f916f9ad7903f9f"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/project-quasar/assets/prefabs/block.prefab",
+      "Exists": true,
+      "Checksum": 1252459791,
+      "Size": 267412,
+      "Time": 639322673725693105
+    },
+    {
+      "Path": "f:/project-quasar/assets/prefabs/block.prefab_d",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.05
+}

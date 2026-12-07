@@ -1,0 +1,46 @@
+{
+  "Source": "scenes/menu.scene",
+  "Job": "072bf45c01a846e28fe6a7f914378086",
+  "Outputs": {
+    "scenes/menu.scene_c": {
+      "Size": 72016,
+      "Time": 639322679293143124,
+      "Hash": "978c9eb577184d03"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "F:/PROJECT-QUASAR/Assets/scenes/menu.scene",
+      "Exists": true,
+      "Checksum": 3005655317,
+      "Size": 108878,
+      "Time": 639322679230598529
+    },
+    {
+      "Path": "F:/PROJECT-QUASAR/Assets/scenes/menu.scene_d",
+      "Exists": true,
+      "Checksum": 1700921320,
+      "Size": 215,
+      "Time": 639322679230598529
+    },
+    {
+      "Path": "F:/PROJECT-QUASAR/Assets/scenes/menu_scene_data/baked.input",
+      "Exists": true,
+      "Checksum": 1177249829,
+      "Size": 69027,
+      "Time": 639322679293033144
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0
+}

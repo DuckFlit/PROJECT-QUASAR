@@ -1,0 +1,46 @@
+{
+  "Source": "mats/riftssmenu.vmat",
+  "Job": "957ddda4d7d847d6a427900b3566ed8e",
+  "Outputs": {
+    "mats/riftssmenu.vmat_c": {
+      "Size": 2969,
+      "Time": 639322659912631214,
+      "Hash": "ff694d3f7b86911f"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/project-quasar/assets/mats/riftssmenu.vmat",
+      "Exists": true,
+      "Checksum": 3333311587,
+      "Size": 425,
+      "Time": 639322657756894632
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "CompileMaterial",
+      "Data": 0,
+      "Name": "Material Compiler Version",
+      "Fingerprint": 26
+    },
+    {
+      "Compiler": "CompileMaterial",
+      "Data": 0,
+      "Name": "shaders/anomaly_rift.shader",
+      "Fingerprint": 0
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null
+  },
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.12
+}

@@ -1,0 +1,82 @@
+{
+  "Source": "sounds/menu_radio/hrizantemi.mp3",
+  "Job": "096d9d84b9a448bb813b809ee45d04ab",
+  "Outputs": {
+    "sounds/menu_radio/hrizantemi.vsnd_c": {
+      "Size": 4244352,
+      "Time": 639322659914911194,
+      "Hash": "6a811fc7331a5e2b"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/hrizantemi.flac",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/hrizantemi.mp3",
+      "Exists": true,
+      "Checksum": 993997568,
+      "Size": 4243437,
+      "Time": 639322657757234336
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/hrizantemi.mp3.meta",
+      "Exists": true,
+      "Checksum": 3460753945,
+      "Size": 54,
+      "Time": 639322657757234336
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/hrizantemi.ogg",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/hrizantemi.opus",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/hrizantemi.vsnd",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/hrizantemi.wav",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "CompileSound",
+      "Data": 0,
+      "Name": "Sound Compiler Version",
+      "Fingerprint": 4
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null
+  },
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.31
+}

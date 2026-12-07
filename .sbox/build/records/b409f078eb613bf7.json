@@ -1,0 +1,39 @@
+{
+  "Source": "sounds/menu_radio/hrizantemi.sound",
+  "Job": "b58ead8c689f497b9390d69c93c8fe1a",
+  "Outputs": {
+    "sounds/menu_radio/hrizantemi.sound_c": {
+      "Size": 1242,
+      "Time": 639322659916791214,
+      "Hash": "1a5113b782d8fb76"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/hrizantemi.sound",
+      "Exists": true,
+      "Checksum": 4137085782,
+      "Size": 1086,
+      "Time": 639322657757244322
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/hrizantemi.sound_d",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.09
+}

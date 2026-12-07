@@ -1,0 +1,107 @@
+{
+  "Source": "mats/brezent.vmat",
+  "Job": "97726e07018242d988b0af507ee688a8",
+  "Outputs": {
+    "mats/brezent.vmat_c": {
+      "Size": 4099,
+      "Time": 639322677634511376,
+      "Hash": "35ca14c35612f2a6"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "F:/launch/Steam/steamapps/common/sbox/core/materials/default/default_rough.tga",
+      "Exists": true,
+      "Checksum": 2143471552,
+      "Size": 47,
+      "Time": 639322655716527248
+    },
+    {
+      "Path": "F:/launch/Steam/steamapps/common/sbox/core/materials/default/default_rough.tga.meta",
+      "Exists": true,
+      "Checksum": 799977731,
+      "Size": 54,
+      "Time": 639322659614273267
+    },
+    {
+      "Path": "F:/PROJECT-QUASAR/Assets/mats/brezent.vmat",
+      "Exists": true,
+      "Checksum": 1496008466,
+      "Size": 518,
+      "Time": 639322677634451379
+    },
+    {
+      "Path": "F:/PROJECT-QUASAR/Assets/textures/brezent.jpg",
+      "Exists": true,
+      "Checksum": 2849927358,
+      "Size": 83991,
+      "Time": 639322657759364333
+    },
+    {
+      "Path": "F:/PROJECT-QUASAR/Assets/textures/brezent.jpg.meta",
+      "Exists": true,
+      "Checksum": 666171287,
+      "Size": 54,
+      "Time": 639322657759364333
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "CompileMaterial",
+      "Data": 0,
+      "Name": "Material Compiler Version",
+      "Fingerprint": 26
+    },
+    {
+      "Compiler": "CompileMaterial",
+      "Data": 0,
+      "Name": "shaders/tarp_wind.shader",
+      "Fingerprint": 0
+    },
+    {
+      "Compiler": "CompileTexture",
+      "Data": 0,
+      "Name": "Texture Compiler Version",
+      "Fingerprint": 19
+    },
+    {
+      "Compiler": "CompileTexture",
+      "Data": 0,
+      "Name": "Texture Compiler Version Mip Box",
+      "Fingerprint": 1
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null,
+    "etc": null,
+    "fast": null,
+    "disableTextureRdo": null,
+    "minmipsize": null,
+    "maxmipsize": null,
+    "textures/brezent.jpg": null,
+    "maxcompiledtextureres": null,
+    "materials/default/default_rough.tga": null
+  },
+  "Prerequisites": [
+    {
+      "File": "F:\\PROJECT-QUASAR\\Assets\\textures\\brezent_jpg_e062d9d7.generated.vtex_c",
+      "Hash": "9975d86938f35b2a",
+      "Output": "textures/brezent_jpg_e062d9d7.generated.vtex_c",
+      "OrderOnly": false
+    },
+    {
+      "File": "F:\\PROJECT-QUASAR\\Assets\\materials\\default\\default_rough_tga_3295f717.generated.vtex_c",
+      "Hash": "b78de7c81819564a",
+      "Output": "materials/default/default_rough_tga_3295f717.generated.vtex_c",
+      "OrderOnly": false
+    }
+  ],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0
+}

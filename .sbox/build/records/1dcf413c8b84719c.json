@@ -1,0 +1,56 @@
+{
+  "Source": "textures/brezent_jpg_e062d9d7.generated.vtex",
+  "Job": "3a682d69b7ee4e74a65804af92ea0d2a",
+  "Outputs": {
+    "textures/brezent_jpg_e062d9d7.generated.vtex_c": {
+      "Size": 302696,
+      "Time": 639322659915501185,
+      "Hash": "9975d86938f35b2a"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/project-quasar/assets/textures/brezent.jpg",
+      "Exists": true,
+      "Checksum": 2849927358,
+      "Size": 83991,
+      "Time": 639322657759364333
+    },
+    {
+      "Path": "f:/project-quasar/assets/textures/brezent.jpg.meta",
+      "Exists": true,
+      "Checksum": 666171287,
+      "Size": 54,
+      "Time": 639322657759364333
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "CompileTexture",
+      "Data": 0,
+      "Name": "Texture Compiler Version",
+      "Fingerprint": 19
+    },
+    {
+      "Compiler": "CompileTexture",
+      "Data": 0,
+      "Name": "Texture Compiler Version Mip Box",
+      "Fingerprint": 1
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null,
+    "fast": null,
+    "disableTextureRdo": null,
+    "minmipsize": null,
+    "maxmipsize": null,
+    "textures/brezent.jpg": null,
+    "etc": null,
+    "maxcompiledtextureres": null
+  },
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.24,
+  "Input": "PCEtLSBkbXggZW5jb2Rpbmcga2V5dmFsdWVzMl9ub2lkcyA0IGZvcm1hdCB2dGV4IDEgLS0+DQoiQ0RtZVZ0ZXgiDQp7DQoJIm1faW5wdXRUZXh0dXJlQXJyYXkiICJlbGVtZW50X2FycmF5IiANCglbDQoJCSJDRG1lSW5wdXRUZXh0dXJlIg0KCQl7DQoJCQkibV9uYW1lIiAic3RyaW5nIiAiQ29sb3IiDQoJCQkibV9maWxlTmFtZSIgInN0cmluZyIgInRleHR1cmVzL2JyZXplbnQuanBnIg0KCQkJIm1fY29sb3JTcGFjZSIgInN0cmluZyIgInNyZ2IiDQoJCQkibV9maWxlRXh0IiAic3RyaW5nIiAiY29sb3IiDQoJCQkibV9uTWluQml0c1BlckNoYW5uZWwiICJpbnQiICI4Ig0KCQkJIm1fdHlwZVN0cmluZyIgInN0cmluZyIgIjJEIg0KCQkJIm1faW1hZ2VQcm9jZXNzb3JBcnJheSIgImVsZW1lbnRfYXJyYXkiIA0KCQkJWw0KCQkJCSJDRG1lSW1hZ2VQcm9jZXNzb3IiDQoJCQkJew0KCQkJCQkibV9hbGdvcml0aG0iICJzdHJpbmciICIiDQoJCQkJCSJtX3N0cmluZ0FyZyIgInN0cmluZyIgIiINCgkJCQkJIm1fdkZsb2F0NEFyZyIgInZlY3RvcjQiICIwIDAgMCAwIg0KCQkJCX0NCgkJCV0NCgkJCSJtX2JQYXNzVGhyb3VnaFRvQ29tcGlsZWRWdGV4IiAiYm9vbCIgIjAiDQoJCQkibV9uM0RTbGljZUNvdW50IiAiaW50IiAiLTEiDQoJCQkibV9uM0RTbGljZVdpZHRoIiAiaW50IiAiLTEiDQoJCQkibV9uM0RTbGljZUhlaWdodCIgImludCIgIi0xIg0KCQl9DQoJXQ0KCSJtX291dHB1dFR5cGVTdHJpbmciICJzdHJpbmciICIyRCINCgkibV9vdXRwdXRGb3JtYXQiICJzdHJpbmciICJCQzciDQoJIm1fb3V0cHV0Q2xlYXJDb2xvciIgInZlY3RvcjQiICIwIDAgMCAwIg0KCSJtX25PdXRwdXRNaW5EaW1lbnNpb24iICJpbnQiICIwIg0KCSJtX25PdXRwdXRNYXhEaW1lbnNpb24iICJpbnQiICIwIg0KCSJtX25PdXRwdXREaW1lbnNpb25SZWR1Y2UiICJpbnQiICIwIg0KCSJtX3RleHR1cmVPdXRwdXRDaGFubmVsQXJyYXkiICJlbGVtZW50X2FycmF5IiANCglbDQoJCSJDRG1lVGV4dHVyZU91dHB1dENoYW5uZWwiDQoJCXsNCgkJCSJtX3NyY0NoYW5uZWxzIiAic3RyaW5nIiAicmdiIg0KCQkJIm1fZHN0Q2hhbm5lbHMiICJzdHJpbmciICJyZ2IiDQoJCQkibV9taXBBbGdvcml0aG0iICJDRG1lSW1hZ2VQcm9jZXNzb3IiDQoJCQl7DQoJCQkJIm1fYWxnb3JpdGhtIiAic3RyaW5nIiAiQm94Ig0KCQkJCSJtX3N0cmluZ0FyZyIgInN0cmluZyIgIiINCgkJCQkibV92RmxvYXQ0QXJnIiAidmVjdG9yNCIgIjAgMCAwIDAiDQoJCQl9DQoJCQkNCgkJCSJtX291dHB1dENvbG9yU3BhY2UiICJzdHJpbmciICJzcmdiIg0KCQkJIm1faW5wdXRUZXh0dXJlQXJyYXkiICJzdHJpbmdfYXJyYXkiIA0KCQkJWw0KCQkJCSJDb2xvciINCgkJCV0NCgkJfQ0KCV0NCgkibV92Q2xhbXAiICJ2ZWN0b3IzIiAiMCAwIDAiDQoJIm1fYk5vTG9kIiAiYm9vbCIgIjAiDQoJIm1fYkhpZGRlbkFzc2V0RmxhZyIgImJvb2wiICIwIg0KCSJtX2JDcmVhdGVMaW5lYXJDb2xvclNwYWNlQXBpVGV4dHVyZSIgImJvb2wiICIwIg0KCSJtX25EaXNwbGF5UmVjdFdpZHRoIiAiaW50IiAiMCINCgkibV9uRGlzcGxheVJlY3RIZWlnaHQiICJpbnQiICIwIg0KCSJtX25Nb3Rpb25WZWN0b3JzTWF4RGlzdGFuY2VJblBpeGVscyIgImludCIgIjAiDQp9DQoNCg==",
+  "Fingerprint": 3764574679
+}

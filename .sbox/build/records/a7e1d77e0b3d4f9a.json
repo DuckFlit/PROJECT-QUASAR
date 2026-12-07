@@ -1,0 +1,39 @@
+{
+  "Source": "gear/weapons/m4a1.weapon",
+  "Job": "df03f644933542caa41eb98cb002bed3",
+  "Outputs": {
+    "gear/weapons/m4a1.weapon_c": {
+      "Size": 2589,
+      "Time": 639322659914351173,
+      "Hash": "1eeca84f5548d55c"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/project-quasar/assets/gear/weapons/m4a1.weapon",
+      "Exists": true,
+      "Checksum": 3919794876,
+      "Size": 1991,
+      "Time": 639322657756874332
+    },
+    {
+      "Path": "f:/project-quasar/assets/gear/weapons/m4a1.weapon_d",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.03
+}

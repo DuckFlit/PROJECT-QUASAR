@@ -1,0 +1,94 @@
+{
+  "F:/PROJECT-QUASAR/Assets/sounds/menu_radio/in_the_end.sound": {
+    "WriteTime": "2026-12-07T18:42:55.7734363Z",
+    "Length": 1163,
+    "Packages": []
+  },
+  "F:/PROJECT-QUASAR/Assets/gear/weapons/mp5.weapon": {
+    "WriteTime": "2026-12-07T18:42:55.6874332Z",
+    "Length": 1906,
+    "Packages": []
+  },
+  "F:/PROJECT-QUASAR/Assets/gear/weapons/m4a1.weapon": {
+    "WriteTime": "2026-12-07T18:42:55.6874332Z",
+    "Length": 1991,
+    "Packages": []
+  },
+  "F:/PROJECT-QUASAR/Assets/scenes/minimal.scene": {
+    "WriteTime": "2026-12-07T18:42:55.6904628Z",
+    "Length": 38645,
+    "Packages": []
+  },
+  "F:/PROJECT-QUASAR/Assets/scenes/menu.scene": {
+    "WriteTime": "2026-12-07T18:42:55.6904628Z",
+    "Length": 114660,
+    "Packages": [
+      "blackbarrel.pallete#293212",
+      "defqwop.militaryradio#205987",
+      "facepunch.brick_scatter_01#441657",
+      "facepunch.brick_scatter_03#441659",
+      "facepunch.brick_scatter_04#441660",
+      "facepunch.brick_single_02#441664",
+      "facepunch.brick_single_03#441665",
+      "facepunch.brickchunk02#441648",
+      "facepunch.brickchunk03#441649",
+      "facepunch.cablefloor01#441671",
+      "facepunch.cablefloor02#441674",
+      "facepunch.debris_a_scatter_01#441737",
+      "facepunch.debris_a_scatter_05#441734",
+      "facepunch.debris_cinderblock#441738",
+      "facepunch.decal_dirt_c#440889",
+      "facepunch.decalglasstempered#440894",
+      "facepunch.decalplaster01#440908",
+      "facepunch.decalplaster02#440910",
+      "facepunch.decalplaster03#440911",
+      "facepunch.decalplaster04#440912",
+      "facepunch.electricdouble01#441800",
+      "facepunch.graffiti_collection03#441118",
+      "facepunch.graffiti_scribble03#441133",
+      "facepunch.graffiti_smilie#441150",
+      "facepunch.graffiti_time#441152",
+      "facepunch.leaves_pile_a5#442440",
+      "frogpond.radio2#12959",
+      "gbonn.grassfloorblend#49287",
+      "jase.carddebris_a_01#12111",
+      "ricomdp.terrain_1#313693",
+      "tesssssssssst.untitled_14001021#35433"
+    ]
+  },
+  "F:/PROJECT-QUASAR/Assets/sounds/menu_radio/leto.sound": {
+    "WriteTime": "2026-12-07T18:42:55.8884327Z",
+    "Length": 1080,
+    "Packages": []
+  },
+  "F:/PROJECT-QUASAR/Assets/sounds/menu_radio/pirojok.sound": {
+    "WriteTime": "2026-12-07T18:42:55.9354301Z",
+    "Length": 1084,
+    "Packages": []
+  },
+  "F:/PROJECT-QUASAR/Assets/sounds/menu_radio/kletka.sound": {
+    "WriteTime": "2026-12-07T18:42:55.8404357Z",
+    "Length": 1082,
+    "Packages": []
+  },
+  "F:/PROJECT-QUASAR/Assets/sounds/ambient_sounds/pulse_test.sound": {
+    "WriteTime": "2026-12-07T18:42:55.6944336Z",
+    "Length": 1081,
+    "Packages": []
+  },
+  "F:/PROJECT-QUASAR/Assets/sounds/menu_radio/hrizantemi.sound": {
+    "WriteTime": "2026-12-07T18:42:55.7244322Z",
+    "Length": 1086,
+    "Packages": []
+  },
+  "F:/PROJECT-QUASAR/Assets/scenes/test_range.scene": {
+    "WriteTime": "2026-12-07T18:42:55.6914631Z",
+    "Length": 80337,
+    "Packages": []
+  },
+  "F:/PROJECT-QUASAR/Assets/prefabs/player.prefab": {
+    "WriteTime": "2026-12-07T18:42:55.6894632Z",
+    "Length": 10470,
+    "Packages": []
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "LocalAssetBrowser.History": {
+    "Value": "[\u0022F:\\\\PROJECT-QUASAR\\\\Assets\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\materials\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\materials\\\\default\u0022,\u0022F:\\\\PROJECT-QUASAR\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\materials\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\gear\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\materials\\\\default\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\mats\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\u0022,\u0022F:\\\\launch\\\\Steam\\\\steamapps\\\\common\\\\sbox\\\\addons\\\\citizen\\\\assets\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\mats\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\materials\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\mats\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\gear\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\materials\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\materials\\\\default\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\mats\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\prefabs\u0022]",
+    "Timeout": 1799263054,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.HistoryIdx": {
+    "Value": "20",
+    "Timeout": 1799263054,
+    "DeleteAt": 0
+  },
+  "scenes/minimal.scene.Viewport0": {
+    "Value": "{\u0022CameraPosition\u0022:\u0022-301.297485,-425.762268,341.521545\u0022,\u0022CameraRotation\u0022:\u0022-0.144858196,0.286023915,0.427963108,0.845017076\u0022,\u0022CameraOrthoHeight\u0022:1000,\u0022CameraOrtho\u0022:false}",
+    "Timeout": 1799261245,
+    "DeleteAt": 0
+  },
+  "SceneView.Viewport0.Settings": {
+    "Value": "{\u0022CameraPosition\u0022:\u0022-658.973877,-280.31189,1492.10291\u0022,\u0022CameraRotation\u0022:\u0022-0.010506087,0.146569908,0.0707201287,0.986613154\u0022,\u0022View\u0022:0,\u0022RenderMode\u0022:0,\u0022WireframeMode\u0022:false,\u0022Shading\u0022:0,\u0022EnablePostProcessing\u0022:true,\u0022EnablePrefabLighting\u0022:true,\u0022ShowSkyIn2D\u0022:true,\u0022ShowGrid\u0022:true,\u0022GridOpacity\u0022:0.2,\u0022GridAxis\u0022:0,\u0022CameraOrthoHeight\u0022:1000}",
+    "Timeout": 1799263316,
+    "DeleteAt": 0
+  },
+  "ProjectSettings.LastCategory": {
+    "Value": "Game Setup",
+    "Timeout": 1799261238,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.Scene.History": {
+    "Value": "[\u0022F:\\\\PROJECT-QUASAR\\\\Assets\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\scenes\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\scenes\u0022]",
+    "Timeout": 1799261239,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.Scene.HistoryIdx": {
+    "Value": "2",
+    "Timeout": 1799261239,
+    "DeleteAt": 0
+  },
+  "SceneView.Layout": {
+    "Value": "{\u0022Layout\u0022:0,\u0022SplitterState\u0022:[]}",
+    "Timeout": 1799263317,
+    "DeleteAt": 0
+  },
+  "scenes/menu.scene.Viewport0": {
+    "Value": "{\u0022CameraPosition\u0022:\u0022-658.973877,-280.31189,1492.10291\u0022,\u0022CameraRotation\u0022:\u0022-0.010506087,0.146569908,0.0707201287,0.986613154\u0022,\u0022CameraOrthoHeight\u0022:1000,\u0022CameraOrtho\u0022:false}",
+    "Timeout": 1799263316,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.Material.History": {
+    "Value": "[\u0022F:\\\\PROJECT-QUASAR\\\\Assets\u0022,\u0022F:\\\\launch\\\\Steam\\\\steamapps\\\\common\\\\sbox\\\\core\\\\materials\\\\dev\u0022,\u0022F:\\\\launch\\\\Steam\\\\steamapps\\\\common\\\\sbox\\\\addons\\\\citizen\\\\assets\u0022,\u0022F:\\\\launch\\\\Steam\\\\steamapps\\\\common\\\\sbox\\\\addons\\\\citizen\\\\Assets\\\\models\\\\citizen_props\u0022,\u0022F:\\\\launch\\\\Steam\\\\steamapps\\\\common\\\\sbox\\\\addons\\\\content\\\\assets\u0022]",
+    "Timeout": 1799262795,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.Material.HistoryIdx": {
+    "Value": "4",
+    "Timeout": 1799262795,
+    "DeleteAt": 0
+  },
+  "MeshTool.ActiveMaterial": {
+    "Value": "\u0022mats/brezent.vmat\u0022",
+    "Timeout": 1799262955,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.Material.ViewMode": {
+    "Value": "0",
+    "Timeout": 1799262797,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.Material.ShowJunkFiles": {
+    "Value": "false",
+    "Timeout": 1799262797,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.Material.HideNonAssets": {
+    "Value": "false",
+    "Timeout": 1799262797,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.Material.ShowRecursiveFiles": {
+    "Value": "false",
+    "Timeout": 1799262797,
+    "DeleteAt": 0
+  },
+  "MeshEditor.MaterialPalette.Default": {
+    "Value": "\u0022materials/sbox/wall/wall_brick_b_blend_dirt.vmat;;;;;;materials/sbox/wall/wall_brick_b_blend_dirt.vmat;;;;;\u0022",
+    "Timeout": 1799261323,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.ViewMode": {
+    "Value": "0",
+    "Timeout": 1799262952,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.ShowJunkFiles": {
+    "Value": "false",
+    "Timeout": 1799262952,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.HideNonAssets": {
+    "Value": "false",
+    "Timeout": 1799262952,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.ShowRecursiveFiles": {
+    "Value": "false",
+    "Timeout": 1799262952,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.Search": {
+    "Value": "\u0022\u0022",
+    "Timeout": 1799262952,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.ActiveTags": {
+    "Value": "\u0022\u0022",
+    "Timeout": 1799262952,
+    "DeleteAt": 0
+  },
+  "LocalAssetBrowser.ExcludedTags": {
+    "Value": "\u0022\u0022",
+    "Timeout": 1799262952,
+    "DeleteAt": 0
+  },
+  "editor.openscenes": {
+    "Value": "[\u0022scenes/menu.scene\u0022]",
+    "Timeout": 1799263317,
+    "DeleteAt": 0
+  },
+  "editor.activescene": {
+    "Value": "\u0022scenes/menu.scene\u0022",
+    "Timeout": 1799263317,
+    "DeleteAt": 0
+  },
+  "Window.SboxSceneEditor.Dock": {
+    "Value": "AAAEl3jajZRNU8IwEIbv/oqd3hEKzOihlEEZP2ZQUUDPsV1rxpBlkoDi\u002BOPdAELLR/HUZPfN\u002B2x2No3aX2MFMzRWkm4F4WktANQJpVJnrWA0vKqcB\u002B04enSddCZ0gmmXkg/ODebW4Rie1wcDGFk0\u002Bf0laSek5shyi9oZoV5kmqFrBYVtEEdrNVwpEm6Br3F8MFHSOQ4/GMlHOOPtf7z9VLNPgzUdgwKG4nUFmhqDPnUj0QiTvM9ZsuTAvRhjPgGXiiymHlWNo6o3OoSs/AdZvBVfRWQLxVYBW7J9ReQA9RygYy27XBj65G5v2xaTRdsin7QlhUfJYS2H3qZ1cQZDImU3NuEOqaMUJYsOlsqu\u002ByN4QktTk2CpcKRTKssPUGHicTBAV\u002BrUR/NGZuyHuhR4C32hsfyWPfnKAzWHO6FFlm/9rvROfh0R0EwiO33syP7GU36jjc/qTag3Q6hBVF1G\u002BLsa3IPTc6vthNtDO5OzSZRMTU9m7/5hHng1iyIa5yGEYbMOfrGvsur6ofP6wG8lPvkFXSF99Q==",
+    "Timeout": 1799263317,
+    "DeleteAt": 0
+  },
+  "gizmo.settings": {
+    "Value": "{\u0022EditMode\u0022:\u0022position\u0022,\u0022Selection\u0022:true,\u0022ViewMode\u0022:\u00223d\u0022,\u0022GizmosEnabled\u0022:true,\u0022GizmoScale\u0022:1,\u0022WorldSpaceGizmos\u0022:false,\u0022GizmoDepthTest\u0022:false,\u0022GizmoRenderDistance\u0022:0,\u0022GridSpacing\u0022:32,\u0022SnapToGrid\u0022:false,\u0022SnapToAngles\u0022:true,\u0022AngleSpacing\u0022:15,\u0022GlobalSpace\u0022:false,\u0022DebugActionGraphs\u0022:false,\u0022DisabledGizmos\u0022:{}}",
+    "Timeout": 1799263318,
+    "DeleteAt": 0
+  }
+}

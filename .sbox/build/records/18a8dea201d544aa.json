@@ -1,0 +1,82 @@
+{
+  "Source": "sounds/menu_radio/pirojok.mp3",
+  "Job": "d504cea5e39646df996d54d4433d6404",
+  "Outputs": {
+    "sounds/menu_radio/pirojok.vsnd_c": {
+      "Size": 7761083,
+      "Time": 639322659915441194,
+      "Hash": "2f402860bc33343e"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/pirojok.flac",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/pirojok.mp3",
+      "Exists": true,
+      "Checksum": 101415919,
+      "Size": 8000112,
+      "Time": 639322657759344304
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/pirojok.mp3.meta",
+      "Exists": true,
+      "Checksum": 3452815719,
+      "Size": 127286,
+      "Time": 639322657759354301
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/pirojok.ogg",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/pirojok.opus",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/pirojok.vsnd",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/pirojok.wav",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "CompileSound",
+      "Data": 0,
+      "Name": "Sound Compiler Version",
+      "Fingerprint": 4
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null
+  },
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.38
+}

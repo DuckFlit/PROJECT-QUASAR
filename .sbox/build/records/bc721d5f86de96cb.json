@@ -1,0 +1,82 @@
+{
+  "Source": "sounds/menu_radio/leto.mp3",
+  "Job": "9a372f05208c46dcafbc627b5dc3be0f",
+  "Outputs": {
+    "sounds/menu_radio/leto.vsnd_c": {
+      "Size": 8728027,
+      "Time": 639322659916801222,
+      "Hash": "4fe46ecf69fa7ad4"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/leto.flac",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/leto.mp3",
+      "Exists": true,
+      "Checksum": 1079952254,
+      "Size": 8814155,
+      "Time": 639322657758884327
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/leto.mp3.meta",
+      "Exists": true,
+      "Checksum": 1760223103,
+      "Size": 54,
+      "Time": 639322657758884327
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/leto.ogg",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/leto.opus",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/leto.vsnd",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/leto.wav",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "CompileSound",
+      "Data": 0,
+      "Name": "Sound Compiler Version",
+      "Fingerprint": 4
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null
+  },
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.54
+}

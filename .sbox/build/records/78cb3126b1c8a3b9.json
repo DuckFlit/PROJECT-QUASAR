@@ -1,0 +1,46 @@
+{
+  "Source": "mats/riftaura.vmat",
+  "Job": "f2722f40029f4bc89afe1b741d7bb235",
+  "Outputs": {
+    "mats/riftaura.vmat_c": {
+      "Size": 2870,
+      "Time": 639322659912621212,
+      "Hash": "7782ac06812c0b10"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/project-quasar/assets/mats/riftaura.vmat",
+      "Exists": true,
+      "Checksum": 533322876,
+      "Size": 289,
+      "Time": 639322657756884318
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "CompileMaterial",
+      "Data": 0,
+      "Name": "Material Compiler Version",
+      "Fingerprint": 26
+    },
+    {
+      "Compiler": "CompileMaterial",
+      "Data": 0,
+      "Name": "shaders/anomaly_aura.shader",
+      "Fingerprint": 0
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null
+  },
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.11
+}

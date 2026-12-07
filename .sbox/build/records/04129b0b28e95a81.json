@@ -1,0 +1,34 @@
+{
+  "Source": "weapons/mp5/animations/mp5_fire.ag",
+  "Job": "0646aab59fe54735aca958013dca17cd",
+  "Outputs": {
+    "weapons/mp5/animations/mp5_fire.ag_c": {
+      "Size": 2437,
+      "Time": 639322659923171205,
+      "Hash": "b34d15c18345e7e6"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/project-quasar/assets/weapons/mp5/animations/mp5_fire.ag",
+      "Exists": true,
+      "Checksum": 4126052138,
+      "Size": 9539,
+      "Time": 639322657759484327
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null
+  },
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.54
+}

@@ -123,360 +123,6 @@
       ]
     },
     {
-      "__guid": "11f4a6a7-0505-469d-85f9-2545e6463112",
-      "__version": 2,
-      "Flags": 32768,
-      "Name": "Block",
-      "Position": "105.976166,-143.857834,1114.0813",
-      "Rotation": "0,0,0,1",
-      "Scale": "1,1,1",
-      "Tags": "world",
-      "Enabled": true,
-      "NetworkMode": 2,
-      "NetworkFlags": 0,
-      "NetworkOrphaned": 0,
-      "NetworkTransmit": true,
-      "OwnerTransfer": 1,
-      "Components": [
-        {
-          "__type": "Sandbox.MeshComponent",
-          "__guid": "4361abba-e693-4d35-8a55-0d3aa2fc1b29",
-          "__enabled": true,
-          "Flags": 0,
-          "ColliderFlags": 0,
-          "Collision": "Mesh",
-          "Color": "1,1,1,1",
-          "DisabledInLowQuality": false,
-          "Elasticity": null,
-          "Friction": null,
-          "HideInGame": false,
-          "IsTrigger": false,
-          "LightmapOffset": null,
-          "Mesh": {
-            "Data": {
-              "$blob": "7938f2d5-8937-8a2f-b717-fa380fee7679"
-            },
-            "Materials": [
-              "materials/sbox/wall/wall_brick_b_blend_dirt.vmat"
-            ]
-          },
-          "OnComponentDestroy": null,
-          "OnComponentDisabled": null,
-          "OnComponentEnabled": null,
-          "OnComponentFixedUpdate": null,
-          "OnComponentStart": null,
-          "OnComponentUpdate": null,
-          "OnObjectTriggerEnter": null,
-          "OnObjectTriggerExit": null,
-          "OnTriggerEnter": null,
-          "OnTriggerExit": null,
-          "RenderOrder": 0,
-          "RenderType": "On",
-          "RollingResistance": null,
-          "SmoothingAngle": 40,
-          "Static": true,
-          "Surface": null,
-          "SurfaceVelocity": "0,0,0"
-        }
-      ],
-      "Children": []
-    },
-    {
-      "__guid": "f0e3bfb1-e19f-40cf-8cf0-66b3b8e0b499",
-      "__version": 2,
-      "Flags": 32768,
-      "Name": "Block (3)",
-      "Position": "105.976166,-143.857834,1482.8634",
-      "Rotation": "0,0,0,1",
-      "Scale": "1,1,1",
-      "Tags": "world",
-      "Enabled": true,
-      "NetworkMode": 2,
-      "NetworkFlags": 0,
-      "NetworkOrphaned": 0,
-      "NetworkTransmit": true,
-      "OwnerTransfer": 1,
-      "Components": [
-        {
-          "__type": "Sandbox.MeshComponent",
-          "__guid": "86a029fb-ecbf-4916-a4c0-9555b5cc6276",
-          "__enabled": true,
-          "Flags": 0,
-          "ColliderFlags": 0,
-          "Collision": "Mesh",
-          "Color": "1,1,1,1",
-          "DisabledInLowQuality": false,
-          "Elasticity": null,
-          "Friction": null,
-          "HideInGame": false,
-          "IsTrigger": false,
-          "LightmapOffset": null,
-          "Mesh": {
-            "Data": {
-              "$blob": "7938f2d5-8937-8a2f-b717-fa380fee7679"
-            },
-            "Materials": [
-              "materials/sbox/wall/wall_brick_b_blend_dirt.vmat"
-            ]
-          },
-          "OnComponentDestroy": null,
-          "OnComponentDisabled": null,
-          "OnComponentEnabled": null,
-          "OnComponentFixedUpdate": null,
-          "OnComponentStart": null,
-          "OnComponentUpdate": null,
-          "OnObjectTriggerEnter": null,
-          "OnObjectTriggerExit": null,
-          "OnTriggerEnter": null,
-          "OnTriggerExit": null,
-          "RenderOrder": 0,
-          "RenderType": "On",
-          "RollingResistance": null,
-          "SmoothingAngle": 40,
-          "Static": true,
-          "Surface": null,
-          "SurfaceVelocity": "0,0,0"
-        }
-      ],
-      "Children": []
-    },
-    {
-      "__guid": "04d80b48-990e-4084-b0d3-b83163b5fd3c",
-      "__version": 2,
-      "Flags": 32768,
-      "Name": "Block",
-      "Position": "109.781952,186.040039,1315.58838",
-      "Rotation": "0,0,0,1",
-      "Scale": "1,1,1",
-      "Tags": "world",
-      "Enabled": true,
-      "NetworkMode": 2,
-      "NetworkFlags": 0,
-      "NetworkOrphaned": 0,
-      "NetworkTransmit": true,
-      "OwnerTransfer": 1,
-      "Components": [
-        {
-          "__type": "Sandbox.MeshComponent",
-          "__guid": "9c27a4f0-0555-4002-87ad-25369eb38c6a",
-          "__enabled": true,
-          "Flags": 0,
-          "ColliderFlags": 0,
-          "Collision": "Mesh",
-          "Color": "1,1,1,1",
-          "DisabledInLowQuality": false,
-          "Elasticity": null,
-          "Friction": null,
-          "HideInGame": false,
-          "IsTrigger": false,
-          "LightmapOffset": null,
-          "Mesh": {
-            "Data": {
-              "$blob": "d38979ae-ac39-8d7b-87b9-24984dfc5afe"
-            },
-            "Materials": [
-              "materials/sbox/wall/wall_brick_b_blend_dirt.vmat"
-            ]
-          },
-          "OnComponentDestroy": null,
-          "OnComponentDisabled": null,
-          "OnComponentEnabled": null,
-          "OnComponentFixedUpdate": null,
-          "OnComponentStart": null,
-          "OnComponentUpdate": null,
-          "OnObjectTriggerEnter": null,
-          "OnObjectTriggerExit": null,
-          "OnTriggerEnter": null,
-          "OnTriggerExit": null,
-          "RenderOrder": 0,
-          "RenderType": "On",
-          "RollingResistance": null,
-          "SmoothingAngle": 40,
-          "Static": true,
-          "Surface": null,
-          "SurfaceVelocity": "0,0,0"
-        }
-      ],
-      "Children": []
-    },
-    {
-      "__guid": "2f57a846-ed92-40d9-a42d-1ce8a03a5e46",
-      "__version": 2,
-      "Flags": 32768,
-      "Name": "Block (4)",
-      "Position": "-307.85141,-154.465668,1315.58838",
-      "Rotation": "0,0,-0.707106769,0.707106769",
-      "Scale": "1,1,1",
-      "Tags": "world",
-      "Enabled": true,
-      "NetworkMode": 2,
-      "NetworkFlags": 0,
-      "NetworkOrphaned": 0,
-      "NetworkTransmit": true,
-      "OwnerTransfer": 1,
-      "Components": [
-        {
-          "__type": "Sandbox.MeshComponent",
-          "__guid": "d517337d-3623-4680-bd3a-32350004cf91",
-          "__enabled": true,
-          "Flags": 0,
-          "ColliderFlags": 0,
-          "Collision": "Mesh",
-          "Color": "1,1,1,1",
-          "DisabledInLowQuality": false,
-          "Elasticity": null,
-          "Friction": null,
-          "HideInGame": false,
-          "IsTrigger": false,
-          "LightmapOffset": null,
-          "Mesh": {
-            "Data": {
-              "$blob": "d38979ae-ac39-8d7b-87b9-24984dfc5afe"
-            },
-            "Materials": [
-              "materials/sbox/wall/wall_brick_b_blend_dirt.vmat"
-            ]
-          },
-          "OnComponentDestroy": null,
-          "OnComponentDisabled": null,
-          "OnComponentEnabled": null,
-          "OnComponentFixedUpdate": null,
-          "OnComponentStart": null,
-          "OnComponentUpdate": null,
-          "OnObjectTriggerEnter": null,
-          "OnObjectTriggerExit": null,
-          "OnTriggerEnter": null,
-          "OnTriggerExit": null,
-          "RenderOrder": 0,
-          "RenderType": "On",
-          "RollingResistance": null,
-          "SmoothingAngle": 40,
-          "Static": true,
-          "Surface": null,
-          "SurfaceVelocity": "0,0,0"
-        }
-      ],
-      "Children": []
-    },
-    {
-      "__guid": "8b6f1a89-6c60-4fc8-8f41-73245fc45d0f",
-      "__version": 2,
-      "Flags": 32768,
-      "Name": "Block (2)",
-      "Position": "523.487183,-122.545097,1315.56995",
-      "Rotation": "0,0,-0.707106769,0.707106769",
-      "Scale": "1,1,1",
-      "Tags": "world",
-      "Enabled": true,
-      "NetworkMode": 2,
-      "NetworkFlags": 0,
-      "NetworkOrphaned": 0,
-      "NetworkTransmit": true,
-      "OwnerTransfer": 1,
-      "Components": [
-        {
-          "__type": "Sandbox.MeshComponent",
-          "__guid": "2374d095-2e84-4402-a091-8db960dcbc32",
-          "__enabled": true,
-          "Flags": 0,
-          "ColliderFlags": 0,
-          "Collision": "Mesh",
-          "Color": "1,1,1,1",
-          "DisabledInLowQuality": false,
-          "Elasticity": null,
-          "Friction": null,
-          "HideInGame": false,
-          "IsTrigger": false,
-          "LightmapOffset": null,
-          "Mesh": {
-            "Data": {
-              "$blob": "d1c05a3d-43ec-8b25-a454-4064944ba04b"
-            },
-            "Materials": [
-              "materials/sbox/wall/wall_brick_b_blend_dirt.vmat"
-            ]
-          },
-          "OnComponentDestroy": null,
-          "OnComponentDisabled": null,
-          "OnComponentEnabled": null,
-          "OnComponentFixedUpdate": null,
-          "OnComponentStart": null,
-          "OnComponentUpdate": null,
-          "OnObjectTriggerEnter": null,
-          "OnObjectTriggerExit": null,
-          "OnTriggerEnter": null,
-          "OnTriggerExit": null,
-          "RenderOrder": 0,
-          "RenderType": "On",
-          "RollingResistance": null,
-          "SmoothingAngle": 40,
-          "Static": true,
-          "Surface": null,
-          "SurfaceVelocity": "0,0,0"
-        }
-      ],
-      "Children": []
-    },
-    {
-      "__guid": "181d257c-d6cc-4ef4-91b0-c817a3e8cae4",
-      "__version": 2,
-      "Flags": 32768,
-      "Name": "Block (1)",
-      "Position": "109.781952,-476.667542,1315.58838",
-      "Rotation": "0,0,0,1",
-      "Scale": "1,1,1",
-      "Tags": "world",
-      "Enabled": true,
-      "NetworkMode": 2,
-      "NetworkFlags": 0,
-      "NetworkOrphaned": 0,
-      "NetworkTransmit": true,
-      "OwnerTransfer": 1,
-      "Components": [
-        {
-          "__type": "Sandbox.MeshComponent",
-          "__guid": "d44e036e-1d8d-4c0f-9814-d450544eaf81",
-          "__enabled": true,
-          "Flags": 0,
-          "ColliderFlags": 0,
-          "Collision": "Mesh",
-          "Color": "1,1,1,1",
-          "DisabledInLowQuality": false,
-          "Elasticity": null,
-          "Friction": null,
-          "HideInGame": false,
-          "IsTrigger": false,
-          "LightmapOffset": null,
-          "Mesh": {
-            "Data": {
-              "$blob": "d38979ae-ac39-8d7b-87b9-24984dfc5afe"
-            },
-            "Materials": [
-              "materials/sbox/wall/wall_brick_b_blend_dirt.vmat"
-            ]
-          },
-          "OnComponentDestroy": null,
-          "OnComponentDisabled": null,
-          "OnComponentEnabled": null,
-          "OnComponentFixedUpdate": null,
-          "OnComponentStart": null,
-          "OnComponentUpdate": null,
-          "OnObjectTriggerEnter": null,
-          "OnObjectTriggerExit": null,
-          "OnTriggerEnter": null,
-          "OnTriggerExit": null,
-          "RenderOrder": 0,
-          "RenderType": "On",
-          "RollingResistance": null,
-          "SmoothingAngle": 40,
-          "Static": true,
-          "Surface": null,
-          "SurfaceVelocity": "0,0,0"
-        }
-      ],
-      "Children": []
-    },
-    {
       "__guid": "2ea1251b-c1c1-47d5-9d1a-e8eba1a51a69",
       "__version": 2,
       "Flags": 0,
@@ -934,7 +580,7 @@
           "IsStatic": true,
           "MaterialGroup": null,
           "Model": {
-            "Id": "4825c597-7633-4c15-ac23-e42545eaf2ff",
+            "Id": "21ac211a-27de-4925-8f25-812e1ae308f8",
             "Path": "models/terrenos/terrain 1.vmdl"
           },
           "OnComponentDestroy": null,
@@ -960,12 +606,12 @@
           "LodOverride": null,
           "MaterialGroup": null,
           "MaterialOverride": {
-            "Id": "13acc8d6-34c3-4e4e-9b55-a22fc39db667",
+            "Id": "a847931b-f2d3-4fa3-ab6c-cf760cf18a39",
             "Path": "materials/grass floor blend.vmat"
           },
           "Materials": null,
           "Model": {
-            "Id": "4825c597-7633-4c15-ac23-e42545eaf2ff",
+            "Id": "21ac211a-27de-4925-8f25-812e1ae308f8",
             "Path": "models/terrenos/terrain 1.vmdl"
           },
           "OnComponentDestroy": null,
@@ -993,7 +639,7 @@
           "Friction": null,
           "IsTrigger": false,
           "Model": {
-            "Id": "4825c597-7633-4c15-ac23-e42545eaf2ff",
+            "Id": "21ac211a-27de-4925-8f25-812e1ae308f8",
             "Path": "models/terrenos/terrain 1.vmdl"
           },
           "OnComponentDestroy": null,
@@ -1105,7 +751,7 @@
       "__version": 2,
       "Flags": 0,
       "Name": "graffiti_time",
-      "Position": "506.088806,-342.392303,1194.95129",
+      "Position": "524.807251,-342.392303,1194.95129",
       "Rotation": "4.37113847E-08,-2.60540177E-15,5.96046448E-08,-0.99999994",
       "Scale": "1,1,1",
       "Tags": "",
@@ -1130,7 +776,7 @@
           "CoverageRange": 0.07,
           "Decals": [
             {
-              "Id": "335595cf-0357-48ab-b984-1a580c9be29b",
+              "Id": "b9857910-7093-4d44-8f4c-f56f6a595ad7",
               "Path": "materials/graffiti/graffiti_time.decal"
             }
           ],
@@ -1787,11 +1433,8 @@
           "LightmapOffset": null,
           "Mesh": {
             "Data": {
-              "$blob": "5d550d94-3467-81b3-8909-6117060753b0"
-            },
-            "Materials": [
-              "mats/brezent.vmat"
-            ]
+              "$blob": "8cff326c-251f-8c33-8a82-51d132c7c24f"
+            }
           },
           "OnComponentDestroy": null,
           "OnComponentDisabled": null,
@@ -1937,10 +1580,10 @@
           "Flags": 0,
           "BodyGroups": 18446744073709551615,
           "Health": 0,
-          "IsStatic": false,
+          "IsStatic": true,
           "MaterialGroup": null,
           "Model": {
-            "Id": "49e84b01-3fc9-4f1a-a1b4-355f1314de07",
+            "Id": "02326231-96d6-42dd-9863-a0061bb88694",
             "Path": "military assets/pallete/pallete.vmdl"
           },
           "OnComponentDestroy": null,
@@ -1968,7 +1611,7 @@
           "MaterialOverride": null,
           "Materials": null,
           "Model": {
-            "Id": "49e84b01-3fc9-4f1a-a1b4-355f1314de07",
+            "Id": "02326231-96d6-42dd-9863-a0061bb88694",
             "Path": "military assets/pallete/pallete.vmdl"
           },
           "OnComponentDestroy": null,
@@ -1996,7 +1639,7 @@
           "Friction": null,
           "IsTrigger": false,
           "Model": {
-            "Id": "49e84b01-3fc9-4f1a-a1b4-355f1314de07",
+            "Id": "02326231-96d6-42dd-9863-a0061bb88694",
             "Path": "military assets/pallete/pallete.vmdl"
           },
           "OnComponentDestroy": null,
@@ -2010,45 +1653,9 @@
           "OnTriggerEnter": null,
           "OnTriggerExit": null,
           "RollingResistance": null,
-          "Static": false,
+          "Static": true,
           "Surface": null,
           "SurfaceVelocity": "0,0,0"
-        },
-        {
-          "__type": "Sandbox.Rigidbody",
-          "__guid": "2bc75fd3-491b-4f3b-b1d2-12317513de61",
-          "__enabled": true,
-          "Flags": 0,
-          "AngularDamping": 0,
-          "EnableImpactDamage": true,
-          "EnhancedCcd": false,
-          "Gravity": true,
-          "GravityScale": 1,
-          "ImpactDamage": 0,
-          "InertiaScale": 1,
-          "LinearDamping": 0,
-          "Locking": {
-            "X": false,
-            "Y": false,
-            "Z": false,
-            "Pitch": false,
-            "Yaw": false,
-            "Roll": false
-          },
-          "MassCenterOverride": "0,0,0",
-          "MassOverride": 0,
-          "MinImpactDamageSpeed": 500,
-          "MotionEnabled": true,
-          "OnComponentDestroy": null,
-          "OnComponentDisabled": null,
-          "OnComponentEnabled": null,
-          "OnComponentFixedUpdate": null,
-          "OnComponentStart": null,
-          "OnComponentUpdate": null,
-          "OverrideMassCenter": false,
-          "RigidbodyFlags": 0,
-          "SleepThreshold": 2,
-          "StartAsleep": false
         }
       ],
       "Children": []
@@ -2079,7 +1686,7 @@
           "IsStatic": true,
           "MaterialGroup": null,
           "Model": {
-            "Id": "5740973d-d1ef-4077-b36b-a4b7fd5ac6b0",
+            "Id": "5fbd1656-0f3a-435c-bda8-06c839f88f6f",
             "Path": "model/31/untitled_140.vmdl"
           },
           "OnComponentDestroy": null,
@@ -2107,7 +1714,7 @@
           "MaterialOverride": null,
           "Materials": null,
           "Model": {
-            "Id": "5740973d-d1ef-4077-b36b-a4b7fd5ac6b0",
+            "Id": "5fbd1656-0f3a-435c-bda8-06c839f88f6f",
             "Path": "model/31/untitled_140.vmdl"
           },
           "OnComponentDestroy": null,
@@ -2135,7 +1742,7 @@
           "Friction": null,
           "IsTrigger": false,
           "Model": {
-            "Id": "5740973d-d1ef-4077-b36b-a4b7fd5ac6b0",
+            "Id": "5fbd1656-0f3a-435c-bda8-06c839f88f6f",
             "Path": "model/31/untitled_140.vmdl"
           },
           "OnComponentDestroy": null,
@@ -2185,7 +1792,7 @@
           "MaterialOverride": null,
           "Materials": null,
           "Model": {
-            "Id": "34bc97d2-ab6f-4c60-baf2-6e46bb60ae05",
+            "Id": "3a405b73-1cb7-4b3f-88f7-c5d39092c26d",
             "Path": "models workshop/rtx/military_radio.vmdl"
           },
           "OnComponentDestroy": null,
@@ -2283,7 +1890,7 @@
           "IsStatic": true,
           "MaterialGroup": null,
           "Model": {
-            "Id": "3ecbb5ab-089d-4f82-9277-06f86af6fe9d",
+            "Id": "9050c08b-834f-4fba-b6b8-468e85371eca",
             "Path": "models/electronics/radio2/radio2.vmdl"
           },
           "OnComponentDestroy": null,
@@ -2311,7 +1918,7 @@
           "MaterialOverride": null,
           "Materials": null,
           "Model": {
-            "Id": "3ecbb5ab-089d-4f82-9277-06f86af6fe9d",
+            "Id": "9050c08b-834f-4fba-b6b8-468e85371eca",
             "Path": "models/electronics/radio2/radio2.vmdl"
           },
           "OnComponentDestroy": null,
@@ -2435,7 +2042,7 @@
           "Friction": null,
           "IsTrigger": false,
           "Model": {
-            "Id": "3ecbb5ab-089d-4f82-9277-06f86af6fe9d",
+            "Id": "9050c08b-834f-4fba-b6b8-468e85371eca",
             "Path": "models/electronics/radio2/radio2.vmdl"
           },
           "OnComponentDestroy": null,
@@ -2519,7 +2126,7 @@
             "go": "07c84122-468c-41bd-97c4-7d73e348e32f",
             "component_type": "ModelRenderer"
           },
-          "BaseFlashIntensity": 0.15,
+          "BaseFlashIntensity": 0.55,
           "CameraShakeStrength": 0.35,
           "CursorHoverRadius": 650,
           "DebrisCount": 26,
@@ -2530,7 +2137,7 @@
               "Path": "models/props/debris/debris_cinderblock.vmdl"
             },
             {
-              "Id": "001cbb6c-2e8a-407e-b1c7-6f2191590c3f",
+              "Id": "f95ec99a-659f-44c0-b67f-3c189eefef94",
               "Path": "cardboard_debris_a_01.vmdl"
             },
             {
@@ -2556,7 +2163,7 @@
           ],
           "DebrisScaleMax": 4.5,
           "DebrisScaleMin": 1.5,
-          "FlashColor": "0.09504,0.42559,0.88837,1",
+          "FlashColor": "0.69767,0.04543,0.08891,1",
           "HeightSpread": 700,
           "HoverReactionStrength": 0.85,
           "HoverTremorStrength": 0.14,
@@ -2663,7 +2270,7 @@
           "Flags": 0,
           "BodyGroups": 18446744073709551615,
           "Health": 0,
-          "IsStatic": false,
+          "IsStatic": true,
           "MaterialGroup": null,
           "Model": {
             "Id": "0f0eed78-00fc-0000-1e01-000000000000",
@@ -2736,45 +2343,9 @@
           "OnTriggerEnter": null,
           "OnTriggerExit": null,
           "RollingResistance": null,
-          "Static": false,
+          "Static": true,
           "Surface": null,
           "SurfaceVelocity": "0,0,0"
-        },
-        {
-          "__type": "Sandbox.Rigidbody",
-          "__guid": "e3f8d6e3-c3c8-468b-8911-fa035af72cad",
-          "__enabled": true,
-          "Flags": 0,
-          "AngularDamping": 0,
-          "EnableImpactDamage": true,
-          "EnhancedCcd": false,
-          "Gravity": true,
-          "GravityScale": 1,
-          "ImpactDamage": 0,
-          "InertiaScale": 1,
-          "LinearDamping": 0,
-          "Locking": {
-            "X": false,
-            "Y": false,
-            "Z": false,
-            "Pitch": false,
-            "Yaw": false,
-            "Roll": false
-          },
-          "MassCenterOverride": "0,0,0",
-          "MassOverride": 240,
-          "MinImpactDamageSpeed": 500,
-          "MotionEnabled": true,
-          "OnComponentDestroy": null,
-          "OnComponentDisabled": null,
-          "OnComponentEnabled": null,
-          "OnComponentFixedUpdate": null,
-          "OnComponentStart": null,
-          "OnComponentUpdate": null,
-          "OverrideMassCenter": false,
-          "RigidbodyFlags": 0,
-          "SleepThreshold": 2,
-          "StartAsleep": false
         }
       ],
       "Children": []
@@ -2784,7 +2355,7 @@
       "__version": 2,
       "Flags": 0,
       "Name": "graffiti_smilie",
-      "Position": "506.088867,73.153595,1221.59399",
+      "Position": "524.807373,73.153595,1221.59399",
       "Rotation": "-0.130526945,7.7800113E-09,-5.90947167E-08,0.991444886",
       "Scale": "1,1,1",
       "Tags": "",
@@ -2809,7 +2380,7 @@
           "CoverageRange": 0.07,
           "Decals": [
             {
-              "Id": "c3c12868-57f0-47dd-9536-b69536fe72ea",
+              "Id": "3b70f770-1e45-4790-8d80-ffb8345009fa",
               "Path": "materials/graffiti/graffiti_smilie.decal"
             }
           ],
@@ -2839,7 +2410,7 @@
       "__version": 2,
       "Flags": 0,
       "Name": "graffiti_scribble03",
-      "Position": "506.088867,45.5405121,1336.50793",
+      "Position": "524.807373,45.5405121,1336.50793",
       "Rotation": "0.258819014,-1.54268172E-08,-5.75736614E-08,0.965925813",
       "Scale": "1,1,1",
       "Tags": "",
@@ -2864,7 +2435,7 @@
           "CoverageRange": 0.07,
           "Decals": [
             {
-              "Id": "14002254-a33a-4c24-b33d-cd99bb1c98f5",
+              "Id": "95d93de2-0d02-4310-b01e-94b3f383c5bb",
               "Path": "materials/graffiti/graffiti_scribble03.decal"
             }
           ],
@@ -3059,7 +2630,7 @@
       "__version": 2,
       "Flags": 0,
       "Name": "decal_plaster_01",
-      "Position": "506.088867,32.2983246,1168.85095",
+      "Position": "524.807373,32.2983246,1168.85095",
       "Rotation": "-0.99999994,5.96046377E-08,0,0",
       "Scale": "1,1,1",
       "Tags": "",
@@ -3114,7 +2685,7 @@
       "__version": 2,
       "Flags": 0,
       "Name": "decal_plaster_02",
-      "Position": "515.671509,-17.8542747,1245.87183",
+      "Position": "534.390015,1.20321655,1245.87183",
       "Rotation": "0.707106709,0.707106769,0,0",
       "Scale": "1,1,1",
       "Tags": "",
@@ -3136,62 +2707,7 @@
           "ColorTint": "1,1,1,1",
           "CoverageAmount": 1,
           "CoverageFadeIn": 0,
-          "CoverageRange": 0.07,
-          "Decals": [
-            {
-              "Id": "5239f927-066c-45fe-b39d-9c52cae64d6e",
-              "Path": "materials/decals/plaster/decal_plaster_02.decal"
-            }
-          ],
-          "Depth": 8,
-          "LifeTime": 0,
-          "Looped": false,
-          "OnComponentDestroy": null,
-          "OnComponentDisabled": null,
-          "OnComponentEnabled": null,
-          "OnComponentFixedUpdate": null,
-          "OnComponentStart": null,
-          "OnComponentUpdate": null,
-          "Parallax": 1,
-          "Rotation": 0,
-          "Scale": 1,
-          "SequenceId": 0,
-          "SheetSequence": false,
-          "Size": "1,1",
-          "SortLayer": 0,
-          "Transient": false
-        }
-      ],
-      "Children": []
-    },
-    {
-      "__guid": "95456643-f058-4625-bfa9-7ad95689c2cb",
-      "__version": 2,
-      "Flags": 0,
-      "Name": "decal_plaster_02",
-      "Position": "506.088867,15.9104729,1250.26807",
-      "Rotation": "-0.707106709,4.21468478E-08,4.21468371E-08,-0.707106709",
-      "Scale": "1,1,1",
-      "Tags": "",
-      "Enabled": true,
-      "NetworkMode": 2,
-      "NetworkFlags": 0,
-      "NetworkOrphaned": 0,
-      "NetworkTransmit": true,
-      "OwnerTransfer": 1,
-      "Components": [
-        {
-          "__type": "Sandbox.Decal",
-          "__guid": "ad73b07d-a28f-4e05-b604-e16db55515fb",
-          "__enabled": true,
-          "Flags": 0,
-          "__version": 3,
-          "AttenuationAngle": 1,
-          "ColorMix": 1,
-          "ColorTint": "1,1,1,1",
-          "CoverageAmount": 1,
-          "CoverageFadeIn": 0,
-          "CoverageRange": 0.07,
+          "CoverageRange": 0,
           "Decals": [
             {
               "Id": "5239f927-066c-45fe-b39d-9c52cae64d6e",
@@ -3224,7 +2740,7 @@
       "__version": 2,
       "Flags": 0,
       "Name": "decal_plaster_02",
-      "Position": "506.088867,95.5512161,1249.03662",
+      "Position": "524.807373,95.5512161,1249.03662",
       "Rotation": "-0.99999994,5.96046377E-08,0,0",
       "Scale": "1,1,1",
       "Tags": "",
@@ -3279,7 +2795,7 @@
       "__version": 2,
       "Flags": 0,
       "Name": "graffiti_collection03",
-      "Position": "506.088867,85.1492615,1268.59509",
+      "Position": "524.807373,85.1492615,1268.59509",
       "Rotation": "4.37113847E-08,-2.60540177E-15,-5.96046448E-08,0.99999994",
       "Scale": "1,1,1",
       "Tags": "",
@@ -3304,7 +2820,7 @@
           "CoverageRange": 0.07,
           "Decals": [
             {
-              "Id": "4ceac759-5d95-4b67-a461-7d2dce6d0a98",
+              "Id": "6b729b46-9a4d-4d6e-8e00-60f7f2208864",
               "Path": "materials/graffiti/graffiti_collection03.decal"
             }
           ],
@@ -3444,7 +2960,7 @@
       "__version": 2,
       "Flags": 0,
       "Name": "decal_plaster_03",
-      "Position": "506.088837,-357.30127,1226.74084",
+      "Position": "524.807312,-357.30127,1226.74084",
       "Rotation": "0.60876143,-3.62850123E-08,-4.72875463E-08,0.793353319",
       "Scale": "1,1,1",
       "Tags": "",
@@ -3495,11 +3011,66 @@
       "Children": []
     },
     {
+      "__guid": "a9ab857c-ad17-448a-8e3a-860e318a7b73",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "decal_plaster_03 (1)",
+      "Position": "527.446533,-309.79126,1256.40637",
+      "Rotation": "0.991444707,-5.90947167E-08,-7.77996512E-09,0.130526155",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.Decal",
+          "__guid": "d5b5153f-c942-485f-a891-d4a7183da9ef",
+          "__enabled": true,
+          "Flags": 0,
+          "__version": 3,
+          "AttenuationAngle": 1,
+          "ColorMix": 1,
+          "ColorTint": "1,1,1,1",
+          "CoverageAmount": 1,
+          "CoverageFadeIn": 0,
+          "CoverageRange": 0.07,
+          "Decals": [
+            {
+              "Id": "1d5e3ad5-37d2-4271-abea-2f2b04a60f9a",
+              "Path": "materials/decals/plaster/decal_plaster_03.decal"
+            }
+          ],
+          "Depth": 8,
+          "LifeTime": 0,
+          "Looped": false,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Parallax": 1,
+          "Rotation": 0,
+          "Scale": 1,
+          "SequenceId": 0,
+          "SheetSequence": false,
+          "Size": "1,1",
+          "SortLayer": 0,
+          "Transient": false
+        }
+      ],
+      "Children": []
+    },
+    {
       "__guid": "5cfe59e5-7ad4-4450-a350-f488a0657645",
       "__version": 2,
       "Flags": 0,
       "Name": "decal_plaster_04",
-      "Position": "506.088776,-372.217834,1139.08142",
+      "Position": "524.807251,-372.217834,1139.08142",
       "Rotation": "4.37113847E-08,-2.60540177E-15,-5.96046448E-08,0.99999994",
       "Scale": "1,1,1",
       "Tags": "",
@@ -3545,6 +3116,122 @@
           "Size": "1,1",
           "SortLayer": 0,
           "Transient": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "df1aba27-f9bf-41dd-afdd-b8e1a76d1263",
+      "__version": 2,
+      "__Prefab": {
+        "Id": "c3e7920e-4536-4394-8823-933a7ba92c7b",
+        "Path": "prefabs/block.prefab"
+      },
+      "__PrefabInstancePatch": {
+        "AddedObjects": [],
+        "RemovedObjects": [],
+        "PropertyOverrides": [
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "8de1c2f0-eebe-45ab-8816-0a6eacd122a0"
+            },
+            "Property": "Name",
+            "Value": "Block"
+          },
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "8de1c2f0-eebe-45ab-8816-0a6eacd122a0"
+            },
+            "Property": "Position",
+            "Value": "159.652222,-158.239929,1113.29956"
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "e9aa1419-3c78-4a2f-8a28-1c96b87d845c"
+            },
+            "Property": "Mesh",
+            "Value": {
+              "Data": "AQAAAAcAAAAIAAAAdG9wb2xvZ3nEAQAACAAAABgAAAAGAAAAAAAAAAIAAAAEAAAABgAAAAgAAAAKAAAADAAAAA4AAAABAAAAAQAAAAIAAAAAAAAAAAAAAAAAAAARAAAABQAAAAIAAAADAAAABAAAAAAAAAABAAAAAgAAABQAAAADAAAAAwAAAAUAAAAGAAAAAAAAAAIAAAAEAAAAFwAAAAQAAAAAAAAABwAAAAAAAAAAAAAAAwAAAAYAAAASAAAAAgAAAAUAAAAJAAAACgAAAAEAAAAEAAAACAAAABMAAAAEAAAABgAAAAsAAAAMAAAAAQAAAAUAAAAKAAAAFgAAAAMAAAAHAAAADQAAAA4AAAABAAAABgAAAAwAAAAVAAAABQAAAAQAAAAPAAAACAAAAAEAAAAHAAAADgAAABAAAAACAAAAAAAAABEAAAAHAAAAAgAAAAcAAAAQAAAADQAAAAUAAAAEAAAAEwAAAA8AAAACAAAAAwAAABIAAAAFAAAABAAAAAYAAAAVAAAACwAAAAMAAAABAAAAFAAAAAEAAAAFAAAAAgAAABcAAAADAAAAAwAAAAUAAAAWAAAACQAAAAQAAAAGAAAADgAAABIAAAAWAAAAFwAAABUAAAAJAAAAcG9zaXRpb25zYAAAAHRawMPKfZbDgAciQXRawEPKfZbDgAciQXRawEPKfZZDgAciQXRawMPKfZZDgAciQXRawMPKfZZDgAciwXRawEPKfZZDgAciwXRawEPKfZbDgAciwXRawMPKfZbDgAciwQYAAABibGVuZHNgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABgAAAGNvbG9yc2AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAdGV4Y29vcmTAAAAA+BaIQBIUjUDwDeG/53sRwfgWiECAm5a+EhSNwOd7EcHwDeG/gJuWvvgWiMDnexHB8A3hvxIUjUCIm5a+53sRwfgWiECIm5a+8A3hP8nzDsH4FohAEhSNQIiblj7J8w7B8A3hvxIUjUD4FohAyfMOwfAN4b+Im5a+EhSNQMnzDsESFI1A53sRwfAN4b/J8w7BiJuWvsnzDsHwDeE/53sRwRIUjcDJ8w7B+BaIQOd7EcGIm5Y+53sRwfgWiMDJ8w7BDQAAAG1hdGVyaWFsaW5kZXgYAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACQAAAGVkZ2VmbGFnc2AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+              "Materials": [
+                "materials/sbox/wall/wall_brick_b_blend_dirt.vmat",
+                "materials/sbox/ceiling/ceiling_plaster_01.vmat"
+              ]
+            }
+          },
+          {
+            "Target": {
+              "Type": "Component",
+              "IdValue": "3f977ed9-a412-421f-9c3b-2b0d6c6ae0c9"
+            },
+            "Property": "Mesh",
+            "Value": {
+              "Data": "AQAAAAcAAAAIAAAAdG9wb2xvZ3nEAQAACAAAABgAAAAGAAAAAAAAAAIAAAAEAAAABgAAAAgAAAAKAAAADAAAAA4AAAABAAAAAQAAAAIAAAAAAAAAAAAAAAAAAAARAAAABQAAAAIAAAADAAAABAAAAAAAAAABAAAAAgAAABQAAAADAAAAAwAAAAUAAAAGAAAAAAAAAAIAAAAEAAAAFwAAAAQAAAAAAAAABwAAAAAAAAAAAAAAAwAAAAYAAAASAAAAAgAAAAUAAAAJAAAACgAAAAEAAAAEAAAACAAAABMAAAAEAAAABgAAAAsAAAAMAAAAAQAAAAUAAAAKAAAAFgAAAAMAAAAHAAAADQAAAA4AAAABAAAABgAAAAwAAAAVAAAABQAAAAQAAAAPAAAACAAAAAEAAAAHAAAADgAAABAAAAACAAAAAAAAABEAAAAHAAAAAgAAAAcAAAAQAAAADQAAAAUAAAAEAAAAEwAAAA8AAAACAAAAAwAAABIAAAAFAAAABAAAAAYAAAAVAAAACwAAAAMAAAABAAAAFAAAAAEAAAAFAAAAAgAAABcAAAADAAAAAwAAAAUAAAAWAAAACQAAAAQAAAAGAAAADgAAABIAAAAWAAAAFwAAABUAAAAJAAAAcG9zaXRpb25zYAAAAGREwsPKfZbDgAciQWREwkPKfZbDgAciQWREwkPKfZZDgAciQWREwsPKfZZDgAciQWREwsPKfZZDgAciwWREwkPKfZZDgAciwWREwkPKfZbDgAciwWREwsPKfZbDgAciwQYAAABibGVuZHNgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABgAAAGNvbG9yc2AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAdGV4Y29vcmTAAAAA+BaIQBIUjUCwtei/53sRwfgWiECAm5a+EhSNwOd7EcGwtei/gJuWvvgWiMDnexHBsLXovxIUjUCIm5a+53sRwfgWiECIm5a+sLXoP8nzDsH4FohAEhSNQIiblj7J8w7BsLXovxIUjUD4FohAyfMOwbC16L+Im5a+EhSNQMnzDsESFI1A53sRwbC16L/J8w7BiJuWvsnzDsGwteg/53sRwRIUjcDJ8w7B+BaIQOd7EcGIm5Y+53sRwfgWiMDJ8w7BDQAAAG1hdGVyaWFsaW5kZXgYAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAACQAAAGVkZ2VmbGFnc2AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+              "Materials": [
+                "materials/sbox/wall/wall_brick_b_blend_dirt.vmat",
+                "materials/sbox/ceiling/ceiling_plaster_01.vmat"
+              ]
+            }
+          }
+        ],
+        "MovedObjects": []
+      },
+      "__PrefabIdToInstanceId": {
+        "8de1c2f0-eebe-45ab-8816-0a6eacd122a0": "df1aba27-f9bf-41dd-afdd-b8e1a76d1263",
+        "43cc4d10-b57f-424e-8421-81001b33b234": "13c89345-e61d-4e01-ac55-a4ea3b172d02",
+        "5d61c9d2-263a-455f-87bf-b13fdaa7dd3c": "e24ee721-d176-4eed-bf6d-37f38214816a",
+        "20fea7fc-4a85-4c3f-95aa-09a44c4fb37e": "04fb0352-6028-4ca2-933e-9cf0fd724416",
+        "ede22bb1-1974-4026-bbac-a97fae1f3a47": "41ecce75-06e5-480a-a2a2-07f13a9a3507",
+        "74edeb8d-31a1-49ff-b02c-abd27acc0d8e": "22c0e9bb-801b-4300-a410-bff4e8de311b",
+        "755b1b12-b6b4-4580-940a-540b1822429d": "84bd7647-c926-46bd-b2a0-b477697b463d",
+        "707182e4-66e1-4c34-af31-3161578faefd": "092f02c2-78d0-4eca-bc46-a10ddd8a644c",
+        "80449d06-afb2-46f8-820d-4d16cd927c57": "a31eefe1-160a-4c69-a9cc-1e98c56608c8",
+        "e9aa1419-3c78-4a2f-8a28-1c96b87d845c": "f126db0d-69b0-49aa-a2bf-0a7577ff46a5",
+        "3f977ed9-a412-421f-9c3b-2b0d6c6ae0c9": "9c5e72b0-0004-4416-a29b-6dc5adc1de6e",
+        "58ca68ac-6203-45e2-8b71-0945001a3222": "d0b5fac6-44e8-4a04-9b70-aabd14c4cf53",
+        "119353e1-3b31-400d-b08b-f454fc155067": "4505b449-9543-4655-952e-d027976293f1",
+        "3272b0b6-7335-46c5-b8d2-b4e37278436b": "ea2f6653-27a0-410a-8dda-94a3bec16dc5",
+        "2181a591-cc4a-4fa4-8ebc-3fa9e3eafcae": "f32fce09-03ca-44ef-9f13-76574a6e4b72",
+        "71eb5d6e-4736-4751-a7d9-c511e38aae19": "184735af-e708-4cd5-96d1-ec707bf4554f",
+        "4192dfbf-1ff0-4acd-9670-58f6432685c6": "8c60f547-d22f-4a1a-827b-49b4b09d4a27"
+      }
+    },
+    {
+      "__guid": "f45e56cc-29a2-494f-afb6-2917688005b8",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Volumetric Fog",
+      "Position": "1412.59351,-91.7267303,1123.43945",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.VolumetricFogVolume",
+          "__guid": "fb5e0963-d617-4176-abc4-0d7f26e9dc01",
+          "__enabled": false,
+          "Flags": 0,
+          "Bounds": {
+            "Mins": "-1500,-1500,-1500",
+            "Maxs": "1500,1500,1500"
+          },
+          "Color": "1,1,1,1",
+          "FalloffExponent": 1,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Strength": 1
         }
       ],
       "Children": []

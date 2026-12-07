@@ -1,0 +1,39 @@
+{
+  "Source": "sounds/menu_radio/leto.sound",
+  "Job": "f62e1e7cee364653a12eb7427f0cbb8d",
+  "Outputs": {
+    "sounds/menu_radio/leto.sound_c": {
+      "Size": 1204,
+      "Time": 639322659917751510,
+      "Hash": "9c33c02bdde4df2d"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/leto.sound",
+      "Exists": true,
+      "Checksum": 1776742790,
+      "Size": 1080,
+      "Time": 639322657758884327
+    },
+    {
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/leto.sound_d",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.1
+}
