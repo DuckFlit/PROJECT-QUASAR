@@ -1,0 +1,19 @@
+# Editor files
+.vs/*
+.vscode/*
+obj
+bin
+*.sln
+*.slnx
+*idea
+
+# Asset files
+.sbox/*
+*.generated.*
+*.*_c
+!*.shader_c
+*.los
+*.vpk
+
+# Exported / standalone games
+Exports/
