@@ -30,10 +30,10 @@
 	}
 	else if ( _current is not null && _visibleActions.Count > 0 )
 	{
-		var active = _visibleActions[_selectedIndex];
+		bool activeLocked = IsLockedAt( _selectedIndex );
 		bool isPulse = _sinceTrigger < 0.16f;
 
-		<div class="prompt @( active.IsLocked ? "locked" : "" ) @( _isHolding ? "holding" : "" ) @( isPulse ? "pulse" : "" )"
+		<div class="prompt @( activeLocked ? "locked" : "" ) @( _isHolding ? "holding" : "" ) @( isPulse ? "pulse" : "" )"
 			 style="@GetPositionStyle()">
 
 			@if ( AnchorToObject )
@@ -55,14 +55,15 @@
 					{
 						var act = _visibleActions[i];
 						bool isSel = i == _selectedIndex;
-						var sub = act.IsLocked ? act.LockedSubtitle : act.Subtitle;
+						bool locked = IsLockedAt( i );
+						var sub = locked ? _lockReasons[i] : act.Subtitle;
 
-						<div class="action-row @( isSel ? "selected" : "" ) @( act.IsLocked ? "row-locked" : "" )">
+						<div class="action-row @( isSel ? "selected" : "" ) @( locked ? "row-locked" : "" )">
 							<div class="keycap">
 								@if ( isSel )
 								{
 									<span class="key-text">@GetKeyLabel( _current )</span>
-									@if ( act.HoldToInteract && !act.IsLocked )
+									@if ( act.HoldToInteract && !locked )
 									{
 										<span class="hold-badge">HOLD</span>
 									}
@@ -80,7 +81,7 @@
 									<div class="subtitle">@sub</div>
 								}
 
-								@if ( isSel && act.HoldToInteract && !act.IsLocked )
+								@if ( isSel && act.HoldToInteract && !locked )
 								{
 									<div class="progress-track">
 										<div class="progress-fill" style="width: @( (_holdProgress * 100f).ToString( "F1" ) )%;"></div>
@@ -115,6 +116,7 @@
 	private FpsPlayer _player;
 	private Interactable _current;
 	private readonly List<InteractAction> _visibleActions = new();
+	private readonly List<string> _lockReasons = new(); // null = доступно
 	private int _selectedIndex;
 
 	private float _holdProgress;
@@ -212,6 +214,7 @@
 	private void RefreshVisibleActions()
 	{
 		_visibleActions.Clear();
+		_lockReasons.Clear();
 		if ( _current is null || _current.Actions is null ) return;
 
 		var playerRoot = _player?.GameObject ?? GameObject;
@@ -220,10 +223,13 @@
 		{
 			if ( act is null ) continue;
 
-			if ( _current.CanInteractCondition is not null && !_current.CanInteractCondition( playerRoot, act ) )
-				continue;
+			// Выключенные, израсходованные, без доступа (Hide) и отсеянные условием не показываем,
+			// заблокированные (замок, пауза, нет тега) показываем с причиной
+			var state = _current.GetState( playerRoot, act, out var reason );
+			if ( state == ActionState.Hidden ) continue;
 
 			_visibleActions.Add( act );
+			_lockReasons.Add( state == ActionState.Locked ? (reason ?? "НЕДОСТУПНО") : null );
 		}
 
 		if ( _visibleActions.Count > 0 )
@@ -245,10 +251,12 @@
 		_isHolding = false;
 	}
 
+	private bool IsLockedAt( int i ) => i >= 0 && i < _lockReasons.Count && _lockReasons[i] is not null;
+
 	private void HandleInteractInput()
 	{
 		var act = _visibleActions[_selectedIndex];
-		if ( act.IsLocked )
+		if ( IsLockedAt( _selectedIndex ) )
 		{
 			_holdProgress = 0f;
 			_isHolding = false;
@@ -288,13 +296,18 @@
 
 		if ( act.Type == InteractionType.Carry )
 		{
+			// Переноска: физику считает тот, кто несёт (сетевое владение), хост не нужен
 			TryStartCarry( target );
 			target.Trigger( playerRoot, act );
 			_player?.AddCameraPunch( 4f, 0.4f, -6f );
 			return;
 		}
 
-		target.Trigger( playerRoot, act );
+		// Остальное идёт через хост (проверка и OnInteractedHost), эффекты увидят все
+		if ( _player is not null )
+			_player.RequestInteract( target, act );
+		else
+			target.TryInteract( playerRoot, act );
 	}
 
 private void TryStartCarry( Interactable target )
@@ -544,6 +557,7 @@ else
 	{
 		_current = null;
 		_visibleActions.Clear();
+		_lockReasons.Clear();
 		_selectedIndex = 0;
 		_holdProgress = 0f;
 		_isHolding = false;
@@ -575,6 +589,8 @@ protected override int BuildHash()
 		hc.Add( ShowCarryHints );
 		hc.Add( _selectedIndex );
 		hc.Add( _visibleActions.Count );
+		hc.Add( _current?.ObjectName );
+		foreach ( var r in _lockReasons ) hc.Add( r );
 		hc.Add( _isHolding );
 		hc.Add( _sinceTrigger < 0.16f );
 		hc.Add( (int)(_holdProgress * 100f) );

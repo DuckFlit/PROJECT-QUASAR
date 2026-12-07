@@ -110,7 +110,7 @@ public sealed partial class FpsPlayer
 	float deathRollSide = 1f;
 	Transform initialSpawn;
 	bool hasInitialSpawn;
-	Interactable reviveInteract;
+
 	HeartAudio heartAudio;
 	int lastBeatIndex;
 	bool flatlineSounded;
@@ -130,29 +130,8 @@ public sealed partial class FpsPlayer
 		initialSpawn = WorldTransform;
 		hasInitialSpawn = true;
 
-		// "Поднять раненого": создаётся на каждой машине локально; включается, когда игрок лежит
-		reviveInteract = Components.Create<Interactable>();
-		reviveInteract.ObjectName = "РАНЕНЫЙ";
-		reviveInteract.UseHighlight = false;
-		reviveInteract.MaxDistance = 96f;
-		reviveInteract.TargetOffset = new Vector3( 0f, 0f, 12f );
-		reviveInteract.RequireLineOfSight = true;
-		reviveInteract.AllowConeAssist = true;
-		reviveInteract.Priority = 10;
-		reviveInteract.Actions = new List<InteractAction>
-		{
-			new InteractAction
-			{
-				Type = InteractionType.Use,
-				Title = "ПОДНЯТЬ",
-				Subtitle = "ОКАЗАТЬ ПОМОЩЬ",
-				Icon = "medical_services",
-				HoldToInteract = true,
-				HoldDuration = ReviveHoldTime
-			}
-		};
-		reviveInteract.Interacted += ( who, act ) => RequestRevive();
-		reviveInteract.Enabled = false;
+		// Действия других игроков с этим (поднять, осмотреть, представиться, оттолкнуть): FpsPlayer.Social.cs
+		CreatePersonInteract();
 	}
 
 	/// <summary>Экран смерти и эффекты ранения: добавляем к HUD игрока, если в префабе его нет.</summary>
@@ -193,16 +172,6 @@ public sealed partial class FpsPlayer
 		PublishNetState();
 	}
 
-	void UpdateReviveInteract()
-	{
-		if ( reviveInteract is null ) return;
-
-		// Себя поднять нельзя; остальным действие доступно, пока игрок лежит
-		bool want = AllowRevive && IsProxy && Life == LifeState.Down;
-		if ( reviveInteract.Enabled != want )
-			reviveInteract.Enabled = want;
-	}
-
 	// ---------------------------------------------------------------
 	// Урон и смерть (выполняется у владельца)
 	// ---------------------------------------------------------------
@@ -237,13 +206,18 @@ public sealed partial class FpsPlayer
 		OnDied?.Invoke();
 	}
 
-	/// <summary>Попросить владельца поднять игрока (вызывает тот, кто оказывает помощь).</summary>
+	/// <summary>
+	/// Поднять игрока. Вызывает хост после проверки действия "ПОДНЯТЬ" (FpsPlayer.Social.cs).
+	/// byPlayerId = объект игрока, который помог (имя показывается так, как его знает поднятый).
+	/// </summary>
 	[Rpc.Owner]
-	public void RequestRevive()
+	public void ReceiveRevive( Guid byPlayerId )
 	{
+		if ( !FromHost ) return;
 		if ( Life != LifeState.Down || !AllowRevive ) return;
 
-		string who = Rpc.Caller?.DisplayName ?? "союзник";
+		var by = FindPlayer( Scene, byPlayerId );
+		string who = by is not null ? by.NameFor( this ) : "СОЮЗНИК";
 
 		Life = LifeState.Alive;
 		Health = MathF.Min( MaxHealth, MathF.Max( 1f, ReviveHealth ) );
@@ -260,6 +234,7 @@ public sealed partial class FpsPlayer
 		pitchVelocity -= 20f;
 		landVelocity += 40f;
 
+		Notify( "МЕД", "ВАС ПОДНЯЛ: " + who, NoticeKind.Good, 4f );
 		OnRevived?.Invoke( who );
 	}
 

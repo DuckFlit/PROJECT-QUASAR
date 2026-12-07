@@ -219,6 +219,12 @@
 				case "ooc":
 					channel = ChatChannel.Ooc;
 					break;
+				case "name":
+				case "имя":
+					// Имя персонажа: его видят те, кому вы представились
+					if ( _player is null || !_player.SetCharacterName( body ) )
+						PushSys( $"Ваше имя: {_player?.CharacterName ?? "—"}. Сменить: /name Имя Фамилия" );
+					return;
 				default:
 					PushLocal( new ChatEntry
 					{
@@ -234,13 +240,37 @@
 		if ( string.IsNullOrWhiteSpace( body ) )
 			return;
 
-		BroadcastChat( (int)channel, author, body, extra, pos );
+		// OOC подписывается ником Steam, рация позывным, IC-каналы именем персонажа
+		// (его каждый получатель видит по-своему, см. BroadcastChat)
+		if ( channel is ChatChannel.Ooc or ChatChannel.Looc )
+			author = Connection.Local?.DisplayName ?? author;
+		else if ( channel != ChatChannel.Radio && !string.IsNullOrWhiteSpace( _player?.CharacterName ) )
+			author = _player.CharacterName;
+
+		BroadcastChat( (int)channel, author, body, extra, pos, _player?.GameObject.Id ?? Guid.Empty );
 	}
 
+	private void PushSys( string text )
+	{
+		PushLocal( new ChatEntry { Prefix = "[SYS]", Text = text, CssClass = "sys", Age = 0 } );
+	}
+
+	static bool IsInCharacter( ChatChannel ch ) =>
+		ch is ChatChannel.Say or ChatChannel.Whisper or ChatChannel.Yell or ChatChannel.Me
+			or ChatChannel.Do or ChatChannel.Try or ChatChannel.Roll;
+
 	[Rpc.Broadcast]
-	private void BroadcastChat( int channelInt, string author, string text, string extra, Vector3 senderPos )
+	private void BroadcastChat( int channelInt, string author, string text, string extra, Vector3 senderPos, Guid senderPlayerId )
 	{
 		var channel = (ChatChannel)channelInt;
+
+		// IC: незнакомого персонажа видим как "НЕЗНАКОМЕЦ" (знакомство: действие "ПРЕДСТАВИТЬСЯ")
+		if ( IsInCharacter( channel ) )
+		{
+			var sender = FpsPlayer.FindPlayer( Scene, senderPlayerId );
+			if ( sender is not null )
+				author = sender.NameFor( FpsPlayer.FindLocal( Scene ) );
+		}
 
 		// Находим позицию локального игрока на этом клиенте
 		var localCam = Scene.Camera;

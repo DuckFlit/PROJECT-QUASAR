@@ -420,6 +420,7 @@ public sealed partial class FpsPlayer : Component
 	void InitLocalPlayer()
 	{
 		ResetSpawnSafety();
+		InitCharacterName();
 		Health = MaxHealth;
 		Stamina = MaxStamina;
 		Stance = PlayerStance.Stand;
@@ -452,7 +453,7 @@ public sealed partial class FpsPlayer : Component
 
 		UpdateBodyVisibility();
 		UpdateRagdoll();
-		UpdateReviveInteract();
+		UpdatePersonInteract();
 		UpdateLocalPlayer();
 
 		if ( IsProxy )
@@ -466,6 +467,7 @@ public sealed partial class FpsPlayer : Component
 		float dt = Time.Delta;
 
 		UpdateLife( dt );
+		UpdateNotices();
 
 		if ( IsDead )
 		{

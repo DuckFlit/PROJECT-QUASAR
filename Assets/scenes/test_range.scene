@@ -2571,6 +2571,245 @@
         }
       ],
       "Children": []
+    },
+    {
+      "__guid": "0a06ea29-4f17-488a-a52f-367179f6d64c",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Label ДВЕРЬ (сетевая): открыть/закрыть с двух сторон",
+      "Position": "1300,820,170",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "RangeLabel",
+          "__guid": "4739473d-5319-44a9-84f7-04c9841a0ac6",
+          "__enabled": true,
+          "Flags": 0,
+          "Text": "ДВЕРЬ (сетевая): открыть/закрыть с двух сторон",
+          "Offset": "0,0,0",
+          "Size": 16,
+          "MaxDistance": 1400
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "a5dc4d3b-5a2b-4278-b5e3-dcf33c5d8b7f",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Door Wall L",
+      "Position": "1300,740,64",
+      "Rotation": "0,0,0,1",
+      "Scale": "0.16,2,2.56",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "0680f1cb-3be6-47f8-a431-71efa8738f27",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.55,0.57,0.53,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "932eb938-7975-4414-a6de-e816648579ba",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "136ae533-1bb0-4816-bb89-19d142382281",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Door Wall R",
+      "Position": "1300,900,64",
+      "Rotation": "0,0,0,1",
+      "Scale": "0.16,2,2.56",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "052892e7-df27-432d-88d0-68675709af47",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.55,0.57,0.53,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "e6f07acf-2da9-432a-81f3-1736e95d2d6c",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "37a795e1-0b42-4885-b634-b16dd5e93a21",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Door Lintel",
+      "Position": "1300,820,116",
+      "Rotation": "0,0,0,1",
+      "Scale": "0.16,1.2,0.48",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 0,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "370c69c5-e93d-4a33-a254-65fd4bc85b2e",
+          "__enabled": true,
+          "Flags": 0,
+          "Model": {
+            "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+            "Path": "models/dev/box.vmdl"
+          },
+          "RenderType": "On",
+          "Tint": "0.55,0.57,0.53,1"
+        },
+        {
+          "__type": "Sandbox.BoxCollider",
+          "__guid": "03ffefde-c70d-4bee-b5c3-65ff6c6c8bc9",
+          "__enabled": true,
+          "Flags": 0,
+          "Center": "0,0,0",
+          "Scale": "50,50,50",
+          "Static": true,
+          "IsTrigger": false
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "6d7404ff-f8b8-4d33-8348-00eac20adc47",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Door Test Hinge",
+      "Position": "1300,792,0",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 1,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Interactable",
+          "__guid": "b6167f3d-11e6-4616-9807-b5e60bdd635e",
+          "__enabled": true,
+          "Flags": 0,
+          "ObjectName": "ДВЕРЬ",
+          "MaxDistance": 100,
+          "TargetOffset": "0,28,48",
+          "RequireLineOfSight": true,
+          "Priority": 0,
+          "AllowConeAssist": false,
+          "UseHighlight": true
+        },
+        {
+          "__type": "InteractableDoor",
+          "__guid": "5f7a20b9-427b-47f9-ab7d-51a290d84dd7",
+          "__enabled": true,
+          "Flags": 0,
+          "DoorName": "ДВЕРЬ (ТЕСТ)",
+          "OpenAngle": 95,
+          "OpenTime": 0.55,
+          "OpenAwayFromUser": true,
+          "CenterOffset": "0,28,48",
+          "KeyTag": "",
+          "StartLocked": false
+        }
+      ],
+      "Children": [
+        {
+          "__guid": "d5ddc9fd-d167-4770-93c2-3a2b0d559fd6",
+          "__version": 2,
+          "Flags": 0,
+          "Name": "Door Panel",
+          "Position": "0,28,51",
+          "Rotation": "0,0,0,1",
+          "Scale": "0.08,1.12,2.04",
+          "Tags": "",
+          "Enabled": true,
+          "NetworkMode": 0,
+          "NetworkFlags": 0,
+          "NetworkOrphaned": 0,
+          "NetworkTransmit": true,
+          "OwnerTransfer": 1,
+          "Components": [
+            {
+              "__type": "Sandbox.ModelRenderer",
+              "__guid": "e971e209-ffd3-4b95-a9e0-2dd1147430ff",
+              "__enabled": true,
+              "Flags": 0,
+              "Model": {
+                "Id": "8a84e5a0-01f8-0000-f0db-b088f8010000",
+                "Path": "models/dev/box.vmdl"
+              },
+              "RenderType": "On",
+              "Tint": "0.45,0.33,0.22,1"
+            },
+            {
+              "__type": "Sandbox.BoxCollider",
+              "__guid": "aded3430-0ca4-4293-9a3c-d26f33072bcd",
+              "__enabled": true,
+              "Flags": 0,
+              "Center": "0,0,0",
+              "Scale": "50,50,50",
+              "Static": false,
+              "IsTrigger": false
+            }
+          ],
+          "Children": []
+        }
+      ]
     }
   ],
   "SceneProperties": {

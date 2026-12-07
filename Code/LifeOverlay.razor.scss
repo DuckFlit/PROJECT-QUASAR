@@ -266,12 +266,42 @@ LifeOverlay {
 	background-color: #e8ece4;
 }
 
-/* ================= Подняли ================= */
-.toast {
+/* ================= Уведомления ================= */
+.notices {
 	position: absolute;
 	top: 90px;
-	left: 50%;
-	transform: translateX( -50% );
+	left: 0;
+	right: 0;
+	flex-direction: column;
+	align-items: center;
+	gap: 6px;
+}
+
+.toast.good {
+	border-left: 2px solid #6dffa6;
+}
+
+.toast.good .toast-tag {
+	color: #6dffa6;
+}
+
+.toast.info {
+	border-left: 2px solid #c9d4c0;
+}
+
+.toast.info .toast-tag {
+	color: #c9d4c0;
+}
+
+.toast.bad {
+	border-left: 2px solid #ff5b4d;
+}
+
+.toast.bad .toast-tag {
+	color: #ff5b4d;
+}
+
+.toast {
 	flex-direction: row;
 	align-items: center;
 	gap: 8px;

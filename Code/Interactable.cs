@@ -66,6 +66,12 @@ public sealed class InteractAction
 
 	[Property] public SoundEvent Sound { get; set; }
 
+	/// <summary>
+	/// Только для себя: действие выполняется у нажавшего и не идёт через хост
+	/// (прочитать записку, осмотреть предмет). Остальные действия проверяет хост и видят все.
+	/// </summary>
+	[Property] public bool LocalOnly { get; set; } = false;
+
 	/// <summary>Действие уже использовано (для OneShot). Не сериализуется.</summary>
 	public bool Consumed { get; set; }
 
@@ -149,11 +155,27 @@ public sealed class Interactable : Component
 	[Property, Group( "Carry" )] public float ThrowForce { get; set; } = 360f;
 	[Property, Group( "Carry" )] public float MaxCarryBreakDistance { get; set; } = 120f;
 
-	/// <summary>Событие срабатывания: передаёт игрока и конкретное выбранное действие.</summary>
+	/// <summary>
+	/// Срабатывание у всех игроков (звук, эффекты, UI). Передаёт игрока и действие.
+	/// Менять состояние мира здесь не надо: для этого OnInteractedHost.
+	/// </summary>
 	[Property, Group( "Events" )] public Action<GameObject, InteractAction> OnInteracted { get; set; }
 
-	/// <summary>То же событие для подписки из кода: obj.Interacted += ...</summary>
+	/// <summary>
+	/// Срабатывание только на хосте, после его проверки (дистанция, доступ, пауза).
+	/// Здесь меняют состояние мира: открыть дверь, выдать предмет, изменить [Sync]-свойство.
+	/// Офлайн вызывается так же, локально.
+	/// </summary>
+	[Property, Group( "Events" )] public Action<GameObject, InteractAction> OnInteractedHost { get; set; }
+
+	/// <summary>То же, что OnInteracted, для подписки из кода: obj.Interacted += ...</summary>
 	public event Action<GameObject, InteractAction> Interacted;
+
+	/// <summary>То же, что OnInteractedHost, для подписки из кода.</summary>
+	public event Action<GameObject, InteractAction> InteractedHost;
+
+	/// <summary>Запас дистанции при проверке на хосте (пинг, разница позиций камеры и тела).</summary>
+	public const float HostDistanceSlack = 48f;
 
 	/// <summary>
 	/// Дополнительная проверка из кода (роли, инвентарь, серверные правила).
@@ -205,15 +227,87 @@ public sealed class Interactable : Component
 		return ActionState.Available;
 	}
 
-	/// <summary>
-	/// Единая точка входа для взаимодействия. Проверяет доступность, паузу, играет звук и вызывает события.
-	/// Для мультиплеера оборачивай именно этот метод (клиент просит, хост выполняет).
-	/// </summary>
-	public bool TryInteract( GameObject interactor, InteractAction action )
-	{
-		if ( GetState( interactor, action, out _ ) != ActionState.Available )
-			return false;
+	// ---------------------------------------------------------------
+	// Сеть
+	//
+	// Игрок нажал → FpsPlayer.RequestInteract → [Rpc.Host] → хост проверяет и вызывает HostExecute
+	//   (OnInteractedHost) → [Rpc.Broadcast] → у всех ApplyEffects (звук, пауза, OnInteracted).
+	// RPC идут через объект игрока, поэтому сам интерактивный объект может быть и не сетевым:
+	// он находится по Id своего GameObject (одинаковый у всех) и номеру компонента на нём.
+	// ---------------------------------------------------------------
 
+	/// <summary>Номер этого компонента среди Interactable на том же объекте (их может быть несколько).</summary>
+	public int LocalIndex
+	{
+		get
+		{
+			int i = 0;
+			foreach ( var it in GameObject.Components.GetAll<Interactable>( FindMode.EverythingInSelf ) )
+			{
+				if ( it == this ) return i;
+				i++;
+			}
+			return 0;
+		}
+	}
+
+	/// <summary>Найти Interactable по Id объекта и номеру компонента (так его передают по сети).</summary>
+	public static Interactable Resolve( Scene scene, Guid objectId, int index )
+	{
+		var go = scene?.Directory.FindByGuid( objectId );
+		if ( go is null ) return null;
+
+		int i = 0;
+		foreach ( var it in go.Components.GetAll<Interactable>( FindMode.EverythingInSelf ) )
+		{
+			if ( i == index ) return it;
+			i++;
+		}
+		return null;
+	}
+
+	public InteractAction GetAction( int index ) =>
+		Actions is not null && index >= 0 && index < Actions.Count ? Actions[index] : null;
+
+	public int IndexOf( InteractAction action ) => Actions?.IndexOf( action ) ?? -1;
+
+	/// <summary>Хост: проверка, что игрок может выполнить действие (дистанция и доступ). reason = причина отказа.</summary>
+	public bool HostValidate( GameObject interactor, Vector3 interactorEye, InteractAction action, out string reason )
+	{
+		reason = null;
+
+		if ( !Active || !GameObject.Active )
+		{
+			reason = "НЕДОСТУПНО";
+			return false;
+		}
+
+		if ( interactorEye.Distance( TargetPosition ) > MaxDistance + HostDistanceSlack )
+		{
+			reason = "СЛИШКОМ ДАЛЕКО";
+			return false;
+		}
+
+		var state = GetState( interactor, action, out var why );
+		if ( state != ActionState.Available )
+		{
+			reason = why ?? "НЕДОСТУПНО";
+			return false;
+		}
+
+		return true;
+	}
+
+	/// <summary>Хост: выполнить действие (состояние мира). Вызывается после HostValidate.</summary>
+	public void HostExecute( GameObject interactor, InteractAction action )
+	{
+		OnInteractedHost?.Invoke( interactor, action );
+		InteractedHost?.Invoke( interactor, action );
+	}
+
+	/// <summary>У всех: звук, пауза, одноразовость, событие OnInteracted.</summary>
+	public void ApplyEffects( GameObject interactor, InteractAction action )
+	{
 		if ( action.Sound is not null )
 			Sound.Play( action.Sound, TargetPosition );
 
@@ -221,6 +315,22 @@ public sealed class Interactable : Component
 
 		OnInteracted?.Invoke( interactor, action );
 		Interacted?.Invoke( interactor, action );
+	}
+
+	/// <summary>
+	/// Локальное выполнение целиком, без сети: проверка, хост-событие и эффекты на этой машине.
+	/// Используется для действий LocalOnly и для объектов без игрока (например, в меню).
+	/// Сетевой путь: FpsPlayer.RequestInteract.
+	/// </summary>
+	public bool TryInteract( GameObject interactor, InteractAction action )
+	{
+		if ( GetState( interactor, action, out _ ) != ActionState.Available )
+			return false;
+
+		if ( !action.LocalOnly )
+			HostExecute( interactor, action );
+
+		ApplyEffects( interactor, action );
 		return true;
 	}
 
