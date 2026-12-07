@@ -33,6 +33,15 @@
       "Keyboard": false,
       "VR": false,
       "Gamepad": false
+    },
+    "LaunchMode": "Normal",
+    "MenuScene": "scenes/menu.scene",
+    "MapSettings": {
+      "UseCreateGameModal": false,
+      "NeedsMap": false,
+      "ShowChangeMap": false,
+      "DefaultMap": null,
+      "MapTarget": null
     }
   }
 }

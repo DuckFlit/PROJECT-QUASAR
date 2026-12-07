@@ -1,0 +1,28 @@
+{
+  "guid": "9f575090-9893-42fd-9541-fdf5bfa751ac",
+  "publish": {
+    "Enabled": false,
+    "ProjectConfig": {
+      "Title": "Brezent",
+      "Type": "material",
+      "Org": "local",
+      "OrgTitle": null,
+      "Ident": "brezent",
+      "Schema": 0,
+      "IncludeSourceFiles": false,
+      "Resources": null,
+      "PublishUsedAssetsOnly": false,
+      "PackageReferences": null,
+      "EditorReferences": [
+        "opengameartcco.concretebarrier_wall#96060"
+      ],
+      "Mounts": null,
+      "IsStandaloneOnly": false,
+      "AI": {
+        "EnableMcpCommunication": true
+      },
+      "Metadata": {}
+    },
+    "HammerAutoPackageReferences": null
+  }
+}

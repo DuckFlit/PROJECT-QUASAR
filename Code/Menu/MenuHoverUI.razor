@@ -1,0 +1,35 @@
+@using Sandbox
+@using Sandbox.UI
+@using System
+@inherits PanelComponent
+
+<root>
+	@if ( Manager.IsValid() && Manager.CurrentHovered.IsValid() && Scene.Camera.IsValid() )
+	{
+		var item = Manager.CurrentHovered;
+		var screenPos = Scene.Camera.PointToScreenNormal( item.GetLabelWorldPosition() );
+
+		<div class="tactical-label" style="left: @(screenPos.x * 100f)%; top: @(screenPos.y * 100f)%;">
+			<div class="anchor-dot"></div>
+			<div class="connector"></div>
+			<div class="label-box">
+				<div class="title">@item.Title</div>
+				<div class="subtitle">@item.Subtitle</div>
+			</div>
+		</div>
+	}
+</root>
+
+@code {
+	[Property] public MenuInteractionManager Manager { get; set; }
+
+	protected override int BuildHash()
+	{
+		var item = Manager?.CurrentHovered;
+		var pos = (item.IsValid() && Scene.Camera.IsValid())
+			? Scene.Camera.PointToScreenNormal( item.GetLabelWorldPosition() )
+			: Vector2.Zero;
+
+		return HashCode.Combine( item, pos.x, pos.y );
+	}
+}
