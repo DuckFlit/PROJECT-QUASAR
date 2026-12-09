@@ -1,25 +1,39 @@
 {
   "Source": "RoadTool2/Resources/Props/streetlights.props",
-  "Job": "58773d84f5d54c7ca93db54d4aeafd32",
+  "Job": "75d5023e9572412c9fbe136cdb35426b",
   "Outputs": {
     "roadtool2/resources/props/streetlights.props_c": {
-      "Size": 1753,
-      "Time": 639324167754017473,
-      "Hash": "3a49b9dbb8c577e7"
+      "Size": 1896,
+      "Time": 639324229422979289,
+      "Hash": "f16af7fc32ead474"
     }
   },
   "Inputs": [
     {
-      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/props/streetlights.props",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/resources/props/streetlights.props",
       "Exists": true,
       "Checksum": 1539155791,
       "Size": 1670,
-      "Time": 639324167754628509
+      "Time": 639324228478616353
+    },
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/resources/props/streetlights.props_d",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
     }
   ],
-  "Special": [],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0
+  "Seconds": 0.02
 }

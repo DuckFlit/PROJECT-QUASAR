@@ -2,8 +2,8 @@
   "profiles": {
     "Editor": {
       "commandName": "Executable",
-      "executablePath": "../../../../launch/Steam/steamapps/common/sbox/sbox-dev.exe",
-      "commandLineArgs": "-project \u0022F:\\ppp\\PROJECT-QUASAR\\project_quasar.sbproj\u0022"
+      "executablePath": "../../../launch/Steam/steamapps/common/sbox/sbox-dev.exe",
+      "commandLineArgs": "-project \u0022F:\\PROJECT-QUASAR\\project_quasar.sbproj\u0022"
     }
   }
 }

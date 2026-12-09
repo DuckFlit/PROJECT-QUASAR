@@ -2,8 +2,8 @@
   "profiles": {
     "Editor": {
       "commandName": "Executable",
-      "executablePath": "../../../../../../launch/Steam/steamapps/common/sbox/sbox-dev.exe",
-      "commandLineArgs": "-project \u0022F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\roadtool2.sbproj\u0022"
+      "executablePath": "../../../../../launch/Steam/steamapps/common/sbox/sbox-dev.exe",
+      "commandLineArgs": "-project \u0022F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\roadtool2.sbproj\u0022"
     }
   }
 }

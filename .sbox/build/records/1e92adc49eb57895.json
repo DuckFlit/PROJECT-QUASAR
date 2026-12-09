@@ -1,62 +1,62 @@
 {
   "Source": "sounds/ambient_sounds/pulse_test.wav",
-  "Job": "4c30ab151b9840268ca8f3cf1812ce59",
+  "Job": "4aa957eafa4544828f6c4dd809bf9618",
   "Outputs": {
     "sounds/ambient_sounds/pulse_test.vsnd_c": {
       "Size": 102586,
-      "Time": 639324097110215676,
+      "Time": 639324228473986406,
       "Hash": "e2efad927cecc669"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/ppp/project-quasar/assets/sounds/ambient_sounds/pulse_test.flac",
+      "Path": "f:/project-quasar/assets/sounds/ambient_sounds/pulse_test.flac",
       "Exists": false,
       "Checksum": 0,
       "Size": -1,
       "Time": -1
     },
     {
-      "Path": "f:/ppp/project-quasar/assets/sounds/ambient_sounds/pulse_test.mp3",
+      "Path": "f:/project-quasar/assets/sounds/ambient_sounds/pulse_test.mp3",
       "Exists": false,
       "Checksum": 0,
       "Size": -1,
       "Time": -1
     },
     {
-      "Path": "f:/ppp/project-quasar/assets/sounds/ambient_sounds/pulse_test.ogg",
+      "Path": "f:/project-quasar/assets/sounds/ambient_sounds/pulse_test.ogg",
       "Exists": false,
       "Checksum": 0,
       "Size": -1,
       "Time": -1
     },
     {
-      "Path": "f:/ppp/project-quasar/assets/sounds/ambient_sounds/pulse_test.opus",
+      "Path": "f:/project-quasar/assets/sounds/ambient_sounds/pulse_test.opus",
       "Exists": false,
       "Checksum": 0,
       "Size": -1,
       "Time": -1
     },
     {
-      "Path": "f:/ppp/project-quasar/assets/sounds/ambient_sounds/pulse_test.vsnd",
+      "Path": "f:/project-quasar/assets/sounds/ambient_sounds/pulse_test.vsnd",
       "Exists": false,
       "Checksum": 0,
       "Size": -1,
       "Time": -1
     },
     {
-      "Path": "f:/ppp/project-quasar/assets/sounds/ambient_sounds/pulse_test.wav",
+      "Path": "f:/project-quasar/assets/sounds/ambient_sounds/pulse_test.wav",
       "Exists": true,
       "Checksum": 4014848247,
       "Size": 895830,
-      "Time": 639322657756984326
+      "Time": 639324228474016512
     },
     {
-      "Path": "f:/ppp/project-quasar/assets/sounds/ambient_sounds/pulse_test.wav.meta",
+      "Path": "f:/project-quasar/assets/sounds/ambient_sounds/pulse_test.wav.meta",
       "Exists": true,
       "Checksum": 1732658844,
       "Size": 54,
-      "Time": 639322657756994338
+      "Time": 639324228474026376
     }
   ],
   "Special": [
@@ -78,5 +78,5 @@
   },
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.59
+  "Seconds": 0.07
 }

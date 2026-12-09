@@ -1,20 +1,20 @@
 {
   "Source": "RoadTool2/Materials/DirtRoad.vmat",
-  "Job": "a84a932b355f42abb3e201e6b4923a7b",
+  "Job": "45b367644fac437f9f8e1f988f35e8df",
   "Outputs": {
     "roadtool2/materials/dirtroad.vmat_c": {
       "Size": 3502,
-      "Time": 639324168315072243,
+      "Time": 639324229506168503,
       "Hash": "2e9b40699092f978"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/materials/dirtroad.vmat",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/materials/dirtroad.vmat",
       "Exists": true,
       "Checksum": 3581839764,
       "Size": 1038,
-      "Time": 639324167922723243
+      "Time": 639324228478576460
     }
   ],
   "Special": [
@@ -27,7 +27,7 @@
     {
       "Compiler": "SlangMaterialCompiler",
       "Data": 1216469412,
-      "Name": "2|F:\\launch\\Steam\\steamapps\\common\\sbox\\core\\shaders/standard.shader|f9ac77bf||F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\menu\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\tools\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\MovieMaker\\Assets|F:\\ppp\\PROJECT-QUASAR\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\core",
+      "Name": "2|F:\\launch\\Steam\\steamapps\\common\\sbox\\core\\shaders/standard.shader|f9ac77bf||F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\menu\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\tools\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\MovieMaker\\Assets|F:\\PROJECT-QUASAR\\Assets|F:\\PROJECT-QUASAR\\Libraries\\sturnus.terraingenerationtool\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\core",
       "Fingerprint": 4188829631
     }
   ],
@@ -36,30 +36,30 @@
   },
   "Prerequisites": [
     {
-      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\roadtool2\\textures\\dirtroad\\dirtroad_basecolor_png_22b3d4a8.generated.vtex_c",
+      "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\roadtool2\\textures\\dirtroad\\dirtroad_basecolor_png_22b3d4a8.generated.vtex_c",
       "Hash": "3c16c521340e9f63",
       "Output": "roadtool2/textures/dirtroad/dirtroad_basecolor_png_22b3d4a8.generated.vtex_c",
       "OrderOnly": false
     },
     {
-      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\roadtool2\\textures\\dirtroad\\dirtroad_normal_png_edc5cbb8.generated.vtex_c",
+      "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\roadtool2\\textures\\dirtroad\\dirtroad_normal_png_edc5cbb8.generated.vtex_c",
       "Hash": "b882f920c2bb96ff",
       "Output": "roadtool2/textures/dirtroad/dirtroad_normal_png_edc5cbb8.generated.vtex_c",
       "OrderOnly": false
     },
     {
-      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\roadtool2\\textures\\dirtroad\\dirtroad_ao_png_1996f4ed.generated.vtex_c",
+      "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\roadtool2\\textures\\dirtroad\\dirtroad_ao_png_1996f4ed.generated.vtex_c",
       "Hash": "1bef308eecb8abd3",
       "Output": "roadtool2/textures/dirtroad/dirtroad_ao_png_1996f4ed.generated.vtex_c",
       "OrderOnly": false
     },
     {
-      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_a57ae866.generated.vtex_c",
-      "Hash": "48f4e7f7be70d242",
+      "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_a57ae866.generated.vtex_c",
+      "Hash": "3fe61e18aab2cf04",
       "Output": "materials/default/default_color_tga_a57ae866.generated.vtex_c",
       "OrderOnly": false
     }
   ],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.05
+  "Seconds": 0.03
 }

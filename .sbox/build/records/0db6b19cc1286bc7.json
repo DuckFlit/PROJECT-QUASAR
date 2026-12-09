@@ -1,58 +1,58 @@
 {
   "Source": "sounds/menu_radio/kletka.mp3",
-  "Job": "b88acc25aa8a49289369bd37c7dd78f5",
+  "Job": "df45f3e30ae24be6a2dd20f5b9fc8693",
   "Outputs": {
     "sounds/menu_radio/kletka.vsnd_c": {
       "Size": 11343423,
-      "Time": 639322659916501225,
+      "Time": 639324228476236353,
       "Hash": "743ce31075d8ec06"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/ppp/project-quasar/assets/sounds/menu_radio/kletka.flac",
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/kletka.flac",
       "Exists": false,
       "Checksum": 0,
       "Size": -1,
       "Time": -1
     },
     {
-      "Path": "f:/ppp/project-quasar/assets/sounds/menu_radio/kletka.mp3",
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/kletka.mp3",
       "Exists": true,
       "Checksum": 3047668765,
       "Size": 11428511,
-      "Time": 639322657758394333
+      "Time": 639324228475686391
     },
     {
-      "Path": "f:/ppp/project-quasar/assets/sounds/menu_radio/kletka.mp3.meta",
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/kletka.mp3.meta",
       "Exists": true,
       "Checksum": 374014921,
       "Size": 54,
-      "Time": 639322657758404357
+      "Time": 639324228475686391
     },
     {
-      "Path": "f:/ppp/project-quasar/assets/sounds/menu_radio/kletka.ogg",
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/kletka.ogg",
       "Exists": false,
       "Checksum": 0,
       "Size": -1,
       "Time": -1
     },
     {
-      "Path": "f:/ppp/project-quasar/assets/sounds/menu_radio/kletka.opus",
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/kletka.opus",
       "Exists": false,
       "Checksum": 0,
       "Size": -1,
       "Time": -1
     },
     {
-      "Path": "f:/ppp/project-quasar/assets/sounds/menu_radio/kletka.vsnd",
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/kletka.vsnd",
       "Exists": false,
       "Checksum": 0,
       "Size": -1,
       "Time": -1
     },
     {
-      "Path": "f:/ppp/project-quasar/assets/sounds/menu_radio/kletka.wav",
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/kletka.wav",
       "Exists": false,
       "Checksum": 0,
       "Size": -1,
@@ -78,5 +78,5 @@
   },
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.54
+  "Seconds": 0.28
 }

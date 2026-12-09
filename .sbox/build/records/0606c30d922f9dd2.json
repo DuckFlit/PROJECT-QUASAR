@@ -1,23 +1,23 @@
 {
   "Source": "sounds/menu_radio/kletka.sound",
-  "Job": "9f28c69326b3400a96c08f680d589e16",
+  "Job": "553d7394081f4cb0ace24b8fc26b4ae3",
   "Outputs": {
     "sounds/menu_radio/kletka.sound_c": {
       "Size": 1222,
-      "Time": 639322659917771226,
+      "Time": 639324228475696450,
       "Hash": "3de132e6ca7182e0"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/ppp/project-quasar/assets/sounds/menu_radio/kletka.sound",
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/kletka.sound",
       "Exists": true,
       "Checksum": 986759953,
       "Size": 1082,
-      "Time": 639322657758404357
+      "Time": 639324228475696450
     },
     {
-      "Path": "f:/ppp/project-quasar/assets/sounds/menu_radio/kletka.sound_d",
+      "Path": "f:/project-quasar/assets/sounds/menu_radio/kletka.sound_d",
       "Exists": false,
       "Checksum": 0,
       "Size": -1,
@@ -35,5 +35,5 @@
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.05
+  "Seconds": 0.02
 }

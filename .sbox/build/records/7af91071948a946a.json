@@ -1,23 +1,23 @@
 {
   "Source": "sounds/ambient_sounds/pulse_test.sound",
-  "Job": "b48cfd8dc7674e3d9297e80969de68d1",
+  "Job": "0cd56da759a745dab4c8be17043caf22",
   "Outputs": {
     "sounds/ambient_sounds/pulse_test.sound_c": {
       "Size": 1253,
-      "Time": 639322659916641233,
+      "Time": 639324228473976373,
       "Hash": "11ebcc8fefd8d2e4"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/ppp/project-quasar/assets/sounds/ambient_sounds/pulse_test.sound",
+      "Path": "f:/project-quasar/assets/sounds/ambient_sounds/pulse_test.sound",
       "Exists": true,
       "Checksum": 2571084860,
       "Size": 1081,
-      "Time": 639322657756944336
+      "Time": 639324228473976373
     },
     {
-      "Path": "f:/ppp/project-quasar/assets/sounds/ambient_sounds/pulse_test.sound_d",
+      "Path": "f:/project-quasar/assets/sounds/ambient_sounds/pulse_test.sound_d",
       "Exists": false,
       "Checksum": 0,
       "Size": -1,
@@ -35,5 +35,5 @@
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.08
+  "Seconds": 0.02
 }

@@ -1,20 +1,20 @@
 {
   "Source": "mats/riftaura.vmat",
-  "Job": "a512097e4e3d47e6a2ad76327d1065ff",
+  "Job": "56edafa6969049f49d35a2b67959914b",
   "Outputs": {
     "mats/riftaura.vmat_c": {
       "Size": 2544,
-      "Time": 639324116900736160,
+      "Time": 639324228473726363,
       "Hash": "a1aa27794819b7d1"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/ppp/project-quasar/assets/mats/riftaura.vmat",
+      "Path": "f:/project-quasar/assets/mats/riftaura.vmat",
       "Exists": true,
       "Checksum": 533322876,
       "Size": 289,
-      "Time": 639322657756884318
+      "Time": 639324228473726363
     }
   ],
   "Special": [
@@ -26,8 +26,8 @@
     },
     {
       "Compiler": "SlangMaterialCompiler",
-      "Data": 1119251391,
-      "Name": "2|F:/ppp/PROJECT-QUASAR/Assets/shaders/anomaly_aura.shader|8860aace||F:/ppp/PROJECT-QUASAR/Assets/|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\menu\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\tools\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\MovieMaker\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\core",
+      "Data": 1848009618,
+      "Name": "2|F:/PROJECT-QUASAR/Assets/shaders/anomaly_aura.shader|8860aace||F:/PROJECT-QUASAR/Assets/|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\menu\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\tools\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\MovieMaker\\Assets|F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets|F:\\PROJECT-QUASAR\\Libraries\\sturnus.terraingenerationtool\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\core",
       "Fingerprint": 2288036558
     }
   ],
@@ -36,5 +36,5 @@
   },
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.06
+  "Seconds": 0.02
 }

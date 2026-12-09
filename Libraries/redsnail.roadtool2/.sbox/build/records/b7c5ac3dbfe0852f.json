@@ -1,27 +1,27 @@
 {
   "Source": "ThirdParty/RaphaelEscamilla/BlueCityTrashCan/Models/bluecitytrashcan.vmdl",
-  "Job": "d556183479f840adbc1a49b34b5a95f3",
+  "Job": "98cede7ecec84f6b8293a9441735caaf",
   "Outputs": {
     "thirdparty/raphaelescamilla/bluecitytrashcan/models/bluecitytrashcan.vmdl_c": {
       "Size": 184513,
-      "Time": 639324168318213554,
-      "Hash": "3a7d7a327d5155f9"
+      "Time": 639324229511374304,
+      "Hash": "dffcf44202e98b26"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/bluecitytrashcan/models/bluecitytrashcan.obj",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/bluecitytrashcan/models/bluecitytrashcan.obj",
       "Exists": true,
-      "Checksum": 3796972669,
-      "Size": 516813,
-      "Time": 639324167567393884
+      "Checksum": 2748500120,
+      "Size": 533659,
+      "Time": 639324228480876383
     },
     {
-      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/bluecitytrashcan/models/bluecitytrashcan.vmdl",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/bluecitytrashcan/models/bluecitytrashcan.vmdl",
       "Exists": true,
       "Checksum": 1050495794,
       "Size": 4253,
-      "Time": 639324167570839938
+      "Time": 639324228480886370
     }
   ],
   "Special": [
@@ -46,12 +46,12 @@
   },
   "Prerequisites": [
     {
-      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\ThirdParty\\RaphaelEscamilla\\BlueCityTrashCan\\Materials\\BlueCityTrashCan.vmat_c",
+      "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\ThirdParty\\RaphaelEscamilla\\BlueCityTrashCan\\Materials\\BlueCityTrashCan.vmat_c",
       "Hash": "8a86a5e70724baea",
       "Output": "ThirdParty/RaphaelEscamilla/BlueCityTrashCan/Materials/BlueCityTrashCan.vmat_c",
       "OrderOnly": true
     }
   ],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.17
+  "Seconds": 0.11
 }

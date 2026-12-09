@@ -1,25 +1,39 @@
 {
   "Source": "RoadTool2/Resources/Profiles/entrance.road",
-  "Job": "515820e042d84785b8eb193318bddb8e",
+  "Job": "1fd20d4fe81e499b8544866f1a300a02",
   "Outputs": {
     "roadtool2/resources/profiles/entrance.road_c": {
-      "Size": 1420,
-      "Time": 639324167208167676,
-      "Hash": "f64324c1e90fa0e3"
+      "Size": 1563,
+      "Time": 639324229422184072,
+      "Hash": "b7619b101f4a2b28"
     }
   },
   "Inputs": [
     {
-      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/entrance.road",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/resources/profiles/entrance.road",
       "Exists": true,
       "Checksum": 924693384,
       "Size": 1352,
-      "Time": 639324167207901111
+      "Time": 639324228478606360
+    },
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/resources/profiles/entrance.road_d",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
     }
   ],
-  "Special": [],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0
+  "Seconds": 0.02
 }

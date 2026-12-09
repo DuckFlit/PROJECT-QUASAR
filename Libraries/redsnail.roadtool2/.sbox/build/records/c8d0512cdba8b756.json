@@ -1,25 +1,39 @@
 {
   "Source": "ThirdParty/RaphaelEscamilla/Mailbox/Prefabs/mailbox.prefab",
-  "Job": "64f0dace60e743a2b2d61caa9c445329",
+  "Job": "c108a4cd071542858ad8df4f6b4da951",
   "Outputs": {
     "thirdparty/raphaelescamilla/mailbox/prefabs/mailbox.prefab_c": {
-      "Size": 2460,
-      "Time": 639324167622635391,
-      "Hash": "f166b7a14253b9ce"
+      "Size": 2731,
+      "Time": 639324229507653842,
+      "Hash": "b8b314ea79baed0f"
     }
   },
   "Inputs": [
     {
-      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/thirdparty/raphaelescamilla/mailbox/prefabs/mailbox.prefab",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/mailbox/prefabs/mailbox.prefab",
       "Exists": true,
       "Checksum": 3023525718,
       "Size": 3031,
-      "Time": 639324167622132438
+      "Time": 639324228480946373
+    },
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/mailbox/prefabs/mailbox.prefab_d",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
     }
   ],
-  "Special": [],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0
+  "Seconds": 0.02
 }

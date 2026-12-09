@@ -1,20 +1,20 @@
 {
   "Source": "weapons/mp5/animations/mp5.ag",
-  "Job": "152bb2f1770a4b8f97958dadf000081c",
+  "Job": "33b85f18275e4a0ab8b00b296592de0d",
   "Outputs": {
     "weapons/mp5/animations/mp5.ag_c": {
       "Size": 4097,
-      "Time": 639322659923221176,
+      "Time": 639324228478346370,
       "Hash": "f73daeca5437adcc"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/ppp/project-quasar/assets/weapons/mp5/animations/mp5.ag",
+      "Path": "f:/project-quasar/assets/weapons/mp5/animations/mp5.ag",
       "Exists": true,
       "Checksum": 121405428,
       "Size": 70628,
-      "Time": 639322657759484327
+      "Time": 639324228478336401
     }
   ],
   "Special": [
@@ -30,5 +30,5 @@
   },
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.04
+  "Seconds": 0.03
 }

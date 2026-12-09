@@ -1,25 +1,39 @@
 {
   "Source": "RoadTool2/Resources/Bridges/concrete_wall.bridg",
-  "Job": "e077f76cbddc45c68f5a4ad61195bbe2",
+  "Job": "f5615c79aef244d881a5ae862dbd4ed8",
   "Outputs": {
     "roadtool2/resources/bridges/concrete_wall.bridg_c": {
-      "Size": 849,
-      "Time": 639324167205381852,
-      "Hash": "cede5ce79d7d0d65"
+      "Size": 1104,
+      "Time": 639324229419991585,
+      "Hash": "e025a8c3ee3471a1"
     }
   },
   "Inputs": [
     {
-      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/bridges/concrete_wall.bridg",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/resources/bridges/concrete_wall.bridg",
       "Exists": true,
-      "Checksum": 656399781,
-      "Size": 654,
-      "Time": 639324167218004430
+      "Checksum": 3088240971,
+      "Size": 683,
+      "Time": 639324228478586364
+    },
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/resources/bridges/concrete_wall.bridg_d",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
     }
   ],
-  "Special": [],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0
+  "Seconds": 0.02
 }

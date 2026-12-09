@@ -1,32 +1,46 @@
 {
   "Source": "RoadTool2/Scenes/Demo.scene",
-  "Job": "17f29311cc7a424a89f5c2bb356a6d16",
+  "Job": "3488becc59ec405a843612de599af081",
   "Outputs": {
     "roadtool2/scenes/demo.scene_c": {
-      "Size": 11110972,
-      "Time": 639324168106219870,
-      "Hash": "26129a3173de52d2"
+      "Size": 11111100,
+      "Time": 639324229505428514,
+      "Hash": "5757aa89a1c3f109"
     }
   },
   "Inputs": [
     {
-      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/scenes/demo.scene",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/scenes/demo.scene",
       "Exists": true,
       "Checksum": 458421858,
       "Size": 1822795,
-      "Time": 639324168167782690
+      "Time": 639324228478656448
     },
     {
-      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/scenes/demo.scene_d",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/scenes/demo.scene_d",
       "Exists": true,
       "Checksum": 1219493452,
       "Size": 10088924,
-      "Time": 639324168117448182
+      "Time": 639324228478966362
+    },
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/scenes/demo_scene_data/baked.input",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
     }
   ],
-  "Special": [],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0
+  "Seconds": 0.08
 }

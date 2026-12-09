@@ -1,27 +1,27 @@
 {
   "Source": "ThirdParty/RaphaelEscamilla/Mailbox/Models/mailbox.vmdl",
-  "Job": "e6829ebec3c747289e510e61e66b873c",
+  "Job": "89bd7ac1a2d7433daac85ccbae5561af",
   "Outputs": {
     "thirdparty/raphaelescamilla/mailbox/models/mailbox.vmdl_c": {
       "Size": 92472,
-      "Time": 639324168319997356,
-      "Hash": "c032be04c611c7ea"
+      "Time": 639324229512744290,
+      "Hash": "2f29ce220e101e2a"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/mailbox/models/mailbox.obj",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/mailbox/models/mailbox.obj",
       "Exists": true,
-      "Checksum": 10867199,
-      "Size": 240794,
-      "Time": 639324167621059883
+      "Checksum": 1724848033,
+      "Size": 248720,
+      "Time": 639324228480936360
     },
     {
-      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/mailbox/models/mailbox.vmdl",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/mailbox/models/mailbox.vmdl",
       "Exists": true,
       "Checksum": 4287173072,
       "Size": 3879,
-      "Time": 639324167614432108
+      "Time": 639324228480936360
     }
   ],
   "Special": [
@@ -46,12 +46,12 @@
   },
   "Prerequisites": [
     {
-      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\ThirdParty\\RaphaelEscamilla\\Mailbox\\Materials\\Mailbox.vmat_c",
+      "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\ThirdParty\\RaphaelEscamilla\\Mailbox\\Materials\\Mailbox.vmat_c",
       "Hash": "cf633e90722d902e",
       "Output": "ThirdParty/RaphaelEscamilla/Mailbox/Materials/Mailbox.vmat_c",
       "OrderOnly": true
     }
   ],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.11
+  "Seconds": 0.08
 }

@@ -1,30 +1,30 @@
 {
   "Source": "scenes/minimal.scene",
-  "Job": "8f3a68dfdcab4367ac3e20589c6b352b",
+  "Job": "bfd7b9c66cc24bada03e049e4a5ea2b3",
   "Outputs": {
     "scenes/minimal.scene_c": {
       "Size": 25168,
-      "Time": 639322659916201325,
+      "Time": 639324228473856370,
       "Hash": "7fcbfbd345c92390"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/ppp/project-quasar/assets/scenes/minimal.scene",
+      "Path": "f:/project-quasar/assets/scenes/minimal.scene",
       "Exists": true,
       "Checksum": 3976698380,
       "Size": 38645,
-      "Time": 639322657756904628
+      "Time": 639324228473846374
     },
     {
-      "Path": "f:/ppp/project-quasar/assets/scenes/minimal.scene_d",
+      "Path": "f:/project-quasar/assets/scenes/minimal.scene_d",
       "Exists": false,
       "Checksum": 0,
       "Size": -1,
       "Time": -1
     },
     {
-      "Path": "f:/ppp/project-quasar/assets/scenes/minimal_scene_data/baked.input",
+      "Path": "f:/project-quasar/assets/scenes/minimal_scene_data/baked.input",
       "Exists": false,
       "Checksum": 0,
       "Size": -1,
@@ -42,5 +42,5 @@
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.05
+  "Seconds": 0.03
 }

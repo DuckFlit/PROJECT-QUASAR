@@ -12,8 +12,8 @@
 		<AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
 		<DefineConstants>SANDBOX</DefineConstants>
 		<AllowUnsafeBlocks>True</AllowUnsafeBlocks>
-		<OutputPath>../../../launch/Steam/steamapps/common/sbox/.vs/output/</OutputPath>
-		<DocumentationFile>../../../launch/Steam/steamapps/common/sbox/.vs/output/project_quasar.editor.xml</DocumentationFile>
+		<OutputPath>../../launch/Steam/steamapps/common/sbox/.vs/output/</OutputPath>
+		<DocumentationFile>../../launch/Steam/steamapps/common/sbox/.vs/output/project_quasar.editor.xml</DocumentationFile>
 		<RootNamespace>Sandbox</RootNamespace>
 		<Nullable>disable</Nullable>
 	</PropertyGroup>
@@ -24,32 +24,32 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<Analyzer Include="../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.CodeUpgrader.dll"/> 
-		<Analyzer Include="../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Generator.dll"/> 
-		<Reference Include="../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.System.dll"/> 
-		<Reference Include="../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Engine.dll"/> 
-		<Reference Include="../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Filesystem.dll"/> 
-		<Reference Include="../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Reflection.dll"/> 
-		<Reference Include="../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Mounting.dll"/> 
-		<Reference Include="../../../launch/Steam/steamapps/common/sbox/bin/managed/Microsoft.AspNetCore.Components.dll"/> 
-		<Reference Include="../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.AppSystem.dll"/> 
-		<Reference Include="../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Tools.dll"/> 
-		<Reference Include="../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Compiling.dll"/> 
-		<Reference Include="../../../launch/Steam/steamapps/common/sbox/bin/managed/Microsoft.CodeAnalysis.dll"/> 
-		<Reference Include="../../../launch/Steam/steamapps/common/sbox/bin/managed/Microsoft.CodeAnalysis.CSharp.dll"/> 
-		<Reference Include="../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Bind.dll"/> 
-		<Reference Include="../../../launch/Steam/steamapps/common/sbox/bin/managed/Facepunch.ActionGraphs.dll"/> 
-		<Reference Include="../../../launch/Steam/steamapps/common/sbox/bin/managed/SkiaSharp.dll"/> 
+		<Analyzer Include="../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.CodeUpgrader.dll"/> 
+		<Analyzer Include="../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Generator.dll"/> 
+		<Reference Include="../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.System.dll"/> 
+		<Reference Include="../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Engine.dll"/> 
+		<Reference Include="../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Filesystem.dll"/> 
+		<Reference Include="../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Reflection.dll"/> 
+		<Reference Include="../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Mounting.dll"/> 
+		<Reference Include="../../launch/Steam/steamapps/common/sbox/bin/managed/Microsoft.AspNetCore.Components.dll"/> 
+		<Reference Include="../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.AppSystem.dll"/> 
+		<Reference Include="../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Tools.dll"/> 
+		<Reference Include="../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Compiling.dll"/> 
+		<Reference Include="../../launch/Steam/steamapps/common/sbox/bin/managed/Microsoft.CodeAnalysis.dll"/> 
+		<Reference Include="../../launch/Steam/steamapps/common/sbox/bin/managed/Microsoft.CodeAnalysis.CSharp.dll"/> 
+		<Reference Include="../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Bind.dll"/> 
+		<Reference Include="../../launch/Steam/steamapps/common/sbox/bin/managed/Facepunch.ActionGraphs.dll"/> 
+		<Reference Include="../../launch/Steam/steamapps/common/sbox/bin/managed/SkiaSharp.dll"/> 
 	</ItemGroup>
 
 	<ItemGroup>
-		<ProjectReference Include="../../../launch/Steam/steamapps/common/sbox/editor/ActionGraph/Code/actiongraph.csproj" />
-		<ProjectReference Include="../../../launch/Steam/steamapps/common/sbox/editor/Hammer/Code/hammer.csproj" />
-		<ProjectReference Include="../../../launch/Steam/steamapps/common/sbox/addons/tools/Code/Base Editor Library.csproj" />
-		<ProjectReference Include="../../../launch/Steam/steamapps/common/sbox/editor/MovieMaker/Code/moviemaker.csproj" />
+		<ProjectReference Include="../../launch/Steam/steamapps/common/sbox/editor/ActionGraph/Code/actiongraph.csproj" />
+		<ProjectReference Include="../../launch/Steam/steamapps/common/sbox/editor/Hammer/Code/hammer.csproj" />
+		<ProjectReference Include="../../launch/Steam/steamapps/common/sbox/addons/tools/Code/Base Editor Library.csproj" />
+		<ProjectReference Include="../../launch/Steam/steamapps/common/sbox/editor/MovieMaker/Code/moviemaker.csproj" />
 		<ProjectReference Include="../Code/project_quasar.csproj" />
 		<ProjectReference Include="../Libraries/redsnail.roadtool2/Editor/roadtool2.editor.csproj" />
-		<ProjectReference Include="../../../launch/Steam/steamapps/common/sbox/editor/ShaderGraph/Code/shadergraph.csproj" />
+		<ProjectReference Include="../../launch/Steam/steamapps/common/sbox/editor/ShaderGraph/Code/shadergraph.csproj" />
 		<ProjectReference Include="../Libraries/sturnus.terraingenerationtool/Editor/terraingenerationtool.editor.csproj" />
 	</ItemGroup>
 

@@ -1,25 +1,39 @@
 {
   "Source": "RoadTool2/Resources/Profiles/nocrossings.road",
-  "Job": "a44eb448030e46a9962529f379248963",
+  "Job": "569aef774325468092ab51bc432cad66",
   "Outputs": {
     "roadtool2/resources/profiles/nocrossings.road_c": {
-      "Size": 1735,
-      "Time": 639324167802472708,
-      "Hash": "94650880b4ae105a"
+      "Size": 1862,
+      "Time": 639324229422744089,
+      "Hash": "e81c79b186aa06f2"
     }
   },
   "Inputs": [
     {
-      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/nocrossings.road",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/resources/profiles/nocrossings.road",
       "Exists": true,
       "Checksum": 708650243,
       "Size": 1567,
-      "Time": 639324167803958849
+      "Time": 639324228478606360
+    },
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/resources/profiles/nocrossings.road_d",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
     }
   ],
-  "Special": [],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0
+  "Seconds": 0.02
 }

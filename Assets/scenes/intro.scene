@@ -26,7 +26,7 @@
           "ClearFlags": "All",
           "DisableAntiAliasing": false,
           "EnablePostProcessing": true,
-          "FieldOfView": 60,
+          "FieldOfView": 55,
           "FovAxis": "Horizontal",
           "IsMainCamera": true,
           "OnComponentDestroy": null,
@@ -44,8 +44,8 @@
           "RenderTexture": null,
           "TargetEye": "None",
           "Viewport": "0,0,1,1",
-          "ZFar": 10000,
-          "ZNear": 10
+          "ZFar": 74463,
+          "ZNear": 1
         }
       ],
       "Children": []
@@ -69,7 +69,7 @@
         {
           "__type": "IntroSequenceController",
           "__guid": "e43532ac-8ebc-4d8d-b1bc-b5f00848eb15",
-          "__enabled": true,
+          "__enabled": false,
           "Flags": 0,
           "AllowSkip": true,
           "BlackFadeOutTime": 2.5,
@@ -139,7 +139,7 @@
             {
               "__type": "Sandbox.Intro.IntroSequenceUI",
               "__guid": "ced84223-dcae-44c0-98ee-4b021e805013",
-              "__enabled": true,
+              "__enabled": false,
               "Flags": 0,
               "Controller": {
                 "_type": "component",
@@ -219,7 +219,7 @@
           "__enabled": true,
           "Flags": 0,
           "__version": 1,
-          "ClipMapLodExtentTexels": 256,
+          "ClipMapLodExtentTexels": 512,
           "ClipMapLodLevels": 6,
           "ColliderFlags": 0,
           "Elasticity": null,
@@ -245,15 +245,15 @@
             "$source": null,
             "data": {
               "Maps": {
-                "$blob": "922cdef2-7f52-89e3-a2d1-c58a12ae0ef3"
+                "$blob": "097003a8-6ee4-8f9c-b047-42392261f796"
               },
-              "Resolution": 512,
+              "Resolution": 2048,
               "TerrainSize": 20000,
               "TerrainHeight": 10000,
               "Materials": [
                 {
-                  "Id": "de4e9d4a-fb6b-4d5e-a48e-f237d55ff9b9",
-                  "Path": "thirdparty/3djungle/dirt/materials/dirt.tmat"
+                  "Id": "ca663f9a-3a96-4a2d-815c-1f1ae67808d3",
+                  "Path": "terrains/sand.tmat"
                 },
                 {
                   "Id": "e9609be2-ddf9-4e82-a8af-1f20b35e21a9",
@@ -261,21 +261,23 @@
                 }
               ],
               "MaterialSettings": {
-                "HeightBlendEnabled": true,
-                "HeightBlendSharpness": 0.87,
+                "HeightBlendEnabled": false,
+                "HeightBlendSharpness": 0.44402984,
                 "Sampler": {
-                  "Filter": "Bilinear",
+                  "Filter": "Anisotropic",
                   "AddressModeU": "Wrap",
                   "AddressModeV": "Wrap",
                   "AddressModeW": "Wrap",
                   "MipLodBias": 0,
                   "MaxAnisotropy": 8,
                   "BorderColor": "0,0,0,0",
-                  "Index": 15
+                  "Index": 3
                 }
               },
               "ResourceVersion": 3,
-              "__references": null
+              "__references": [
+                "sourceengine.sand#204523"
+              ]
             },
             "compiled": null
           },
@@ -3963,7 +3965,7 @@
       "Flags": 0,
       "Name": "Sun",
       "Position": "732.098328,-190.258484,1630.0509",
-      "Rotation": "0,0.258818865,0,0.965925813",
+      "Rotation": "0,-0.991444767,0,-0.130526274",
       "Scale": "1,1,1",
       "Tags": "light_directional,light",
       "Enabled": true,
@@ -4023,7 +4025,7 @@
           "FogMode": "Enabled",
           "FogStrength": 1,
           "IncludeStaticShadowCasters": true,
-          "Intensity": 0.24193548,
+          "Intensity": 0.7258064,
           "LightColor": "1,1,1,1",
           "MixedShadows": true,
           "OnComponentDestroy": null,
@@ -4033,19 +4035,19 @@
           "OnComponentStart": null,
           "OnComponentUpdate": null,
           "ShadowBias": 0,
-          "ShadowCascadeCount": 4,
+          "ShadowCascadeCount": 1,
           "ShadowCascadeSplitRatio": 0.5241935,
           "ShadowHardness": 0.7768817,
           "Shadows": true,
-          "SkyColor": "0,0,0,0",
-          "Temperature": 3986.5593,
+          "SkyColor": "0.30233,0.30233,0.30233,0",
+          "Temperature": 2567.204,
           "Visualizer": {}
         }
       ],
       "Children": []
     },
     {
-      "__guid": "21cb26aa-9dd7-4bba-87c8-1e31d5c8a044",
+      "__guid": "31d5f98c-a3f0-465f-b082-ee8ac02121fd",
       "__version": 2,
       "Flags": 0,
       "Name": "Light Probes",
@@ -4062,14 +4064,14 @@
       "Components": [
         {
           "__type": "Sandbox.LightProbeVolume",
-          "__guid": "882d0ccf-ea78-41d3-b544-f55dc7594432",
+          "__guid": "cc53a7ad-9b75-4631-aeb3-a5cfc62a04ab",
           "__enabled": true,
           "Flags": 0,
           "AtlasZOffset": 0,
           "AtlasZScale": 1,
           "Bounds": {
-            "Mins": "-740.857849,-20825.6992,-64.0405579",
-            "Maxs": "55474.1875,418.903229,98.956459"
+            "Mins": "-740.815674,-20825.6953,-64.0405121",
+            "Maxs": "55474.1914,418.843994,98.9564514"
           },
           "Handshake": 0,
           "IndicesTexture": null,
@@ -4082,6 +4084,126 @@
           "Priority": 0,
           "ScalarsTexture": null,
           "Texture": null
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "fa5986d8-d675-4e22-84f5-dc78e2bb1d79",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Envmap Probe",
+      "Position": "-52.6481133,-72.776001,2.69034457",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.EnvmapProbe",
+          "__guid": "53733dbb-72b0-4a57-a784-4cc5c8a12235",
+          "__enabled": true,
+          "Flags": 0,
+          "__version": 2,
+          "BakedTexture": null,
+          "Bounds": {
+            "Mins": "-1000,-1000,-1000",
+            "Maxs": "1000,1000,1000"
+          },
+          "DelayBetweenUpdates": 0.1,
+          "Feathering": 0.02,
+          "FrameInterval": 5,
+          "MaxDistance": 512,
+          "Mode": "Realtime",
+          "MultiBounce": false,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Priority": 0,
+          "Projection": "Box",
+          "RenderExcludeTags": "",
+          "Resolution": "Small",
+          "Texture": "textures/cubemaps/default2.vtex",
+          "TintColor": "1,1,1,1",
+          "UpdateStrategy": "OnEnabled",
+          "ZFar": 4096,
+          "ZNear": 16
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "4c1250ce-47f0-40eb-8bc0-8baa47dc59ef",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Fog",
+      "Position": "-225.09874,170.562134,1.84169376",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.Fog",
+          "__guid": "d65452b4-fc44-41cc-9027-c1adf558a8c8",
+          "__enabled": true,
+          "Flags": 0,
+          "__version": 1,
+          "AttenuationDistance": 2000,
+          "Color": "1,1,1,1",
+          "ColorDirection": "1,0,0",
+          "ColorScale": 1,
+          "ColorSource": "SceneSky",
+          "DirectionalColorEnabled": false,
+          "DistanceEnabled": true,
+          "DistanceMetric": "Radial",
+          "DistanceRange": "0,4096",
+          "FalloffExponent": 1,
+          "FogEnabled": true,
+          "HeightColor": "1,1,1,1",
+          "HeightColorSource": "Constant",
+          "HeightEnabled": false,
+          "HeightExponent": 1,
+          "HeightGradientLength": 1024,
+          "HeightOffset": 0,
+          "HeightSky": null,
+          "HeightSkyBlur": 0.5,
+          "MaxDistance": 100000,
+          "MaximumOpacity": 1,
+          "Mode": "Exponential",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "SecondaryColor": "1,1,1,1",
+          "Sky": null,
+          "SkyAffect": 1,
+          "SkyBlur": 1,
+          "SkyBlurDistanceEnabled": true,
+          "SkyBlurDistanceRange": "0,2000",
+          "SkyBlurFar": 0,
+          "StartDistance": 2392.4731,
+          "SunFadeDistance": 0,
+          "SunIntensity": 1,
+          "SunLightingEnabled": true,
+          "SunLobeWidth": 35,
+          "SunSaturation": 1,
+          "SunStartDistance": 0
         }
       ],
       "Children": []
@@ -4128,6 +4250,8 @@
   "ResourceVersion": 3,
   "Title": null,
   "Description": null,
-  "__references": [],
+  "__references": [
+    "sourceengine.sand#204523"
+  ],
   "__version": 3
 }

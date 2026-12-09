@@ -1,41 +1,41 @@
 {
   "Source": "roadtool2/textures/sidewalk/sidewalk_normal_jpg_e7c39016.generated.vtex",
-  "Job": "ac392e07b5df484d80c901b34f201b2d",
+  "Job": "e69c347aac7f4e01b699262e547129e0",
   "Outputs": {
     "roadtool2/textures/sidewalk/sidewalk_normal_jpg_e7c39016.generated.vtex_c": {
       "Size": 1283419,
-      "Time": 639324168275747334,
+      "Time": 639324229408159991,
       "Hash": "e95fb21e92292c3c"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/textures/sidewalk/sidewalk_normal.jpg",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/textures/sidewalk/sidewalk_normal.jpg",
       "Exists": true,
       "Checksum": 1423766361,
       "Size": 968521,
-      "Time": 639324167181571585
+      "Time": 639324228480426403
     },
     {
-      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/textures/sidewalk/sidewalk_normal.jpg.meta",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/textures/sidewalk/sidewalk_normal.jpg.meta",
       "Exists": true,
       "Checksum": 285373565,
       "Size": 54,
-      "Time": 639324167372796659
+      "Time": 639324228480426403
     },
     {
-      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/textures/sidewalk/sidewalk_roughness.jpg",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/textures/sidewalk/sidewalk_roughness.jpg",
       "Exists": true,
       "Checksum": 2414273344,
       "Size": 214862,
-      "Time": 639324167185259217
+      "Time": 639324228480446371
     },
     {
-      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/textures/sidewalk/sidewalk_roughness.jpg.meta",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/textures/sidewalk/sidewalk_roughness.jpg.meta",
       "Exists": true,
       "Checksum": 2800643479,
       "Size": 54,
-      "Time": 639324167380356635
+      "Time": 639324228480446371
     }
   ],
   "Special": [
@@ -83,7 +83,7 @@
   },
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 1.2,
+  "Seconds": 0.82,
   "Input": "PCEtLSBkbXggZW5jb2Rpbmcga2V5dmFsdWVzMl9ub2lkcyAxIGZvcm1hdCB2dGV4IDEgLS0+CiJDRG1lVnRleCIKewoJIm1faW5wdXRUZXh0dXJlQXJyYXkiICJlbGVtZW50X2FycmF5IgoJWwoJCSJDRG1lSW5wdXRUZXh0dXJlIgoJCXsKCQkJIm1fbmFtZSIgInN0cmluZyIgIlRleHR1cmVOb3JtYWwiCgkJCSJtX2ZpbGVOYW1lIiAic3RyaW5nIiAicm9hZHRvb2wyL3RleHR1cmVzL3NpZGV3YWxrL3NpZGV3YWxrX25vcm1hbC5qcGciCgkJCSJtX2NvbG9yU3BhY2UiICJzdHJpbmciICJsaW5lYXIiCgkJCSJtX2ZpbGVFeHQiICJzdHJpbmciICJub3JtYWwiCgkJCSJtX25NaW5CaXRzUGVyQ2hhbm5lbCIgImludCIgIjgiCgkJCSJtX3R5cGVTdHJpbmciICJzdHJpbmciICIyRCIKCQkJIm1faW1hZ2VQcm9jZXNzb3JBcnJheSIgImVsZW1lbnRfYXJyYXkiCgkJCVsKCQkJCSJDRG1lSW1hZ2VQcm9jZXNzb3IiCgkJCQl7CgkJCQkJIm1fYWxnb3JpdGhtIiAic3RyaW5nIiAiTm9ybWFsaXplTm9ybWFscyIKCQkJCQkibV9zdHJpbmdBcmciICJzdHJpbmciICIiCgkJCQkJIm1fdkZsb2F0NEFyZyIgInZlY3RvcjQiICIwIDAgMCAwIgoJCQkJfQoJCQldCgkJfSwKCQkiQ0RtZUlucHV0VGV4dHVyZSIKCQl7CgkJCSJtX25hbWUiICJzdHJpbmciICJUZXh0dXJlUm91Z2huZXNzIgoJCQkibV9maWxlTmFtZSIgInN0cmluZyIgInJvYWR0b29sMi90ZXh0dXJlcy9zaWRld2Fsay9zaWRld2Fsa19yb3VnaG5lc3MuanBnIgoJCQkibV9jb2xvclNwYWNlIiAic3RyaW5nIiAibGluZWFyIgoJCQkibV9maWxlRXh0IiAic3RyaW5nIiAicm91Z2giCgkJCSJtX25NaW5CaXRzUGVyQ2hhbm5lbCIgImludCIgIjgiCgkJCSJtX3R5cGVTdHJpbmciICJzdHJpbmciICIyRCIKCQkJIm1faW1hZ2VQcm9jZXNzb3JBcnJheSIgImVsZW1lbnRfYXJyYXkiCgkJCVsKCQkJCSJDRG1lSW1hZ2VQcm9jZXNzb3IiCgkJCQl7CgkJCQkJIm1fYWxnb3JpdGhtIiAic3RyaW5nIiAiSW52ZXJzZSIKCQkJCQkibV9zdHJpbmdBcmciICJzdHJpbmciICIiCgkJCQkJIm1fdkZsb2F0NEFyZyIgInZlY3RvcjQiICIwIDAgMCAwIgoJCQkJfQoJCQldCgkJfQoJXQoJIm1fb3V0cHV0VHlwZVN0cmluZyIgInN0cmluZyIgIjJEIgoJIm1fb3V0cHV0Rm9ybWF0IiAic3RyaW5nIiAiQkM3IgoJIm1fb3V0cHV0Q2xlYXJDb2xvciIgInZlY3RvcjQiICIwIDAgMCAwIgoJIm1fbk91dHB1dE1pbkRpbWVuc2lvbiIgImludCIgIjAiCgkibV9uT3V0cHV0TWF4RGltZW5zaW9uIiAiaW50IiAiMCIKCSJtX3RleHR1cmVPdXRwdXRDaGFubmVsQXJyYXkiICJlbGVtZW50X2FycmF5IgoJWwoJCSJDRG1lVGV4dHVyZU91dHB1dENoYW5uZWwiCgkJewoJCQkibV9pbnB1dFRleHR1cmVBcnJheSIgInN0cmluZ19hcnJheSIKCQkJWwoJCQkJIlRleHR1cmVOb3JtYWwiLAoJCQkJIlRleHR1cmVSb3VnaG5lc3MiCgkJCV0KCQkJIm1fc3JjQ2hhbm5lbHMiICJzdHJpbmciICJyZ2JhIgoJCQkibV9kc3RDaGFubmVscyIgInN0cmluZyIgInJnYmEiCgkJCSJtX21pcEFsZ29yaXRobSIgIkNEbWVJbWFnZVByb2Nlc3NvciIKCQkJewoJCQkJIm1fYWxnb3JpdGhtIiAic3RyaW5nIiAiSGVtaU9jdElzb1JvdWdobmVzc19SR19CIgoJCQkJIm1fc3RyaW5nQXJnIiAic3RyaW5nIiAiIgoJCQkJIm1fdkZsb2F0NEFyZyIgInZlY3RvcjQiICIwIDAgMCAwIgoJCQl9CgkJCSJtX291dHB1dENvbG9yU3BhY2UiICJzdHJpbmciICJsaW5lYXIiCgkJfQoJXQoJIm1fdkNsYW1wIiAidmVjdG9yMyIgIjAgMCAwIgoJIm1fYk5vTG9kIiAiYm9vbCIgIjAiCn0K",
   "Fingerprint": 1011316868
 }

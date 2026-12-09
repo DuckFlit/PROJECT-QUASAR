@@ -1,23 +1,23 @@
 {
   "Source": "gear/weapons/mp5.weapon",
-  "Job": "e67dc4140855458eb677675231d7f47f",
+  "Job": "626f4de70e5146f79d7a60334b67b90f",
   "Outputs": {
     "gear/weapons/mp5.weapon_c": {
       "Size": 2515,
-      "Time": 639322659914711183,
+      "Time": 639324228473716397,
       "Hash": "f8031c9cbff11171"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/ppp/project-quasar/assets/gear/weapons/mp5.weapon",
+      "Path": "f:/project-quasar/assets/gear/weapons/mp5.weapon",
       "Exists": true,
       "Checksum": 3877048388,
       "Size": 1906,
-      "Time": 639322657756874332
+      "Time": 639324228473716397
     },
     {
-      "Path": "f:/ppp/project-quasar/assets/gear/weapons/mp5.weapon_d",
+      "Path": "f:/project-quasar/assets/gear/weapons/mp5.weapon_d",
       "Exists": false,
       "Checksum": 0,
       "Size": -1,
@@ -35,5 +35,5 @@
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.04
+  "Seconds": 0.02
 }

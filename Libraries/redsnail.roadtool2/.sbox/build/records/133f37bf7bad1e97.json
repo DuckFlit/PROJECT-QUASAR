@@ -1,27 +1,27 @@
 {
   "Source": "thirdparty/raphaelescamilla/bluecitytrashcan/textures/bluecitytrashcan_ao_jpg_2642482d.generated.vtex",
-  "Job": "7a6331ac17f94ea288dc7ecf44b10df1",
+  "Job": "588a89b4b5f8456da65a1352562dcc5f",
   "Outputs": {
     "thirdparty/raphaelescamilla/bluecitytrashcan/textures/bluecitytrashcan_ao_jpg_2642482d.generated.vtex_c": {
       "Size": 107265,
-      "Time": 639324168283593763,
+      "Time": 639324229494046124,
       "Hash": "0efa562bce29e13f"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/bluecitytrashcan/textures/bluecitytrashcan_ao.jpg",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/bluecitytrashcan/textures/bluecitytrashcan_ao.jpg",
       "Exists": true,
       "Checksum": 2084139726,
       "Size": 48406,
-      "Time": 639324167569477137
+      "Time": 639324228480886370
     },
     {
-      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/bluecitytrashcan/textures/bluecitytrashcan_ao.jpg.meta",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/bluecitytrashcan/textures/bluecitytrashcan_ao.jpg.meta",
       "Exists": true,
       "Checksum": 2364078720,
       "Size": 54,
-      "Time": 639324167573793314
+      "Time": 639324228480916387
     }
   ],
   "Special": [

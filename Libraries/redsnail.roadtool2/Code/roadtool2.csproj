@@ -12,8 +12,8 @@
 		<AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
 		<DefineConstants>SANDBOX</DefineConstants>
 		<AllowUnsafeBlocks>False</AllowUnsafeBlocks>
-		<OutputPath>../../../../../launch/Steam/steamapps/common/sbox/.vs/output/</OutputPath>
-		<DocumentationFile>../../../../../launch/Steam/steamapps/common/sbox/.vs/output/roadtool2.xml</DocumentationFile>
+		<OutputPath>../../../../launch/Steam/steamapps/common/sbox/.vs/output/</OutputPath>
+		<DocumentationFile>../../../../launch/Steam/steamapps/common/sbox/.vs/output/roadtool2.xml</DocumentationFile>
 		<RootNamespace>Sandbox</RootNamespace>
 		<Nullable>disable</Nullable>
 		<SandboxHostMigration>true</SandboxHostMigration>
@@ -26,15 +26,15 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<Analyzer Include="../../../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.CodeUpgrader.dll"/> 
-		<Analyzer Include="../../../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Generator.dll"/> 
+		<Analyzer Include="../../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.CodeUpgrader.dll"/> 
+		<Analyzer Include="../../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Generator.dll"/> 
 		<CompilerVisibleProperty Include="SandboxHostMigration" />
-		<Reference Include="../../../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.System.dll"/> 
-		<Reference Include="../../../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Engine.dll"/> 
-		<Reference Include="../../../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Filesystem.dll"/> 
-		<Reference Include="../../../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Reflection.dll"/> 
-		<Reference Include="../../../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Mounting.dll"/> 
-		<Reference Include="../../../../../launch/Steam/steamapps/common/sbox/bin/managed/Microsoft.AspNetCore.Components.dll"/> 
+		<Reference Include="../../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.System.dll"/> 
+		<Reference Include="../../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Engine.dll"/> 
+		<Reference Include="../../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Filesystem.dll"/> 
+		<Reference Include="../../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Reflection.dll"/> 
+		<Reference Include="../../../../launch/Steam/steamapps/common/sbox/bin/managed/Sandbox.Mounting.dll"/> 
+		<Reference Include="../../../../launch/Steam/steamapps/common/sbox/bin/managed/Microsoft.AspNetCore.Components.dll"/> 
 	</ItemGroup>
 
 </Project>

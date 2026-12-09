@@ -1,20 +1,20 @@
 {
   "Source": "RoadTool2/Materials/Concrete.vmat",
-  "Job": "9f49b7142f514f20bb280c9cd4f29ed2",
+  "Job": "5bb63d2bd87640208ee369ba961faa0a",
   "Outputs": {
     "roadtool2/materials/concrete.vmat_c": {
       "Size": 3435,
-      "Time": 639324168312589528,
+      "Time": 639324229502253268,
       "Hash": "94d1a4db3976be91"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/materials/concrete.vmat",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/materials/concrete.vmat",
       "Exists": true,
       "Checksum": 1164580903,
       "Size": 986,
-      "Time": 639324167797464531
+      "Time": 639324228478566361
     }
   ],
   "Special": [
@@ -27,7 +27,7 @@
     {
       "Compiler": "SlangMaterialCompiler",
       "Data": 1216469412,
-      "Name": "2|F:\\launch\\Steam\\steamapps\\common\\sbox\\core\\shaders/standard.shader|f9ac77bf||F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\menu\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\tools\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\MovieMaker\\Assets|F:\\ppp\\PROJECT-QUASAR\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\core",
+      "Name": "2|F:\\launch\\Steam\\steamapps\\common\\sbox\\core\\shaders/standard.shader|f9ac77bf||F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\menu\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\tools\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\MovieMaker\\Assets|F:\\PROJECT-QUASAR\\Assets|F:\\PROJECT-QUASAR\\Libraries\\sturnus.terraingenerationtool\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\core",
       "Fingerprint": 4188829631
     }
   ],
@@ -36,30 +36,30 @@
   },
   "Prerequisites": [
     {
-      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_4a03ed87.generated.vtex_c",
-      "Hash": "dfc8b5e9818f7864",
+      "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_4a03ed87.generated.vtex_c",
+      "Hash": "83fcec7b4cb84c8a",
       "Output": "materials/default/default_color_tga_4a03ed87.generated.vtex_c",
       "OrderOnly": false
     },
     {
-      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_normal_tga_926513f2.generated.vtex_c",
-      "Hash": "9d1aaeefd3b0c817",
+      "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_normal_tga_926513f2.generated.vtex_c",
+      "Hash": "683e2a9ed87dbf00",
       "Output": "materials/default/default_normal_tga_926513f2.generated.vtex_c",
       "OrderOnly": false
     },
     {
-      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_ao_tga_5621c7bf.generated.vtex_c",
-      "Hash": "3aa5daff9b876f12",
+      "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_ao_tga_5621c7bf.generated.vtex_c",
+      "Hash": "7e4cf256aa0c93ce",
       "Output": "materials/default/default_ao_tga_5621c7bf.generated.vtex_c",
       "OrderOnly": false
     },
     {
-      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_a57ae866.generated.vtex_c",
-      "Hash": "48f4e7f7be70d242",
+      "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_a57ae866.generated.vtex_c",
+      "Hash": "3fe61e18aab2cf04",
       "Output": "materials/default/default_color_tga_a57ae866.generated.vtex_c",
       "OrderOnly": false
     }
   ],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.06
+  "Seconds": 0.03
 }

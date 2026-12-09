@@ -1,25 +1,39 @@
 {
   "Source": "RoadTool2/Resources/Parking/parking.park",
-  "Job": "66b832254e334d778a23509f98b86291",
+  "Job": "b94b448edca64b7db9a5a52103e89539",
   "Outputs": {
     "roadtool2/resources/parking/parking.park_c": {
-      "Size": 578,
-      "Time": 639324167207338623,
-      "Hash": "2568815d1fd30d20"
+      "Size": 705,
+      "Time": 639324229420942861,
+      "Hash": "3edc8e91ea90bbf2"
     }
   },
   "Inputs": [
     {
-      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/parking/parking.park",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/resources/parking/parking.park",
       "Exists": true,
       "Checksum": 4233961353,
       "Size": 339,
-      "Time": 639324167207117437
+      "Time": 639324228478596358
+    },
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/resources/parking/parking.park_d",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
     }
   ],
-  "Special": [],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0
+  "Seconds": 0.02
 }

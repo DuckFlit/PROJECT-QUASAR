@@ -1,20 +1,20 @@
 {
   "Source": "ThirdParty/StratoArt/Streetlight/Materials/Streetlight.vmat",
-  "Job": "a2b854d2fdb24d1b9f05ca89becf8f50",
+  "Job": "b3ff93a437d6412eab70c072f6285ae0",
   "Outputs": {
     "thirdparty/stratoart/streetlight/materials/streetlight.vmat_c": {
       "Size": 3550,
-      "Time": 639324168335230333,
+      "Time": 639324229496363361,
       "Hash": "aec698cb4e22c605"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/stratoart/streetlight/materials/streetlight.vmat",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/stratoart/streetlight/materials/streetlight.vmat",
       "Exists": true,
       "Checksum": 3585215804,
       "Size": 1078,
-      "Time": 639324167706590158
+      "Time": 639324228480976367
     }
   ],
   "Special": [
@@ -27,7 +27,7 @@
     {
       "Compiler": "SlangMaterialCompiler",
       "Data": 1216469412,
-      "Name": "2|F:\\launch\\Steam\\steamapps\\common\\sbox\\core\\shaders/standard.shader|5a27c410|F_METALNESS_TEXTURE=1|F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\menu\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\tools\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\MovieMaker\\Assets|F:\\ppp\\PROJECT-QUASAR\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\core",
+      "Name": "2|F:\\launch\\Steam\\steamapps\\common\\sbox\\core\\shaders/standard.shader|5a27c410|F_METALNESS_TEXTURE=1|F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\menu\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\tools\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\MovieMaker\\Assets|F:\\PROJECT-QUASAR\\Assets|F:\\PROJECT-QUASAR\\Libraries\\sturnus.terraingenerationtool\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\core",
       "Fingerprint": 1512555536
     }
   ],
@@ -36,30 +36,30 @@
   },
   "Prerequisites": [
     {
-      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\thirdparty\\stratoart\\streetlight\\textures\\streetlight_basecolor_jpg_d7a563b9.generated.vtex_c",
+      "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\thirdparty\\stratoart\\streetlight\\textures\\streetlight_basecolor_jpg_d7a563b9.generated.vtex_c",
       "Hash": "e8cf7ea4feff3c53",
       "Output": "thirdparty/stratoart/streetlight/textures/streetlight_basecolor_jpg_d7a563b9.generated.vtex_c",
       "OrderOnly": false
     },
     {
-      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\thirdparty\\stratoart\\streetlight\\textures\\streetlight_roughness_jpg_07e15be8.generated.vtex_c",
-      "Hash": "ebd539a76dcb41e2",
+      "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\thirdparty\\stratoart\\streetlight\\textures\\streetlight_roughness_jpg_07e15be8.generated.vtex_c",
+      "Hash": "01409ca86532d63c",
       "Output": "thirdparty/stratoart/streetlight/textures/streetlight_roughness_jpg_07e15be8.generated.vtex_c",
       "OrderOnly": false
     },
     {
-      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_ao_tga_5621c7bf.generated.vtex_c",
-      "Hash": "3aa5daff9b876f12",
+      "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_ao_tga_5621c7bf.generated.vtex_c",
+      "Hash": "7e4cf256aa0c93ce",
       "Output": "materials/default/default_ao_tga_5621c7bf.generated.vtex_c",
       "OrderOnly": false
     },
     {
-      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_a57ae866.generated.vtex_c",
-      "Hash": "48f4e7f7be70d242",
+      "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_a57ae866.generated.vtex_c",
+      "Hash": "3fe61e18aab2cf04",
       "Output": "materials/default/default_color_tga_a57ae866.generated.vtex_c",
       "OrderOnly": false
     }
   ],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.07
+  "Seconds": 0.05
 }

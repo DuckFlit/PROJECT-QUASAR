@@ -1,20 +1,20 @@
 {
   "Source": "RoadTool2/Materials/LineWhite.vmat",
-  "Job": "cf0ec3d630a448228a7eea10a2727613",
+  "Job": "412e82e7cac74162a72987700256fcc9",
   "Outputs": {
     "roadtool2/materials/linewhite.vmat_c": {
       "Size": 3659,
-      "Time": 639324168315589439,
+      "Time": 639324229515946277,
       "Hash": "da251d444abcb3aa"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/materials/linewhite.vmat",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/materials/linewhite.vmat",
       "Exists": true,
       "Checksum": 2729699773,
       "Size": 1323,
-      "Time": 639324167202911017
+      "Time": 639324228478576460
     }
   ],
   "Special": [
@@ -27,7 +27,7 @@
     {
       "Compiler": "SlangMaterialCompiler",
       "Data": 1216469412,
-      "Name": "2|F:\\launch\\Steam\\steamapps\\common\\sbox\\core\\shaders/standard.shader|40831f60|F_ALPHA_TEST=1;F_DO_NOT_CAST_SHADOWS=1|F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\menu\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\tools\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\MovieMaker\\Assets|F:\\ppp\\PROJECT-QUASAR\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\core",
+      "Name": "2|F:\\launch\\Steam\\steamapps\\common\\sbox\\core\\shaders/standard.shader|40831f60|F_ALPHA_TEST=1;F_DO_NOT_CAST_SHADOWS=1|F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\menu\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\tools\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\MovieMaker\\Assets|F:\\PROJECT-QUASAR\\Assets|F:\\PROJECT-QUASAR\\Libraries\\sturnus.terraingenerationtool\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\core",
       "Fingerprint": 1082335072
     }
   ],
@@ -36,30 +36,30 @@
   },
   "Prerequisites": [
     {
-      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\roadtool2\\textures\\singlewhiteline\\singlewhiteline_basecolor_jpg_b8890b3c.generated.vtex_c",
+      "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\roadtool2\\textures\\singlewhiteline\\singlewhiteline_basecolor_jpg_b8890b3c.generated.vtex_c",
       "Hash": "128eae0cffd06bcd",
       "Output": "roadtool2/textures/singlewhiteline/singlewhiteline_basecolor_jpg_b8890b3c.generated.vtex_c",
       "OrderOnly": false
     },
     {
-      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\roadtool2\\textures\\singlewhiteline\\singlewhiteline_normal_jpg_29be461e.generated.vtex_c",
-      "Hash": "789658cb1827f1d1",
+      "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\roadtool2\\textures\\singlewhiteline\\singlewhiteline_normal_jpg_29be461e.generated.vtex_c",
+      "Hash": "63b1481dc7acc311",
       "Output": "roadtool2/textures/singlewhiteline/singlewhiteline_normal_jpg_29be461e.generated.vtex_c",
       "OrderOnly": false
     },
     {
-      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_ao_tga_5621c7bf.generated.vtex_c",
-      "Hash": "3aa5daff9b876f12",
+      "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_ao_tga_5621c7bf.generated.vtex_c",
+      "Hash": "7e4cf256aa0c93ce",
       "Output": "materials/default/default_ao_tga_5621c7bf.generated.vtex_c",
       "OrderOnly": false
     },
     {
-      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_a57ae866.generated.vtex_c",
-      "Hash": "48f4e7f7be70d242",
+      "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_a57ae866.generated.vtex_c",
+      "Hash": "3fe61e18aab2cf04",
       "Output": "materials/default/default_color_tga_a57ae866.generated.vtex_c",
       "OrderOnly": false
     }
   ],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.04
+  "Seconds": 0.02
 }

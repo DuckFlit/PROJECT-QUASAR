@@ -1,0 +1,35 @@
+{
+  "Maps": {
+    "$blob": "922cdef2-7f52-89e3-a2d1-c58a12ae0ef3"
+  },
+  "Resolution": 512,
+  "TerrainSize": 20000,
+  "TerrainHeight": 10000,
+  "Materials": [
+    {
+      "Id": "de4e9d4a-fb6b-4d5e-a48e-f237d55ff9b9",
+      "Path": "thirdparty/3djungle/dirt/materials/dirt.tmat"
+    },
+    {
+      "Id": "e9609be2-ddf9-4e82-a8af-1f20b35e21a9",
+      "Path": "materials/sbox/terrain/grass/mossy_grass_01.tmat"
+    }
+  ],
+  "MaterialSettings": {
+    "HeightBlendEnabled": false,
+    "HeightBlendSharpness": 0.44402984,
+    "Sampler": {
+      "Filter": "Anisotropic",
+      "AddressModeU": "Wrap",
+      "AddressModeV": "Wrap",
+      "AddressModeW": "Wrap",
+      "MipLodBias": 0,
+      "MaxAnisotropy": 8,
+      "BorderColor": "0,0,0,0",
+      "Index": 16
+    }
+  },
+  "ResourceVersion": 3,
+  "__references": [],
+  "__version": 3
+}

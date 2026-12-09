@@ -1,41 +1,41 @@
 {
   "Source": "thirdparty/3djungle/dirt/textures/dirt_normal_jpg_ccce4e2b.generated.vtex",
-  "Job": "07eb097488dc4a9499762d9a10f8c150",
+  "Job": "62d88555fe3543a2918ad3f531adccf8",
   "Outputs": {
     "thirdparty/3djungle/dirt/textures/dirt_normal_jpg_ccce4e2b.generated.vtex_c": {
       "Size": 318975,
-      "Time": 639324168283253181,
+      "Time": 639324229473192610,
       "Hash": "485bbdd6d27bb048"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_normal.jpg",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_normal.jpg",
       "Exists": true,
       "Checksum": 3641363267,
       "Size": 366696,
-      "Time": 639324167485370198
+      "Time": 639324228480586509
     },
     {
-      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_normal.jpg.meta",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_normal.jpg.meta",
       "Exists": true,
       "Checksum": 3128537729,
       "Size": 54,
-      "Time": 639324167486600191
+      "Time": 639324228480596399
     },
     {
-      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_roughness.jpg",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_roughness.jpg",
       "Exists": true,
       "Checksum": 1330398191,
       "Size": 70914,
-      "Time": 639324167494312167
+      "Time": 639324228480586509
     },
     {
-      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_roughness.jpg.meta",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_roughness.jpg.meta",
       "Exists": true,
       "Checksum": 3076432999,
       "Size": 54,
-      "Time": 639324167496034736
+      "Time": 639324228480596399
     }
   ],
   "Special": [
@@ -83,7 +83,7 @@
   },
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.49,
+  "Seconds": 0.22,
   "Input": "PCEtLSBkbXggZW5jb2Rpbmcga2V5dmFsdWVzMl9ub2lkcyAxIGZvcm1hdCB2dGV4IDEgLS0+CiJDRG1lVnRleCIKewoJIm1faW5wdXRUZXh0dXJlQXJyYXkiICJlbGVtZW50X2FycmF5IgoJWwoJCSJDRG1lSW5wdXRUZXh0dXJlIgoJCXsKCQkJIm1fbmFtZSIgInN0cmluZyIgIlRleHR1cmVOb3JtYWwiCgkJCSJtX2ZpbGVOYW1lIiAic3RyaW5nIiAidGhpcmRwYXJ0eS8zZGp1bmdsZS9kaXJ0L3RleHR1cmVzL2RpcnRfbm9ybWFsLmpwZyIKCQkJIm1fY29sb3JTcGFjZSIgInN0cmluZyIgImxpbmVhciIKCQkJIm1fZmlsZUV4dCIgInN0cmluZyIgIm5vcm1hbCIKCQkJIm1fbk1pbkJpdHNQZXJDaGFubmVsIiAiaW50IiAiOCIKCQkJIm1fdHlwZVN0cmluZyIgInN0cmluZyIgIjJEIgoJCQkibV9pbWFnZVByb2Nlc3NvckFycmF5IiAiZWxlbWVudF9hcnJheSIKCQkJWwoJCQkJIkNEbWVJbWFnZVByb2Nlc3NvciIKCQkJCXsKCQkJCQkibV9hbGdvcml0aG0iICJzdHJpbmciICJOb3JtYWxpemVOb3JtYWxzIgoJCQkJCSJtX3N0cmluZ0FyZyIgInN0cmluZyIgIiIKCQkJCQkibV92RmxvYXQ0QXJnIiAidmVjdG9yNCIgIjAgMCAwIDAiCgkJCQl9CgkJCV0KCQl9LAoJCSJDRG1lSW5wdXRUZXh0dXJlIgoJCXsKCQkJIm1fbmFtZSIgInN0cmluZyIgIlRleHR1cmVSb3VnaG5lc3MiCgkJCSJtX2ZpbGVOYW1lIiAic3RyaW5nIiAidGhpcmRwYXJ0eS8zZGp1bmdsZS9kaXJ0L3RleHR1cmVzL2RpcnRfcm91Z2huZXNzLmpwZyIKCQkJIm1fY29sb3JTcGFjZSIgInN0cmluZyIgImxpbmVhciIKCQkJIm1fZmlsZUV4dCIgInN0cmluZyIgInJvdWdoIgoJCQkibV9uTWluQml0c1BlckNoYW5uZWwiICJpbnQiICI4IgoJCQkibV90eXBlU3RyaW5nIiAic3RyaW5nIiAiMkQiCgkJCSJtX2ltYWdlUHJvY2Vzc29yQXJyYXkiICJlbGVtZW50X2FycmF5IgoJCQlbCgkJCQkiQ0RtZUltYWdlUHJvY2Vzc29yIgoJCQkJewoJCQkJCSJtX2FsZ29yaXRobSIgInN0cmluZyIgIkludmVyc2UiCgkJCQkJIm1fc3RyaW5nQXJnIiAic3RyaW5nIiAiIgoJCQkJCSJtX3ZGbG9hdDRBcmciICJ2ZWN0b3I0IiAiMCAwIDAgMCIKCQkJCX0KCQkJXQoJCX0KCV0KCSJtX291dHB1dFR5cGVTdHJpbmciICJzdHJpbmciICIyRCIKCSJtX291dHB1dEZvcm1hdCIgInN0cmluZyIgIkJDNyIKCSJtX291dHB1dENsZWFyQ29sb3IiICJ2ZWN0b3I0IiAiMCAwIDAgMCIKCSJtX25PdXRwdXRNaW5EaW1lbnNpb24iICJpbnQiICIwIgoJIm1fbk91dHB1dE1heERpbWVuc2lvbiIgImludCIgIjAiCgkibV90ZXh0dXJlT3V0cHV0Q2hhbm5lbEFycmF5IiAiZWxlbWVudF9hcnJheSIKCVsKCQkiQ0RtZVRleHR1cmVPdXRwdXRDaGFubmVsIgoJCXsKCQkJIm1faW5wdXRUZXh0dXJlQXJyYXkiICJzdHJpbmdfYXJyYXkiCgkJCVsKCQkJCSJUZXh0dXJlTm9ybWFsIiwKCQkJCSJUZXh0dXJlUm91Z2huZXNzIgoJCQldCgkJCSJtX3NyY0NoYW5uZWxzIiAic3RyaW5nIiAicmdiYSIKCQkJIm1fZHN0Q2hhbm5lbHMiICJzdHJpbmciICJyZ2JhIgoJCQkibV9taXBBbGdvcml0aG0iICJDRG1lSW1hZ2VQcm9jZXNzb3IiCgkJCXsKCQkJCSJtX2FsZ29yaXRobSIgInN0cmluZyIgIkhlbWlPY3RJc29Sb3VnaG5lc3NfUkdfQiIKCQkJCSJtX3N0cmluZ0FyZyIgInN0cmluZyIgIiIKCQkJCSJtX3ZGbG9hdDRBcmciICJ2ZWN0b3I0IiAiMCAwIDAgMCIKCQkJfQoJCQkibV9vdXRwdXRDb2xvclNwYWNlIiAic3RyaW5nIiAibGluZWFyIgoJCX0KCV0KCSJtX3ZDbGFtcCIgInZlY3RvcjMiICIwIDAgMCIKCSJtX2JOb0xvZCIgImJvb2wiICIwIgp9Cg==",
   "Fingerprint": 2903954856
 }

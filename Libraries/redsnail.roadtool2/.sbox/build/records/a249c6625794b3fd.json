@@ -1,25 +1,39 @@
 {
   "Source": "RoadTool2/Resources/Bridges/highway.bridg",
-  "Job": "f0d180c1b1cd44a1bb4d3304399975f3",
+  "Job": "4f98fcbc6fff416f9ecab89ef1a2d07c",
   "Outputs": {
     "roadtool2/resources/bridges/highway.bridg_c": {
-      "Size": 848,
-      "Time": 639324167208329049,
-      "Hash": "23ba875593e6b533"
+      "Size": 1087,
+      "Time": 639324229420206788,
+      "Hash": "7fcead531e136b2f"
     }
   },
   "Inputs": [
     {
-      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/bridges/highway.bridg",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/resources/bridges/highway.bridg",
       "Exists": true,
       "Checksum": 3535535468,
       "Size": 680,
-      "Time": 639324167207097409
+      "Time": 639324228478586364
+    },
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/resources/bridges/highway.bridg_d",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
     }
   ],
-  "Special": [],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0
+  "Seconds": 0.02
 }

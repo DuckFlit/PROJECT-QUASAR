@@ -1,20 +1,20 @@
 {
   "Source": "mats/riftssmenu.vmat",
-  "Job": "569889e14187444089069aea62280164",
+  "Job": "13a2cdf8d552426289369d68d7de08df",
   "Outputs": {
     "mats/riftssmenu.vmat_c": {
       "Size": 2680,
-      "Time": 639324116965921034,
+      "Time": 639324228473726363,
       "Hash": "1e1392a70264a45a"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/ppp/project-quasar/assets/mats/riftssmenu.vmat",
+      "Path": "f:/project-quasar/assets/mats/riftssmenu.vmat",
       "Exists": true,
       "Checksum": 3333311587,
       "Size": 425,
-      "Time": 639322657756894632
+      "Time": 639324228473726363
     }
   ],
   "Special": [
@@ -26,8 +26,8 @@
     },
     {
       "Compiler": "SlangMaterialCompiler",
-      "Data": 117183686,
-      "Name": "2|F:/ppp/PROJECT-QUASAR/Assets/shaders/anomaly_rift.shader|c6cd9c3b||F:/ppp/PROJECT-QUASAR/Assets/|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\menu\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\tools\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\MovieMaker\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\core",
+      "Data": 506697766,
+      "Name": "2|F:/PROJECT-QUASAR/Assets/shaders/anomaly_rift.shader|c6cd9c3b||F:/PROJECT-QUASAR/Assets/|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\menu\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\tools\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\MovieMaker\\Assets|F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets|F:\\PROJECT-QUASAR\\Libraries\\sturnus.terraingenerationtool\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\core",
       "Fingerprint": 3335363643
     }
   ],
@@ -36,5 +36,5 @@
   },
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.07
+  "Seconds": 0.02
 }

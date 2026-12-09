@@ -1,25 +1,39 @@
 {
   "Source": "RoadTool2/Resources/Profiles/dirt_road.road",
-  "Job": "5ef99dcbb76544748ef137c18e29c4f3",
+  "Job": "5d2730ee7ef54ade91c39ce6eb0b1366",
   "Outputs": {
     "roadtool2/resources/profiles/dirt_road.road_c": {
-      "Size": 2082,
-      "Time": 639324167926199547,
-      "Hash": "93cac33affec13dd"
+      "Size": 2225,
+      "Time": 639324229421934072,
+      "Hash": "91e5b684286dec8d"
     }
   },
   "Inputs": [
     {
-      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/dirt_road.road",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/resources/profiles/dirt_road.road",
       "Exists": true,
       "Checksum": 2901142739,
       "Size": 2108,
-      "Time": 639324167926510855
+      "Time": 639324228478606360
+    },
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/resources/profiles/dirt_road.road_d",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
     }
   ],
-  "Special": [],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0
+  "Seconds": 0.02
 }

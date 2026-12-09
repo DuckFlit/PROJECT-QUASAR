@@ -1,25 +1,39 @@
 {
   "Source": "ThirdParty/ROH3D/FireHydrant/Prefabs/firehydrant.prefab",
-  "Job": "5fa532e4d84b4e7ea21bcfd9c7321bf5",
+  "Job": "afac654df13a475791e39df78d448a57",
   "Outputs": {
     "thirdparty/roh3d/firehydrant/prefabs/firehydrant.prefab_c": {
-      "Size": 2422,
-      "Time": 639324167656518272,
-      "Hash": "00191195c3d172d0"
+      "Size": 2693,
+      "Time": 639324229507929072,
+      "Hash": "1e06cf3b5f1222b4"
     }
   },
   "Inputs": [
     {
-      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/thirdparty/roh3d/firehydrant/prefabs/firehydrant.prefab",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/roh3d/firehydrant/prefabs/firehydrant.prefab",
       "Exists": true,
       "Checksum": 542091097,
       "Size": 2998,
-      "Time": 639324167683326811
+      "Time": 639324228480806369
+    },
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/roh3d/firehydrant/prefabs/firehydrant.prefab_d",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
     }
   ],
-  "Special": [],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0
+  "Seconds": 0.02
 }

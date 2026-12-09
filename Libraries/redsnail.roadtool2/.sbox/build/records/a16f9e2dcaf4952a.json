@@ -1,25 +1,39 @@
 {
   "Source": "RoadTool2/Resources/Profiles/highway.road",
-  "Job": "0694ed1db98f4cfaa05a3ed8c310f9e0",
+  "Job": "a6c8ea57105e4b6ea3387a545e8b9425",
   "Outputs": {
     "roadtool2/resources/profiles/highway.road_c": {
-      "Size": 1718,
-      "Time": 639324167802301413,
-      "Hash": "63c0eaac44c7e862"
+      "Size": 1861,
+      "Time": 639324229422454074,
+      "Hash": "80a81d74478b2205"
     }
   },
   "Inputs": [
     {
-      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/highway.road",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/resources/profiles/highway.road",
       "Exists": true,
       "Checksum": 1739133608,
       "Size": 1566,
-      "Time": 639324167802377436
+      "Time": 639324228478606360
+    },
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/resources/profiles/highway.road_d",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
     }
   ],
-  "Special": [],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0
+  "Seconds": 0.02
 }

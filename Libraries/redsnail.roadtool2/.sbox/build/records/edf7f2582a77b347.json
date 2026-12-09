@@ -1,25 +1,39 @@
 {
   "Source": "RoadTool2/Resources/Profiles/city_street.road",
-  "Job": "2b63aa3c745c4040a14a5cb1a01ebf87",
+  "Job": "f666c78d33844639821bfe9039685282",
   "Outputs": {
     "roadtool2/resources/profiles/city_street.road_c": {
-      "Size": 1814,
-      "Time": 639324167803012621,
-      "Hash": "dfd26575ba843628"
+      "Size": 1941,
+      "Time": 639324229421378878,
+      "Hash": "239d7ca6453dc726"
     }
   },
   "Inputs": [
     {
-      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/city_street.road",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/resources/profiles/city_street.road",
       "Exists": true,
       "Checksum": 607344310,
       "Size": 1648,
-      "Time": 639324167801754331
+      "Time": 639324228478606360
+    },
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/resources/profiles/city_street.road_d",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
     }
   ],
-  "Special": [],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0
+  "Seconds": 0.03
 }

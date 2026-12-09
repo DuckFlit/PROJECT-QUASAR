@@ -1,32 +1,39 @@
 {
   "Source": "RoadTool2/Terrains/Demo.terrain",
-  "Job": "bd8b91cd7bc8476eb769a0c371daa3f4",
+  "Job": "126756e07f8449b6820fcf656e500a86",
   "Outputs": {
     "roadtool2/terrains/demo.terrain_c": {
-      "Size": 72524,
-      "Time": 639324167922713348,
-      "Hash": "9c0e17d0113bd36b"
+      "Size": 72572,
+      "Time": 639324229423219732,
+      "Hash": "aa9c4d07cb7adeea"
     }
   },
   "Inputs": [
     {
-      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/terrains/demo.terrain",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/terrains/demo.terrain",
       "Exists": true,
       "Checksum": 3535143133,
       "Size": 854,
-      "Time": 639324167922556436
+      "Time": 639324228478976363
     },
     {
-      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/terrains/demo.terrain_d",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/terrains/demo.terrain_d",
       "Exists": true,
       "Checksum": 3888830880,
       "Size": 71340,
-      "Time": 639324167925251374
+      "Time": 639324228478986367
     }
   ],
-  "Special": [],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0
+  "Seconds": 0.02
 }

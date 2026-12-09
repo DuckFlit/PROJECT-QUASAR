@@ -1,41 +1,41 @@
 {
   "Source": "thirdparty/stratoart/streetlight/textures/streetlight_basecolor_jpg_d7a563b9.generated.vtex",
-  "Job": "439a05909fde4bd7b6897a32868f456c",
+  "Job": "e8aef1c425144f19a228911f05923fb3",
   "Outputs": {
     "thirdparty/stratoart/streetlight/textures/streetlight_basecolor_jpg_d7a563b9.generated.vtex_c": {
       "Size": 2358069,
-      "Time": 639324168334479270,
+      "Time": 639324229208723553,
       "Hash": "e8cf7ea4feff3c53"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/stratoart/streetlight/textures/streetlight_basecolor.jpg",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/stratoart/streetlight/textures/streetlight_basecolor.jpg",
       "Exists": true,
       "Checksum": 450565295,
       "Size": 943415,
-      "Time": 639324167727756515
+      "Time": 639324228481086362
     },
     {
-      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/stratoart/streetlight/textures/streetlight_basecolor.jpg.meta",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/stratoart/streetlight/textures/streetlight_basecolor.jpg.meta",
       "Exists": true,
       "Checksum": 2557291019,
       "Size": 54,
-      "Time": 639324167729632063
+      "Time": 639324228481106372
     },
     {
-      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/stratoart/streetlight/textures/streetlight_metallic.jpg",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/stratoart/streetlight/textures/streetlight_metallic.jpg",
       "Exists": true,
       "Checksum": 2800549063,
       "Size": 139869,
-      "Time": 639324167730365709
+      "Time": 639324228481086362
     },
     {
-      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/stratoart/streetlight/textures/streetlight_metallic.jpg.meta",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/stratoart/streetlight/textures/streetlight_metallic.jpg.meta",
       "Exists": true,
       "Checksum": 427056083,
       "Size": 54,
-      "Time": 639324167728938289
+      "Time": 639324228481106372
     }
   ],
   "Special": [
@@ -65,7 +65,7 @@
   },
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 4.1,
+  "Seconds": 3.76,
   "Input": "PCEtLSBkbXggZW5jb2Rpbmcga2V5dmFsdWVzMl9ub2lkcyAxIGZvcm1hdCB2dGV4IDEgLS0+CiJDRG1lVnRleCIKewoJIm1faW5wdXRUZXh0dXJlQXJyYXkiICJlbGVtZW50X2FycmF5IgoJWwoJCSJDRG1lSW5wdXRUZXh0dXJlIgoJCXsKCQkJIm1fbmFtZSIgInN0cmluZyIgIlRleHR1cmVDb2xvciIKCQkJIm1fZmlsZU5hbWUiICJzdHJpbmciICJ0aGlyZHBhcnR5L3N0cmF0b2FydC9zdHJlZXRsaWdodC90ZXh0dXJlcy9zdHJlZXRsaWdodF9iYXNlY29sb3IuanBnIgoJCQkibV9jb2xvclNwYWNlIiAic3RyaW5nIiAic3JnYiIKCQkJIm1fZmlsZUV4dCIgInN0cmluZyIgImNvbG9yIgoJCQkibV9uTWluQml0c1BlckNoYW5uZWwiICJpbnQiICI4IgoJCQkibV90eXBlU3RyaW5nIiAic3RyaW5nIiAiMkQiCgkJCSJtX2ltYWdlUHJvY2Vzc29yQXJyYXkiICJlbGVtZW50X2FycmF5IgoJCQlbCgkJCQkiQ0RtZUltYWdlUHJvY2Vzc29yIgoJCQkJewoJCQkJCSJtX2FsZ29yaXRobSIgInN0cmluZyIgIiIKCQkJCQkibV9zdHJpbmdBcmciICJzdHJpbmciICIiCgkJCQkJIm1fdkZsb2F0NEFyZyIgInZlY3RvcjQiICIwIDAgMCAwIgoJCQkJfQoJCQldCgkJfSwKCQkiQ0RtZUlucHV0VGV4dHVyZSIKCQl7CgkJCSJtX25hbWUiICJzdHJpbmciICJUZXh0dXJlTWV0YWxuZXNzIgoJCQkibV9maWxlTmFtZSIgInN0cmluZyIgInRoaXJkcGFydHkvc3RyYXRvYXJ0L3N0cmVldGxpZ2h0L3RleHR1cmVzL3N0cmVldGxpZ2h0X21ldGFsbGljLmpwZyIKCQkJIm1fY29sb3JTcGFjZSIgInN0cmluZyIgImxpbmVhciIKCQkJIm1fZmlsZUV4dCIgInN0cmluZyIgIm1ldGFsIgoJCQkibV9uTWluQml0c1BlckNoYW5uZWwiICJpbnQiICI4IgoJCQkibV90eXBlU3RyaW5nIiAic3RyaW5nIiAiMkQiCgkJCSJtX2ltYWdlUHJvY2Vzc29yQXJyYXkiICJlbGVtZW50X2FycmF5IgoJCQlbCgkJCQkiQ0RtZUltYWdlUHJvY2Vzc29yIgoJCQkJewoJCQkJCSJtX2FsZ29yaXRobSIgInN0cmluZyIgIiIKCQkJCQkibV9zdHJpbmdBcmciICJzdHJpbmciICIiCgkJCQkJIm1fdkZsb2F0NEFyZyIgInZlY3RvcjQiICIwIDAgMCAwIgoJCQkJfQoJCQldCgkJfQoJXQoJIm1fb3V0cHV0VHlwZVN0cmluZyIgInN0cmluZyIgIjJEIgoJIm1fb3V0cHV0Rm9ybWF0IiAic3RyaW5nIiAiQkM3IgoJIm1fb3V0cHV0Q2xlYXJDb2xvciIgInZlY3RvcjQiICIwIDAgMCAwIgoJIm1fbk91dHB1dE1pbkRpbWVuc2lvbiIgImludCIgIjAiCgkibV9uT3V0cHV0TWF4RGltZW5zaW9uIiAiaW50IiAiMCIKCSJtX3RleHR1cmVPdXRwdXRDaGFubmVsQXJyYXkiICJlbGVtZW50X2FycmF5IgoJWwoJCSJDRG1lVGV4dHVyZU91dHB1dENoYW5uZWwiCgkJewoJCQkibV9pbnB1dFRleHR1cmVBcnJheSIgInN0cmluZ19hcnJheSIKCQkJWwoJCQkJIlRleHR1cmVDb2xvciIKCQkJXQoJCQkibV9zcmNDaGFubmVscyIgInN0cmluZyIgInJnYiIKCQkJIm1fZHN0Q2hhbm5lbHMiICJzdHJpbmciICJyZ2IiCgkJCSJtX21pcEFsZ29yaXRobSIgIkNEbWVJbWFnZVByb2Nlc3NvciIKCQkJewoJCQkJIm1fYWxnb3JpdGhtIiAic3RyaW5nIiAiQm94IgoJCQkJIm1fc3RyaW5nQXJnIiAic3RyaW5nIiAiIgoJCQkJIm1fdkZsb2F0NEFyZyIgInZlY3RvcjQiICIwIDAgMCAwIgoJCQl9CgkJCSJtX291dHB1dENvbG9yU3BhY2UiICJzdHJpbmciICJzcmdiIgoJCX0sCgkJIkNEbWVUZXh0dXJlT3V0cHV0Q2hhbm5lbCIKCQl7CgkJCSJtX2lucHV0VGV4dHVyZUFycmF5IiAic3RyaW5nX2FycmF5IgoJCQlbCgkJCQkiVGV4dHVyZU1ldGFsbmVzcyIKCQkJXQoJCQkibV9zcmNDaGFubmVscyIgInN0cmluZyIgInIiCgkJCSJtX2RzdENoYW5uZWxzIiAic3RyaW5nIiAiYSIKCQkJIm1fbWlwQWxnb3JpdGhtIiAiQ0RtZUltYWdlUHJvY2Vzc29yIgoJCQl7CgkJCQkibV9hbGdvcml0aG0iICJzdHJpbmciICJCb3giCgkJCQkibV9zdHJpbmdBcmciICJzdHJpbmciICIiCgkJCQkibV92RmxvYXQ0QXJnIiAidmVjdG9yNCIgIjAgMCAwIDAiCgkJCX0KCQkJIm1fb3V0cHV0Q29sb3JTcGFjZSIgInN0cmluZyIgImxpbmVhciIKCQl9CgldCgkibV92Q2xhbXAiICJ2ZWN0b3IzIiAiMCAwIDAiCgkibV9iTm9Mb2QiICJib29sIiAiMCIKfQo=",
   "Fingerprint": 406234525
 }

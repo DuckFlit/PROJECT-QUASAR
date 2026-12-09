@@ -1,25 +1,39 @@
 {
   "Source": "RoadTool2/Resources/Profiles/country_road.road",
-  "Job": "1fb5491f865a48bf9f6ab75ec1b08b3a",
+  "Job": "cbc0a955a5494f43a95033f5a6eef64e",
   "Outputs": {
     "roadtool2/resources/profiles/country_road.road_c": {
-      "Size": 1656,
-      "Time": 639324167801377517,
-      "Hash": "65a4a7c7e3d2ccf3"
+      "Size": 1799,
+      "Time": 639324229421704069,
+      "Hash": "8ed06ab4aa3fcb2b"
     }
   },
   "Inputs": [
     {
-      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/country_road.road",
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/resources/profiles/country_road.road",
       "Exists": true,
       "Checksum": 3606881084,
       "Size": 1536,
-      "Time": 639324167802462705
+      "Time": 639324228478606360
+    },
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/resources/profiles/country_road.road_d",
+      "Exists": false,
+      "Checksum": 0,
+      "Size": -1,
+      "Time": -1
     }
   ],
-  "Special": [],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0
+  "Seconds": 0.02
 }

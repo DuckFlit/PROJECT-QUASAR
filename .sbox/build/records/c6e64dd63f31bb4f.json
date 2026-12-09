@@ -1,23 +1,23 @@
 {
   "Source": "prefabs/player.prefab",
-  "Job": "3d3532a3b784468789b5b4dd77aec6e6",
+  "Job": "c25ed3f979714aa79be433d64dd5c30b",
   "Outputs": {
     "prefabs/player.prefab_c": {
       "Size": 7029,
-      "Time": 639322659915421183,
+      "Time": 639324228473766373,
       "Hash": "8789a7267e99d616"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/ppp/project-quasar/assets/prefabs/player.prefab",
+      "Path": "f:/project-quasar/assets/prefabs/player.prefab",
       "Exists": true,
       "Checksum": 1251837519,
       "Size": 10470,
-      "Time": 639322657756894632
+      "Time": 639324228473766373
     },
     {
-      "Path": "f:/ppp/project-quasar/assets/prefabs/player.prefab_d",
+      "Path": "f:/project-quasar/assets/prefabs/player.prefab_d",
       "Exists": false,
       "Checksum": 0,
       "Size": -1,
@@ -35,5 +35,5 @@
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.04
+  "Seconds": 0.02
 }
