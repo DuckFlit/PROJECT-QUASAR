@@ -1,0 +1,65 @@
+{
+  "Source": "ThirdParty/3dJungle/Dirt/Materials/Dirt.vmat",
+  "Job": "b3640b895ea14333a81d5bfee253d0d8",
+  "Outputs": {
+    "thirdparty/3djungle/dirt/materials/dirt.vmat_c": {
+      "Size": 3542,
+      "Time": 639324168316021765,
+      "Hash": "59130dd41b066ffb"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/materials/dirt.vmat",
+      "Exists": true,
+      "Checksum": 256310273,
+      "Size": 1046,
+      "Time": 639324167422753875
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "SlangMaterialCompiler",
+      "Data": 1216469412,
+      "Name": "2|F:\\launch\\Steam\\steamapps\\common\\sbox\\core\\shaders/standard.shader|f9ac77bf||F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\menu\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\tools\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\MovieMaker\\Assets|F:\\ppp\\PROJECT-QUASAR\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\core",
+      "Fingerprint": 4188829631
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null
+  },
+  "Prerequisites": [
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\thirdparty\\3djungle\\dirt\\textures\\dirt_basecolor_jpg_f83544d7.generated.vtex_c",
+      "Hash": "875941f6fd32407e",
+      "Output": "thirdparty/3djungle/dirt/textures/dirt_basecolor_jpg_f83544d7.generated.vtex_c",
+      "OrderOnly": false
+    },
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\thirdparty\\3djungle\\dirt\\textures\\dirt_normal_jpg_ccce4e2b.generated.vtex_c",
+      "Hash": "485bbdd6d27bb048",
+      "Output": "thirdparty/3djungle/dirt/textures/dirt_normal_jpg_ccce4e2b.generated.vtex_c",
+      "OrderOnly": false
+    },
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\thirdparty\\3djungle\\dirt\\textures\\dirt_ao_jpg_dd9f2d8e.generated.vtex_c",
+      "Hash": "59afac0893f93cde",
+      "Output": "thirdparty/3djungle/dirt/textures/dirt_ao_jpg_dd9f2d8e.generated.vtex_c",
+      "OrderOnly": false
+    },
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_a57ae866.generated.vtex_c",
+      "Hash": "48f4e7f7be70d242",
+      "Output": "materials/default/default_color_tga_a57ae866.generated.vtex_c",
+      "OrderOnly": false
+    }
+  ],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.04
+}

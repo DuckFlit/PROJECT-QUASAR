@@ -1,0 +1,137 @@
+{
+  "Source": "ThirdParty/3dJungle/Dirt/Materials/Dirt.tmat",
+  "Job": "547bd44a7fd84da7b03801f49d33d7f5",
+  "Outputs": {
+    "thirdparty/3djungle/dirt/materials/dirt_tmat_bcr.generated.vtex_c": {
+      "Size": 1305741,
+      "Time": 639324168307096354,
+      "Hash": "92b07c2a2e8aac19"
+    },
+    "thirdparty/3djungle/dirt/materials/dirt_tmat_nho.generated.vtex_c": {
+      "Size": 351980,
+      "Time": 639324168309281438,
+      "Hash": "1fdb82be9b1e4df4"
+    },
+    "thirdparty/3djungle/dirt/materials/dirt.tmat_c": {
+      "Size": 3004,
+      "Time": 639324168309366733,
+      "Hash": "cbcb7ceb88ddc999"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/launch/steam/steamapps/common/sbox/core/materials/default/default_ao.tga",
+      "Exists": true,
+      "Checksum": 922825290,
+      "Size": 812,
+      "Time": 639324090904131131
+    },
+    {
+      "Path": "f:/launch/steam/steamapps/common/sbox/core/materials/default/default_ao.tga.meta",
+      "Exists": true,
+      "Checksum": 413662944,
+      "Size": 54,
+      "Time": 639324096587854444
+    },
+    {
+      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/materials/dirt.tmat",
+      "Exists": true,
+      "Checksum": 203528748,
+      "Size": 636,
+      "Time": 639324167406822839
+    },
+    {
+      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_ao.jpg",
+      "Exists": true,
+      "Checksum": 2647344437,
+      "Size": 145722,
+      "Time": 639324167434253574
+    },
+    {
+      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_ao.jpg.meta",
+      "Exists": true,
+      "Checksum": 3576507370,
+      "Size": 54,
+      "Time": 639324167435514856
+    },
+    {
+      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_basecolor_tmat.jpg",
+      "Exists": true,
+      "Checksum": 290035969,
+      "Size": 670204,
+      "Time": 639324167482314295
+    },
+    {
+      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_basecolor_tmat.jpg.meta",
+      "Exists": true,
+      "Checksum": 2096564812,
+      "Size": 54,
+      "Time": 639324167476701201
+    },
+    {
+      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_normal.jpg",
+      "Exists": true,
+      "Checksum": 3641363267,
+      "Size": 366696,
+      "Time": 639324167485370198
+    },
+    {
+      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_normal.jpg.meta",
+      "Exists": true,
+      "Checksum": 3128537729,
+      "Size": 54,
+      "Time": 639324167486600191
+    },
+    {
+      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_roughness.jpg",
+      "Exists": true,
+      "Checksum": 1330398191,
+      "Size": 70914,
+      "Time": 639324167494312167
+    },
+    {
+      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_roughness.jpg.meta",
+      "Exists": true,
+      "Checksum": 3076432999,
+      "Size": 54,
+      "Time": 639324167496034736
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "CompileTexture",
+      "Data": 0,
+      "Name": "Texture Compiler Version",
+      "Fingerprint": 19
+    },
+    {
+      "Compiler": "CompileTexture",
+      "Data": 0,
+      "Name": "Texture Compiler Version Mip Box",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null,
+    "fast": null,
+    "disableTextureRdo": null,
+    "minmipsize": null,
+    "maxmipsize": null,
+    "thirdparty/3djungle/dirt/textures/dirt_basecolor_tmat.jpg": null,
+    "thirdparty/3djungle/dirt/textures/dirt_roughness.jpg": null,
+    "etc": null,
+    "maxcompiledtextureres": null,
+    "thirdparty/3djungle/dirt/textures/dirt_normal.jpg": null,
+    "materials/default/default_ao.tga": null,
+    "thirdparty/3djungle/dirt/textures/dirt_ao.jpg": null
+  },
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 1.13
+}

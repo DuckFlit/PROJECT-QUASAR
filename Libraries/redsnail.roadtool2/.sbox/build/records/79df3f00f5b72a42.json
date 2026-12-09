@@ -1,0 +1,65 @@
+{
+  "Source": "RoadTool2/Materials/Asphalt.vmat",
+  "Job": "04394b2e4534489f9a3d53f3e4d48276",
+  "Outputs": {
+    "roadtool2/materials/asphalt.vmat_c": {
+      "Size": 3489,
+      "Time": 639324168313653358,
+      "Hash": "a07a81d0162eb6e7"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/materials/asphalt.vmat",
+      "Exists": true,
+      "Checksum": 3027739829,
+      "Size": 1030,
+      "Time": 639324167794175324
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "SlangMaterialCompiler",
+      "Data": 1216469412,
+      "Name": "2|F:\\launch\\Steam\\steamapps\\common\\sbox\\core\\shaders/standard.shader|f9ac77bf||F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\menu\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\tools\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\MovieMaker\\Assets|F:\\ppp\\PROJECT-QUASAR\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\core",
+      "Fingerprint": 4188829631
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null
+  },
+  "Prerequisites": [
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\roadtool2\\textures\\asphalt\\asphalt_basecolor_png_7a5476e3.generated.vtex_c",
+      "Hash": "067011f9bb81013d",
+      "Output": "roadtool2/textures/asphalt/asphalt_basecolor_png_7a5476e3.generated.vtex_c",
+      "OrderOnly": false
+    },
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\roadtool2\\textures\\asphalt\\asphalt_normal_png_f7fce84d.generated.vtex_c",
+      "Hash": "959016067746c044",
+      "Output": "roadtool2/textures/asphalt/asphalt_normal_png_f7fce84d.generated.vtex_c",
+      "OrderOnly": false
+    },
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\roadtool2\\textures\\asphalt\\asphalt_ao_png_fc797da1.generated.vtex_c",
+      "Hash": "071352d49de39793",
+      "Output": "roadtool2/textures/asphalt/asphalt_ao_png_fc797da1.generated.vtex_c",
+      "OrderOnly": false
+    },
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_a57ae866.generated.vtex_c",
+      "Hash": "48f4e7f7be70d242",
+      "Output": "materials/default/default_color_tga_a57ae866.generated.vtex_c",
+      "OrderOnly": false
+    }
+  ],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.05
+}

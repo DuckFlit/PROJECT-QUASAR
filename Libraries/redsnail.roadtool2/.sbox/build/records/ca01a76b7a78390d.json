@@ -1,0 +1,57 @@
+{
+  "Source": "ThirdParty/StratoArt/Streetlight/Models/streetlight.vmdl",
+  "Job": "86e71a9c4a604d7b98f6a1d4ce748689",
+  "Outputs": {
+    "thirdparty/stratoart/streetlight/models/streetlight.vmdl_c": {
+      "Size": 417081,
+      "Time": 639324168339555067,
+      "Hash": "ec90f03773856414"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/stratoart/streetlight/models/streetlight.obj",
+      "Exists": true,
+      "Checksum": 1339740513,
+      "Size": 1499713,
+      "Time": 639324167717154368
+    },
+    {
+      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/stratoart/streetlight/models/streetlight.vmdl",
+      "Exists": true,
+      "Checksum": 1172858305,
+      "Size": 5205,
+      "Time": 639324167706760716
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "CompileModel",
+      "Data": 0,
+      "Name": "ModelDoc Compiler Version",
+      "Fingerprint": 5
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null,
+    "fulltangent": null,
+    "force_up_to_date_materials": null,
+    "skip_mesh_optimization": null
+  },
+  "Prerequisites": [
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\ThirdParty\\StratoArt\\Streetlight\\Materials\\Streetlight.vmat_c",
+      "Hash": "aec698cb4e22c605",
+      "Output": "ThirdParty/StratoArt/Streetlight/Materials/Streetlight.vmat_c",
+      "OrderOnly": true
+    }
+  ],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.43
+}

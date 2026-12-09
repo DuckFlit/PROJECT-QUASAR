@@ -1,0 +1,65 @@
+{
+  "Source": "ThirdParty/RaphaelEscamilla/BlueCityTrashCan/Materials/BlueCityTrashCan.vmat",
+  "Job": "38e4515181514aa2bc93a42f9870c172",
+  "Outputs": {
+    "thirdparty/raphaelescamilla/bluecitytrashcan/materials/bluecitytrashcan.vmat_c": {
+      "Size": 3704,
+      "Time": 639324168316468551,
+      "Hash": "8a86a5e70724baea"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/bluecitytrashcan/materials/bluecitytrashcan.vmat",
+      "Exists": true,
+      "Checksum": 1355025455,
+      "Size": 1268,
+      "Time": 639324167556609225
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "SlangMaterialCompiler",
+      "Data": 1216469412,
+      "Name": "2|F:\\launch\\Steam\\steamapps\\common\\sbox\\core\\shaders/standard.shader|2fdd83ca|F_METALNESS_TEXTURE=1;F_RENDER_BACKFACES=1|F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\menu\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\tools\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\MovieMaker\\Assets|F:\\ppp\\PROJECT-QUASAR\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\core",
+      "Fingerprint": 803046346
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null
+  },
+  "Prerequisites": [
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\thirdparty\\raphaelescamilla\\bluecitytrashcan\\textures\\bluecitytrashcan_basecolor_jpg_0bf89f90.generated.vtex_c",
+      "Hash": "7c1c0aa646f957ee",
+      "Output": "thirdparty/raphaelescamilla/bluecitytrashcan/textures/bluecitytrashcan_basecolor_jpg_0bf89f90.generated.vtex_c",
+      "OrderOnly": false
+    },
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\thirdparty\\raphaelescamilla\\bluecitytrashcan\\textures\\bluecitytrashcan_normal_jpg_0f0cdd32.generated.vtex_c",
+      "Hash": "a0911ceb55590298",
+      "Output": "thirdparty/raphaelescamilla/bluecitytrashcan/textures/bluecitytrashcan_normal_jpg_0f0cdd32.generated.vtex_c",
+      "OrderOnly": false
+    },
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\thirdparty\\raphaelescamilla\\bluecitytrashcan\\textures\\bluecitytrashcan_ao_jpg_2642482d.generated.vtex_c",
+      "Hash": "0efa562bce29e13f",
+      "Output": "thirdparty/raphaelescamilla/bluecitytrashcan/textures/bluecitytrashcan_ao_jpg_2642482d.generated.vtex_c",
+      "OrderOnly": false
+    },
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_a57ae866.generated.vtex_c",
+      "Hash": "48f4e7f7be70d242",
+      "Output": "materials/default/default_color_tga_a57ae866.generated.vtex_c",
+      "OrderOnly": false
+    }
+  ],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.04
+}

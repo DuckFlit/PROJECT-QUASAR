@@ -1,0 +1,65 @@
+{
+  "Source": "ThirdParty/RaphaelEscamilla/Mailbox/Materials/Mailbox.vmat",
+  "Job": "a960ee3550d1465daa0305b1be09c77f",
+  "Outputs": {
+    "thirdparty/raphaelescamilla/mailbox/materials/mailbox.vmat_c": {
+      "Size": 3566,
+      "Time": 639324168318836112,
+      "Hash": "cf633e90722d902e"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/mailbox/materials/mailbox.vmat",
+      "Exists": true,
+      "Checksum": 2828440201,
+      "Size": 1129,
+      "Time": 639324167614422111
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "SlangMaterialCompiler",
+      "Data": 1216469412,
+      "Name": "2|F:\\launch\\Steam\\steamapps\\common\\sbox\\core\\shaders/standard.shader|5a27c410|F_METALNESS_TEXTURE=1|F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\menu\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\tools\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\MovieMaker\\Assets|F:\\ppp\\PROJECT-QUASAR\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\core",
+      "Fingerprint": 1512555536
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null
+  },
+  "Prerequisites": [
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\thirdparty\\raphaelescamilla\\mailbox\\textures\\mailbox_basecolor_jpg_8e5c8c48.generated.vtex_c",
+      "Hash": "c61008cf53f95645",
+      "Output": "thirdparty/raphaelescamilla/mailbox/textures/mailbox_basecolor_jpg_8e5c8c48.generated.vtex_c",
+      "OrderOnly": false
+    },
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\thirdparty\\raphaelescamilla\\mailbox\\textures\\mailbox_normal_jpg_c0056dbf.generated.vtex_c",
+      "Hash": "e7397b111c9d3509",
+      "Output": "thirdparty/raphaelescamilla/mailbox/textures/mailbox_normal_jpg_c0056dbf.generated.vtex_c",
+      "OrderOnly": false
+    },
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\thirdparty\\raphaelescamilla\\mailbox\\textures\\mailbox_ao_jpg_e1c2c62b.generated.vtex_c",
+      "Hash": "2c30fde3e87ddf25",
+      "Output": "thirdparty/raphaelescamilla/mailbox/textures/mailbox_ao_jpg_e1c2c62b.generated.vtex_c",
+      "OrderOnly": false
+    },
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_a57ae866.generated.vtex_c",
+      "Hash": "48f4e7f7be70d242",
+      "Output": "materials/default/default_color_tga_a57ae866.generated.vtex_c",
+      "OrderOnly": false
+    }
+  ],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.04
+}

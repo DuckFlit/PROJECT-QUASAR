@@ -1,0 +1,25 @@
+{
+  "Source": "RoadTool2/Resources/Profiles/highway.road",
+  "Job": "0694ed1db98f4cfaa05a3ed8c310f9e0",
+  "Outputs": {
+    "roadtool2/resources/profiles/highway.road_c": {
+      "Size": 1718,
+      "Time": 639324167802301413,
+      "Hash": "63c0eaac44c7e862"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/highway.road",
+      "Exists": true,
+      "Checksum": 1739133608,
+      "Size": 1566,
+      "Time": 639324167802377436
+    }
+  ],
+  "Special": [],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0
+}

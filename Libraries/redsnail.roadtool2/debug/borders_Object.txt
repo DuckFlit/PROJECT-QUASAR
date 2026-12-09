@@ -1,0 +1,2 @@
+ROADTOOL2 BORDER DEBUG generator=76 revision=0 time=15:41:32
+NETWORK name="Object" surfaceOffset=1 spacing=80 chunkLength=3000 defaultProfile=(none)

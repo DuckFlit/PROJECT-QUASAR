@@ -1,0 +1,25 @@
+{
+  "Source": "RoadTool2/Resources/Profiles/dirt_road.road",
+  "Job": "5ef99dcbb76544748ef137c18e29c4f3",
+  "Outputs": {
+    "roadtool2/resources/profiles/dirt_road.road_c": {
+      "Size": 2082,
+      "Time": 639324167926199547,
+      "Hash": "93cac33affec13dd"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/dirt_road.road",
+      "Exists": true,
+      "Checksum": 2901142739,
+      "Size": 2108,
+      "Time": 639324167926510855
+    }
+  ],
+  "Special": [],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0
+}

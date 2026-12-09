@@ -1,0 +1,72 @@
+{
+  "Rows": [
+    {
+      "Prefab": {
+        "_type": "gameobject",
+        "prefab": "thirdparty/stratoart/streetlight/prefabs/streetlight.prefab"
+      },
+      "Side": "Both",
+      "Spacing": 1200,
+      "Phase": 0.5,
+      "Anchor": "RoadEdge",
+      "Offset": "30",
+      "HeightOffset": 0,
+      "Yaw": "180",
+      "Pitch": "0",
+      "Roll": "0",
+      "FollowRoad": false,
+      "Chance": 1,
+      "RandomYaw": false,
+      "Scatter": 0,
+      "MinScale": 1,
+      "MaxScale": 1
+    }
+  ],
+  "JunctionRows": [
+    {
+      "Prefab": {
+        "_type": "gameobject",
+        "prefab": "thirdparty/raphaelescamilla/mailbox/prefabs/mailbox.prefab"
+      },
+      "Side": "Right",
+      "Distance": 150,
+      "Anchor": "BorderEdge",
+      "Offset": -120,
+      "HeightOffset": 0,
+      "Yaw": 0,
+      "FollowRoad": false,
+      "Chance": 0.5
+    },
+    {
+      "Prefab": {
+        "_type": "gameobject",
+        "prefab": "thirdparty/raphaelescamilla/bluecitytrashcan/prefabs/bluecitytrashcan.prefab"
+      },
+      "Side": "Right",
+      "Distance": 190,
+      "Anchor": "BorderEdge",
+      "Offset": -120,
+      "HeightOffset": 0,
+      "Yaw": 0,
+      "FollowRoad": false,
+      "Chance": 1
+    },
+    {
+      "Prefab": {
+        "_type": "gameobject",
+        "prefab": "thirdparty/roh3d/firehydrant/prefabs/firehydrant.prefab"
+      },
+      "Side": "Right",
+      "Distance": 300,
+      "Anchor": "BorderEdge",
+      "Offset": -120,
+      "HeightOffset": 0,
+      "Yaw": 0,
+      "FollowRoad": false,
+      "Chance": 0.9
+    }
+  ],
+  "Seed": 0,
+  "__references": [],
+  "__version": 0
+}

@@ -1,0 +1,25 @@
+{
+  "Source": "RoadTool2/Resources/Profiles/nocrossings.road",
+  "Job": "a44eb448030e46a9962529f379248963",
+  "Outputs": {
+    "roadtool2/resources/profiles/nocrossings.road_c": {
+      "Size": 1735,
+      "Time": 639324167802472708,
+      "Hash": "94650880b4ae105a"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/nocrossings.road",
+      "Exists": true,
+      "Checksum": 708650243,
+      "Size": 1567,
+      "Time": 639324167803958849
+    }
+  ],
+  "Special": [],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0
+}

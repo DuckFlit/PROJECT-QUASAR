@@ -1,0 +1,25 @@
+{
+  "Source": "RoadTool2/Resources/Bridges/concrete_wall.bridg",
+  "Job": "e077f76cbddc45c68f5a4ad61195bbe2",
+  "Outputs": {
+    "roadtool2/resources/bridges/concrete_wall.bridg_c": {
+      "Size": 849,
+      "Time": 639324167205381852,
+      "Hash": "cede5ce79d7d0d65"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/bridges/concrete_wall.bridg",
+      "Exists": true,
+      "Checksum": 656399781,
+      "Size": 654,
+      "Time": 639324167218004430
+    }
+  ],
+  "Special": [],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0
+}

@@ -1,0 +1,57 @@
+{
+  "Source": "ThirdParty/RaphaelEscamilla/BlueCityTrashCan/Models/bluecitytrashcan.vmdl",
+  "Job": "d556183479f840adbc1a49b34b5a95f3",
+  "Outputs": {
+    "thirdparty/raphaelescamilla/bluecitytrashcan/models/bluecitytrashcan.vmdl_c": {
+      "Size": 184513,
+      "Time": 639324168318213554,
+      "Hash": "3a7d7a327d5155f9"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/bluecitytrashcan/models/bluecitytrashcan.obj",
+      "Exists": true,
+      "Checksum": 3796972669,
+      "Size": 516813,
+      "Time": 639324167567393884
+    },
+    {
+      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/bluecitytrashcan/models/bluecitytrashcan.vmdl",
+      "Exists": true,
+      "Checksum": 1050495794,
+      "Size": 4253,
+      "Time": 639324167570839938
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "CompileModel",
+      "Data": 0,
+      "Name": "ModelDoc Compiler Version",
+      "Fingerprint": 5
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null,
+    "fulltangent": null,
+    "force_up_to_date_materials": null,
+    "skip_mesh_optimization": null
+  },
+  "Prerequisites": [
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\ThirdParty\\RaphaelEscamilla\\BlueCityTrashCan\\Materials\\BlueCityTrashCan.vmat_c",
+      "Hash": "8a86a5e70724baea",
+      "Output": "ThirdParty/RaphaelEscamilla/BlueCityTrashCan/Materials/BlueCityTrashCan.vmat_c",
+      "OrderOnly": true
+    }
+  ],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.17
+}

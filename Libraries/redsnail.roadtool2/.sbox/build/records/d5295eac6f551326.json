@@ -1,0 +1,25 @@
+{
+  "Source": "RoadTool2/Resources/Parking/parking.park",
+  "Job": "66b832254e334d778a23509f98b86291",
+  "Outputs": {
+    "roadtool2/resources/parking/parking.park_c": {
+      "Size": 578,
+      "Time": 639324167207338623,
+      "Hash": "2568815d1fd30d20"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/parking/parking.park",
+      "Exists": true,
+      "Checksum": 4233961353,
+      "Size": 339,
+      "Time": 639324167207117437
+    }
+  ],
+  "Special": [],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0
+}

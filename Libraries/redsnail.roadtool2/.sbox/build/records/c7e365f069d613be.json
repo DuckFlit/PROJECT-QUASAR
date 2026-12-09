@@ -1,0 +1,25 @@
+{
+  "Source": "RoadTool2/Resources/Bridges/railing.bridg",
+  "Job": "76e01c559777401ca61e71ad6d379364",
+  "Outputs": {
+    "roadtool2/resources/bridges/railing.bridg_c": {
+      "Size": 850,
+      "Time": 639324167207097409,
+      "Hash": "ace1512dc9b75b88"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/bridges/railing.bridg",
+      "Exists": true,
+      "Checksum": 462142231,
+      "Size": 682,
+      "Time": 639324167207087440
+    }
+  ],
+  "Special": [],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0
+}

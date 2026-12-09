@@ -1,0 +1,69 @@
+{
+  "RoadMaterial": {
+    "Id": "d455ca89-b392-4406-b495-cb82f47ba3fa",
+    "Path": "roadtool2/materials/asphalt.vmat"
+  },
+  "RoadTextureRepeat": 500,
+  "RoadTextureAcross": "FitWidth",
+  "Simplify": true,
+  "SimplifyAngle": 1,
+  "SimplifyDeviation": 2,
+  "RoundedEnds": true,
+  "Border": "Sidewalk",
+  "BorderMaterial": {
+    "Id": "3ad71a9b-5dad-4540-9ba5-fb04f0c4e6e8",
+    "Path": "roadtool2/materials/sidewalk.vmat"
+  },
+  "BorderTextureRepeat": 200,
+  "BorderTextureWidth": 200,
+  "BorderTextureFacing": "West",
+  "BorderWidth": 150,
+  "CurbHeight": 5,
+  "CurbBevel": 0,
+  "Drop": 8,
+  "VergeWidth": 200,
+  "VergeDepth": 60,
+  "SlopeSegments": 3,
+  "Chaos": 30,
+  "ChaosScale": 0.02,
+  "TransitionLength": 300,
+  "BlendMaterial": {
+    "Id": "9c205da6-128b-4b59-abad-e61ff7e0b2b9",
+    "Path": "thirdparty/3djungle/dirt/materials/dirtsidewalkblend.vmat"
+  },
+  "LaneLine": {
+    "Enabled": true,
+    "Material": null,
+    "Width": 14,
+    "DashLength": 200,
+    "GapLength": 300,
+    "DoubleSpacing": 0
+  },
+  "CentreLine": {
+    "Enabled": true,
+    "Material": null,
+    "Width": 14,
+    "DashLength": 0,
+    "GapLength": 0,
+    "DoubleSpacing": 0
+  },
+  "EdgeLine": {
+    "Enabled": false,
+    "Material": null,
+    "Width": 10,
+    "DashLength": 0,
+    "GapLength": 0,
+    "DoubleSpacing": 0
+  },
+  "EdgeLineMargin": 10,
+  "Crossings": true,
+  "CrossingStyle": "Stripes",
+  "CrossingMaterial": null,
+  "CrossingDepth": 120,
+  "CrossingStripeWidth": 50,
+  "CrossingStripeGap": 5,
+  "CrossingInset": 0,
+  "CrossingClearance": 100,
+  "__references": [],
+  "__version": 0
+}

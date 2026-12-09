@@ -1,0 +1,25 @@
+{
+  "Source": "RoadTool2/Resources/Profiles/country_road.road",
+  "Job": "1fb5491f865a48bf9f6ab75ec1b08b3a",
+  "Outputs": {
+    "roadtool2/resources/profiles/country_road.road_c": {
+      "Size": 1656,
+      "Time": 639324167801377517,
+      "Hash": "65a4a7c7e3d2ccf3"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/country_road.road",
+      "Exists": true,
+      "Checksum": 3606881084,
+      "Size": 1536,
+      "Time": 639324167802462705
+    }
+  ],
+  "Special": [],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0
+}

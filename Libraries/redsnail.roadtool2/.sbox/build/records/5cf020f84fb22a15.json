@@ -1,0 +1,25 @@
+{
+  "Source": "ThirdParty/StratoArt/Streetlight/Prefabs/streetlight.prefab",
+  "Job": "64a48fb922ba4f488be4691fdbc05e26",
+  "Outputs": {
+    "thirdparty/stratoart/streetlight/prefabs/streetlight.prefab_c": {
+      "Size": 2045,
+      "Time": 639324167723429109,
+      "Hash": "626c6ed8ec4064b5"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/thirdparty/stratoart/streetlight/prefabs/streetlight.prefab",
+      "Exists": true,
+      "Checksum": 4091695585,
+      "Size": 2391,
+      "Time": 639324167722447073
+    }
+  ],
+  "Special": [],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0
+}

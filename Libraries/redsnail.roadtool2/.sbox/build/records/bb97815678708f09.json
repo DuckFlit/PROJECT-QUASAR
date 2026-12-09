@@ -1,0 +1,65 @@
+{
+  "Source": "RoadTool2/Materials/CrossingStrip.vmat",
+  "Job": "62a7c76db34646de8585af37e485d78f",
+  "Outputs": {
+    "roadtool2/materials/crossingstrip.vmat_c": {
+      "Size": 3658,
+      "Time": 639324168313062155,
+      "Hash": "f0e3d38adb7bd2c7"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/materials/crossingstrip.vmat",
+      "Exists": true,
+      "Checksum": 3093510206,
+      "Size": 1298,
+      "Time": 639324167215034908
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "SlangMaterialCompiler",
+      "Data": 1216469412,
+      "Name": "2|F:\\launch\\Steam\\steamapps\\common\\sbox\\core\\shaders/standard.shader|40831f60|F_ALPHA_TEST=1;F_DO_NOT_CAST_SHADOWS=1|F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\menu\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\tools\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\MovieMaker\\Assets|F:\\ppp\\PROJECT-QUASAR\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\core",
+      "Fingerprint": 1082335072
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null
+  },
+  "Prerequisites": [
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\roadtool2\\textures\\crossing\\crossingstrip_basecolor_jpg_fe77c302.generated.vtex_c",
+      "Hash": "a681cbaf63219a91",
+      "Output": "roadtool2/textures/crossing/crossingstrip_basecolor_jpg_fe77c302.generated.vtex_c",
+      "OrderOnly": false
+    },
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\roadtool2\\textures\\crossing\\crossingstrip_normal_jpg_1a7b70f1.generated.vtex_c",
+      "Hash": "cf65ca65bfcdf0e6",
+      "Output": "roadtool2/textures/crossing/crossingstrip_normal_jpg_1a7b70f1.generated.vtex_c",
+      "OrderOnly": false
+    },
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_ao_tga_5621c7bf.generated.vtex_c",
+      "Hash": "3aa5daff9b876f12",
+      "Output": "materials/default/default_ao_tga_5621c7bf.generated.vtex_c",
+      "OrderOnly": false
+    },
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_a57ae866.generated.vtex_c",
+      "Hash": "48f4e7f7be70d242",
+      "Output": "materials/default/default_color_tga_a57ae866.generated.vtex_c",
+      "OrderOnly": false
+    }
+  ],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.05
+}

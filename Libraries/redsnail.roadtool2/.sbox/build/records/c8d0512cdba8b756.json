@@ -1,0 +1,25 @@
+{
+  "Source": "ThirdParty/RaphaelEscamilla/Mailbox/Prefabs/mailbox.prefab",
+  "Job": "64f0dace60e743a2b2d61caa9c445329",
+  "Outputs": {
+    "thirdparty/raphaelescamilla/mailbox/prefabs/mailbox.prefab_c": {
+      "Size": 2460,
+      "Time": 639324167622635391,
+      "Hash": "f166b7a14253b9ce"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/thirdparty/raphaelescamilla/mailbox/prefabs/mailbox.prefab",
+      "Exists": true,
+      "Checksum": 3023525718,
+      "Size": 3031,
+      "Time": 639324167622132438
+    }
+  ],
+  "Special": [],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0
+}

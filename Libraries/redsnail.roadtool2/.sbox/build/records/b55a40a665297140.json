@@ -1,0 +1,57 @@
+{
+  "Source": "ThirdParty/RaphaelEscamilla/Mailbox/Models/mailbox.vmdl",
+  "Job": "e6829ebec3c747289e510e61e66b873c",
+  "Outputs": {
+    "thirdparty/raphaelescamilla/mailbox/models/mailbox.vmdl_c": {
+      "Size": 92472,
+      "Time": 639324168319997356,
+      "Hash": "c032be04c611c7ea"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/mailbox/models/mailbox.obj",
+      "Exists": true,
+      "Checksum": 10867199,
+      "Size": 240794,
+      "Time": 639324167621059883
+    },
+    {
+      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/mailbox/models/mailbox.vmdl",
+      "Exists": true,
+      "Checksum": 4287173072,
+      "Size": 3879,
+      "Time": 639324167614432108
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "CompileModel",
+      "Data": 0,
+      "Name": "ModelDoc Compiler Version",
+      "Fingerprint": 5
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null,
+    "fulltangent": null,
+    "force_up_to_date_materials": null,
+    "skip_mesh_optimization": null
+  },
+  "Prerequisites": [
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\ThirdParty\\RaphaelEscamilla\\Mailbox\\Materials\\Mailbox.vmat_c",
+      "Hash": "cf633e90722d902e",
+      "Output": "ThirdParty/RaphaelEscamilla/Mailbox/Materials/Mailbox.vmat_c",
+      "OrderOnly": true
+    }
+  ],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.11
+}

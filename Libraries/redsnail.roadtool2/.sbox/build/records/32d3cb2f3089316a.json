@@ -1,0 +1,57 @@
+{
+  "Source": "ThirdParty/ROH3D/FireHydrant/Models/firehydrant.vmdl",
+  "Job": "96a85558ee5b4967adb013d176351fce",
+  "Outputs": {
+    "thirdparty/roh3d/firehydrant/models/firehydrant.vmdl_c": {
+      "Size": 383524,
+      "Time": 639324168323645033,
+      "Hash": "66d3479ce44eb073"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/roh3d/firehydrant/models/firehydrant.obj",
+      "Exists": true,
+      "Checksum": 2441967358,
+      "Size": 1109481,
+      "Time": 639324167655253426
+    },
+    {
+      "Path": "f:/ppp/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/roh3d/firehydrant/models/firehydrant.vmdl",
+      "Exists": true,
+      "Checksum": 3456390526,
+      "Size": 4708,
+      "Time": 639324167649420322
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "ResourceCompiler",
+      "Data": 0,
+      "Name": "Compiled reads recorded",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "CompileModel",
+      "Data": 0,
+      "Name": "ModelDoc Compiler Version",
+      "Fingerprint": 5
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null,
+    "fulltangent": null,
+    "force_up_to_date_materials": null,
+    "skip_mesh_optimization": null
+  },
+  "Prerequisites": [
+    {
+      "File": "F:\\ppp\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\ThirdParty\\ROH3D\\FireHydrant\\Materials\\FireHydrant.vmat_c",
+      "Hash": "635ea42a30a47aac",
+      "Output": "ThirdParty/ROH3D/FireHydrant/Materials/FireHydrant.vmat_c",
+      "OrderOnly": true
+    }
+  ],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.31
+}

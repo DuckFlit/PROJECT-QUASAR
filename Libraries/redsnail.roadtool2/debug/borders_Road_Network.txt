@@ -1,0 +1,9 @@
+ROADTOOL2 BORDER DEBUG generator=76 revision=0 time=15:55:46
+NETWORK name="Road Network" surfaceOffset=1 spacing=80 chunkLength=3000 defaultProfile=(none)
+NODE id=1 position=(-427.2 978.423 -0) cornerRadius=150 tangents=Full degree=1
+NODE id=2 position=(6618.489 225.375 29.491) cornerRadius=150 tangents=Full degree=2
+NODE id=4 position=(55160.89 -19639.2 29.491) cornerRadius=150 tangents=Full degree=1
+SEGMENT id=3 start=1 end=2 startTangent=(2348.563 -251.016 9.83) endTangent=(-2214.542 821.374 -1.175) width=500 profile=asphalt
+CURVE segment=3 p0=(-427.2 978.423 -0) p1=(1921.363 727.407 9.83) p2=(4403.946 1046.749 28.316) p3=(6618.489 225.375 29.491) length=7114.701
+SEGMENT id=5 start=2 end=4 startTangent=(16392.04 -6079.806 8.697) endTangent=(-16180.8 6621.525 0) width=500 profile=asphalt
+CURVE segment=5 p0=(6618.489 225.375 29.491) p1=(23010.52 -5854.431 38.188) p2=(38980.09 -13017.68 29.491) p3=(55160.89 -19639.2 29.491) length=52453.55

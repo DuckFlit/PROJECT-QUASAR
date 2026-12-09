@@ -1,0 +1,25 @@
+{
+  "Source": "RoadTool2/Resources/Profiles/entrance.road",
+  "Job": "515820e042d84785b8eb193318bddb8e",
+  "Outputs": {
+    "roadtool2/resources/profiles/entrance.road_c": {
+      "Size": 1420,
+      "Time": 639324167208167676,
+      "Hash": "f64324c1e90fa0e3"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/entrance.road",
+      "Exists": true,
+      "Checksum": 924693384,
+      "Size": 1352,
+      "Time": 639324167207901111
+    }
+  ],
+  "Special": [],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0
+}

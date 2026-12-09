@@ -1,0 +1,123 @@
+@using Sandbox
+@using Sandbox.UI
+@using System
+@inherits PanelComponent
+
+<root>
+	@if ( Controller.IsValid() )
+	{
+		<div class="black-backdrop" style="opacity: @Controller.BlackScreenAlpha;"></div>
+
+		@if ( ShowLetterbox )
+		{
+			<div class="letterbox-top"></div>
+			<div class="letterbox-bottom"></div>
+		}
+
+		<div class="slides-layer">
+			@foreach ( var slide in Controller.Slides )
+			{
+				if ( slide is null )
+					continue;
+
+				float alpha = slide.GetAlpha( Controller.CurrentTime );
+				if ( alpha <= 0.005f )
+					continue;
+
+				float progress = slide.GetProgress( Controller.CurrentTime );
+				float scale = 1.0f + progress * 0.03f;
+
+				@if ( slide.Type == IntroSlideType.Disclaimer )
+				{
+					<div class="slide slide-disclaimer" style="opacity: @alpha;">
+						<div class="disclaimer-badge">WARNING</div>
+						<div class="disclaimer-title">@slide.MainText</div>
+						<div class="disclaimer-divider"></div>
+						<div class="disclaimer-body">@slide.SubText</div>
+					</div>
+				}
+				else if ( slide.Type == IntroSlideType.DualLogo )
+				{
+					<div class="slide slide-dual-logo" style="opacity: @alpha; transform: scale(@scale);">
+						<div class="logos-row">
+							@if ( !string.IsNullOrWhiteSpace( slide.LogoPath1 ) )
+							{
+								<img class="logo-img" src="@slide.LogoPath1" />
+							}
+							@if ( !string.IsNullOrWhiteSpace( slide.LogoPath1 ) && !string.IsNullOrWhiteSpace( slide.LogoPath2 ) )
+							{
+								<div class="logo-sep"></div>
+							}
+							@if ( !string.IsNullOrWhiteSpace( slide.LogoPath2 ) )
+							{
+								<img class="logo-img" src="@slide.LogoPath2" />
+							}
+						</div>
+						@if ( !string.IsNullOrWhiteSpace( slide.SubText ) )
+						{
+							<div class="logo-sub">@slide.SubText</div>
+						}
+					</div>
+				}
+				else if ( slide.Type == IntroSlideType.Credit )
+				{
+					<div class="slide slide-credit" style="opacity: @alpha; transform: scale(@scale);">
+						<div class="credit-block">
+							@if ( !string.IsNullOrWhiteSpace( slide.SubText ) )
+							{
+								<div class="credit-role">@slide.SubText</div>
+							}
+							<div class="credit-name">@slide.MainText</div>
+						</div>
+
+						@if ( !string.IsNullOrWhiteSpace( slide.SecondMainText ) )
+						{
+							<div class="credit-line"></div>
+							<div class="credit-block">
+								@if ( !string.IsNullOrWhiteSpace( slide.SecondSubText ) )
+								{
+									<div class="credit-role">@slide.SecondSubText</div>
+								}
+								<div class="credit-name">@slide.SecondMainText</div>
+							</div>
+						}
+					</div>
+				}
+				else if ( slide.Type == IntroSlideType.Quote )
+				{
+					float quoteScale = 1.0f + progress * 0.045f;
+					<div class="slide slide-quote" style="opacity: @alpha; transform: scale(@quoteScale);">
+						<div class="quote-text">@slide.MainText</div>
+						@if ( !string.IsNullOrWhiteSpace( slide.SubText ) )
+						{
+							<div class="quote-author">— @slide.SubText</div>
+						}
+					</div>
+				}
+			}
+		</div>
+
+		@if ( Controller.ShowSkipHint )
+		{
+			<div class="skip-hint">
+				<span class="skip-key">ПРОБЕЛ</span>
+				<span class="skip-label">ПРОПУСТИТЬ</span>
+			</div>
+		}
+	}
+</root>
+
+@code {
+	[Property] public IntroSequenceController Controller { get; set; }
+	[Property] public bool ShowLetterbox { get; set; } = true;
+
+	protected override int BuildHash()
+	{
+		return HashCode.Combine(
+			Controller?.CurrentTime,
+			Controller?.BlackScreenAlpha,
+			Controller?.ShowSkipHint,
+			ShowLetterbox
+		);
+	}
+}

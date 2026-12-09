@@ -1,0 +1,25 @@
+{
+  "Source": "RoadTool2/Resources/Profiles/city_street.road",
+  "Job": "2b63aa3c745c4040a14a5cb1a01ebf87",
+  "Outputs": {
+    "roadtool2/resources/profiles/city_street.road_c": {
+      "Size": 1814,
+      "Time": 639324167803012621,
+      "Hash": "dfd26575ba843628"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/city_street.road",
+      "Exists": true,
+      "Checksum": 607344310,
+      "Size": 1648,
+      "Time": 639324167801754331
+    }
+  ],
+  "Special": [],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0
+}

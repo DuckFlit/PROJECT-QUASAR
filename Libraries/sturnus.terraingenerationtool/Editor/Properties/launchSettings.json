@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "Editor": {
+      "commandName": "Executable",
+      "executablePath": "../../../../../../launch/Steam/steamapps/common/sbox/sbox-dev.exe",
+      "commandLineArgs": "-project \u0022F:\\ppp\\PROJECT-QUASAR\\Libraries\\sturnus.terraingenerationtool\\terraingenerationtool.sbproj\u0022"
+    }
+  }
+}

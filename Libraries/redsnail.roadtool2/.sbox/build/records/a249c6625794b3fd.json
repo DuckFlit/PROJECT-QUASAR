@@ -1,0 +1,25 @@
+{
+  "Source": "RoadTool2/Resources/Bridges/highway.bridg",
+  "Job": "f0d180c1b1cd44a1bb4d3304399975f3",
+  "Outputs": {
+    "roadtool2/resources/bridges/highway.bridg_c": {
+      "Size": 848,
+      "Time": 639324167208329049,
+      "Hash": "23ba875593e6b533"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/bridges/highway.bridg",
+      "Exists": true,
+      "Checksum": 3535535468,
+      "Size": 680,
+      "Time": 639324167207097409
+    }
+  ],
+  "Special": [],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0
+}

@@ -1,0 +1,25 @@
+{
+  "Source": "RoadTool2/Resources/Props/streetlights.props",
+  "Job": "58773d84f5d54c7ca93db54d4aeafd32",
+  "Outputs": {
+    "roadtool2/resources/props/streetlights.props_c": {
+      "Size": 1753,
+      "Time": 639324167754017473,
+      "Hash": "3a49b9dbb8c577e7"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "F:/ppp/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/props/streetlights.props",
+      "Exists": true,
+      "Checksum": 1539155791,
+      "Size": 1670,
+      "Time": 639324167754628509
+    }
+  ],
+  "Special": [],
+  "Arguments": {},
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0
+}
