@@ -15,8 +15,8 @@
     "DeleteAt": 0
   },
   "SceneView.Viewport0.Settings": {
-    "Value": "{\u0022CameraPosition\u0022:\u0022373.811554,-99.4386597,1300.93542\u0022,\u0022CameraRotation\u0022:\u00220.0140987542,0.167897969,-0.0824813545,0.982246518\u0022,\u0022View\u0022:0,\u0022RenderMode\u0022:0,\u0022WireframeMode\u0022:false,\u0022Shading\u0022:0,\u0022EnablePostProcessing\u0022:true,\u0022EnablePrefabLighting\u0022:true,\u0022ShowSkyIn2D\u0022:true,\u0022ShowGrid\u0022:true,\u0022GridOpacity\u0022:0.2,\u0022GridAxis\u0022:0,\u0022CameraOrthoHeight\u0022:1000}",
-    "Timeout": 1799409411,
+    "Value": "{\u0022CameraPosition\u0022:\u002280.6226425,-92.4461136,1343.77625\u0022,\u0022CameraRotation\u0022:\u00220.0140987542,0.167897969,-0.0824813545,0.982246518\u0022,\u0022View\u0022:0,\u0022RenderMode\u0022:0,\u0022WireframeMode\u0022:false,\u0022Shading\u0022:0,\u0022EnablePostProcessing\u0022:true,\u0022EnablePrefabLighting\u0022:true,\u0022ShowSkyIn2D\u0022:true,\u0022ShowGrid\u0022:true,\u0022GridOpacity\u0022:0.2,\u0022GridAxis\u0022:0,\u0022CameraOrthoHeight\u0022:1000}",
+    "Timeout": 1799409470,
     "DeleteAt": 0
   },
   "ProjectSettings.LastCategory": {
@@ -40,8 +40,8 @@
     "DeleteAt": 0
   },
   "scenes/menu.scene.Viewport0": {
-    "Value": "{\u0022CameraPosition\u0022:\u0022373.811554,-99.4386597,1300.93542\u0022,\u0022CameraRotation\u0022:\u00220.0140987542,0.167897969,-0.0824813545,0.982246518\u0022,\u0022CameraOrthoHeight\u0022:1000,\u0022CameraOrtho\u0022:false}",
-    "Timeout": 1799409411,
+    "Value": "{\u0022CameraPosition\u0022:\u002280.6226425,-92.4461136,1343.77625\u0022,\u0022CameraRotation\u0022:\u00220.0140987542,0.167897969,-0.0824813545,0.982246518\u0022,\u0022CameraOrthoHeight\u0022:1000,\u0022CameraOrtho\u0022:false}",
+    "Timeout": 1799409470,
     "DeleteAt": 0
   },
   "LocalAssetBrowser.Material.History": {
