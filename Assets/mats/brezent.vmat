@@ -1,0 +1,40 @@
+// THIS FILE IS AUTO-GENERATED
+
+Layer0
+{
+	shader "shaders/tarp_wind.shader"
+
+	//---- Collision ----
+	g_bFlipOutward "0"
+	g_flMaxDisplacement "28.515"
+	g_flOutwardBias "0.900"
+
+	//---- Debug ----
+	g_bShowHemMask "0"
+
+	//---- Hem ----
+	g_flHangHeight "40.564"
+	g_flHemFalloff "1.600"
+	g_flHemFlutter "10.000"
+	g_flHemFrequency "0.060"
+
+	//---- Material ----
+	g_flAmbientBoost "0.140"
+	g_flFoldShading "0.350"
+	g_flRoughnessValue "0.850"
+	g_vColorTint "[1.000000 1.000000 1.000000 1.000000]"
+	TextureColor "textures/brezent.jpg"
+	TextureTranslucency "materials/default/default_trans.tga"
+
+	//---- Rendering ----
+	g_bRenderBackfaces "1"
+
+	//---- Wind ----
+	g_flSagAmount "8.168"
+	g_flSpanWidth "100.000"
+	g_flWaveFrequency "0.030"
+	g_flWindSpeed "1.500"
+	g_flWindStrength "8.251"
+	g_vTarpCenter "[524.842 -116.349 1321.808]"
+	g_vWindDir "[-1.000 0.000 0.200]"
+}
