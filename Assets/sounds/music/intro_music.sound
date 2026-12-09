@@ -50,8 +50,8 @@
     }
   ],
   "DefaultMixer": {
-    "Name": "game",
-    "Id": "8e099cf0-d255-4ded-b308-661e6f0fc16b"
+    "Name": "ui",
+    "Id": "5f6800cf-58d1-451c-8d7b-31573c4996be"
   },
   "__references": [],
   "__version": 2

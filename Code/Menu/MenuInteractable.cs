@@ -7,6 +7,7 @@ public enum MenuActionType
 	TogglePanel,
 	FocusCamera,
 	OpenUrl,
+	OpenSettings,
 	QuitGame,
 	CustomOnly
 }
@@ -134,6 +135,10 @@ public sealed class MenuInteractable : Component
 			case MenuActionType.OpenUrl:
 				if ( !string.IsNullOrWhiteSpace( Url ) )
 					Game.Overlay.OpenUrl( Url );
+				break;
+
+			case MenuActionType.OpenSettings:
+				Game.Overlay.ShowSettingsModal();
 				break;
 
 			case MenuActionType.QuitGame:

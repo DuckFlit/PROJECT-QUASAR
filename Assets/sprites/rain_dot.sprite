@@ -13,8 +13,9 @@
             "$compiler": "texture",
             "$source": "imagefile",
             "data": {
-              "FilePath": "models/sbox/street/dirt_pile/dirt_pile_01_height.tga",
+              "FilePath": "textures/dot_dev.png",
               "MaxSize": 4096,
+              "Lossless": true,
               "ConvertHeightToNormals": false,
               "NormalScale": 1,
               "Rotate": 0,
@@ -42,9 +43,10 @@
               "Hue": 0,
               "Colorize": false,
               "TargetColor": "1,1,1,1",
-              "CacheToDisk": true
+              "CacheToDisk": true,
+              "FormatOverride": "RGBA8888"
             },
-            "compiled": "textures/generated/imagefile/d9da3c0ce6d5a661.vtex"
+            "compiled": null
           },
           "BroadcastMessages": []
         }

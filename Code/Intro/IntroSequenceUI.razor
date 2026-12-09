@@ -1,12 +1,14 @@
 @using Sandbox
 @using Sandbox.UI
 @using System
+@using System.Globalization
 @inherits PanelComponent
 
 <root>
 	@if ( Controller.IsValid() )
 	{
-		<div class="black-backdrop" style="opacity: @Controller.BlackScreenAlpha;"></div>
+		<div class="cinematic-vignette"></div>
+		<div class="black-backdrop" style="opacity: @Fmt( Controller.BlackScreenAlpha );"></div>
 
 		@if ( ShowLetterbox )
 		{
@@ -21,24 +23,28 @@
 					continue;
 
 				float alpha = slide.GetAlpha( Controller.CurrentTime );
-				if ( alpha <= 0.005f )
+				if ( alpha <= 0.004f )
 					continue;
 
 				float progress = slide.GetProgress( Controller.CurrentTime );
-				float scale = 1.0f + progress * 0.03f;
+				float fadeIn = slide.GetFadeIn( Controller.CurrentTime );
+				float yOffset = slide.GetVerticalOffset( Controller.CurrentTime, 14f, 6f );
 
 				@if ( slide.Type == IntroSlideType.Disclaimer )
 				{
-					<div class="slide slide-disclaimer" style="opacity: @alpha;">
+					float dividerWidth = 40f + fadeIn * 80f;
+					<div class="slide slide-disclaimer" style="opacity: @Fmt( alpha ); transform: translateY(@Fmt( yOffset )px);">
 						<div class="disclaimer-badge">WARNING</div>
 						<div class="disclaimer-title">@slide.MainText</div>
-						<div class="disclaimer-divider"></div>
+						<div class="disclaimer-divider" style="width: @Fmt( dividerWidth )px;"></div>
 						<div class="disclaimer-body">@slide.SubText</div>
 					</div>
 				}
 				else if ( slide.Type == IntroSlideType.DualLogo )
 				{
-					<div class="slide slide-dual-logo" style="opacity: @alpha; transform: scale(@scale);">
+					float logoScale = 0.985f + progress * 0.035f;
+					float sepHeight = 30f + fadeIn * 64f;
+					<div class="slide slide-dual-logo" style="opacity: @Fmt( alpha ); transform: translateY(@Fmt( yOffset * 0.6f )px) scale(@Fmt( logoScale ));">
 						<div class="logos-row">
 							@if ( !string.IsNullOrWhiteSpace( slide.LogoPath1 ) )
 							{
@@ -46,7 +52,7 @@
 							}
 							@if ( !string.IsNullOrWhiteSpace( slide.LogoPath1 ) && !string.IsNullOrWhiteSpace( slide.LogoPath2 ) )
 							{
-								<div class="logo-sep"></div>
+								<div class="logo-sep" style="height: @Fmt( sepHeight )px;"></div>
 							}
 							@if ( !string.IsNullOrWhiteSpace( slide.LogoPath2 ) )
 							{
@@ -61,7 +67,8 @@
 				}
 				else if ( slide.Type == IntroSlideType.Credit )
 				{
-					<div class="slide slide-credit" style="opacity: @alpha; transform: scale(@scale);">
+					float lineWidth = 24f + fadeIn * 44f;
+					<div class="slide slide-credit" style="opacity: @Fmt( alpha ); transform: translateY(@Fmt( yOffset )px);">
 						<div class="credit-block">
 							@if ( !string.IsNullOrWhiteSpace( slide.SubText ) )
 							{
@@ -72,7 +79,7 @@
 
 						@if ( !string.IsNullOrWhiteSpace( slide.SecondMainText ) )
 						{
-							<div class="credit-line"></div>
+							<div class="credit-line" style="width: @Fmt( lineWidth )px;"></div>
 							<div class="credit-block">
 								@if ( !string.IsNullOrWhiteSpace( slide.SecondSubText ) )
 								{
@@ -85,8 +92,10 @@
 				}
 				else if ( slide.Type == IntroSlideType.Quote )
 				{
-					float quoteScale = 1.0f + progress * 0.045f;
-					<div class="slide slide-quote" style="opacity: @alpha; transform: scale(@quoteScale);">
+					float quoteOffset = slide.GetVerticalOffset( Controller.CurrentTime, 10f, 8f );
+					float accentWidth = 28f + fadeIn * 52f;
+					<div class="slide slide-quote" style="opacity: @Fmt( alpha ); transform: translateY(@Fmt( quoteOffset )px);">
+						<div class="quote-accent" style="width: @Fmt( accentWidth )px;"></div>
 						<div class="quote-text">@slide.MainText</div>
 						@if ( !string.IsNullOrWhiteSpace( slide.SubText ) )
 						{
@@ -97,9 +106,9 @@
 			}
 		</div>
 
-		@if ( Controller.ShowSkipHint )
+		@if ( Controller.SkipHintAlpha > 0.005f )
 		{
-			<div class="skip-hint">
+			<div class="skip-hint" style="opacity: @Fmt( Controller.SkipHintAlpha );">
 				<span class="skip-key">ПРОБЕЛ</span>
 				<span class="skip-label">ПРОПУСТИТЬ</span>
 			</div>
@@ -111,12 +120,17 @@
 	[Property] public IntroSequenceController Controller { get; set; }
 	[Property] public bool ShowLetterbox { get; set; } = true;
 
+	private static string Fmt( float value )
+	{
+		return value.ToString( "0.###", CultureInfo.InvariantCulture );
+	}
+
 	protected override int BuildHash()
 	{
 		return HashCode.Combine(
 			Controller?.CurrentTime,
 			Controller?.BlackScreenAlpha,
-			Controller?.ShowSkipHint,
+			Controller?.SkipHintAlpha,
 			ShowLetterbox
 		);
 	}

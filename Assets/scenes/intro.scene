@@ -46,6 +46,136 @@
           "Viewport": "0,0,1,1",
           "ZFar": 74463,
           "ZNear": 1
+        },
+        {
+          "__type": "IntroCameraDirector",
+          "__guid": "0090681d-f831-49ed-8c26-4c71ba5d25a9",
+          "__enabled": true,
+          "Flags": 0,
+          "IntroController": {
+            "_type": "component",
+            "component_id": "e43532ac-8ebc-4d8d-b1bc-b5f00848eb15",
+            "go": "53db7697-1361-48cb-b00c-41f38dc0755b",
+            "component_type": "IntroSequenceController"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Shots": [
+            {
+              "Name": "Shot",
+              "StartTime": 29,
+              "EndTime": 34,
+              "StartPoint": {
+                "_type": "gameobject",
+                "go": "9fdb0d92-4ac7-4b48-9ea7-f4a94effeec8"
+              },
+              "EndPoint": {
+                "_type": "gameobject",
+                "go": "4ca14b3d-6b69-44fc-8a78-c433aff9f596"
+              },
+              "LookAtTarget": null,
+              "Ease": "Linear",
+              "StartFov": 50,
+              "EndFov": 44,
+              "StartRoll": 0,
+              "EndRoll": 0,
+              "HandheldIntensity": 0.84883714,
+              "HandheldSpeed": 1.8282946
+            },
+            {
+              "Name": "Shot 2",
+              "StartTime": 32,
+              "EndTime": 42,
+              "StartPoint": {
+                "_type": "gameobject",
+                "go": "fc05f673-d7fb-4ea3-be22-d5f6f7448b74"
+              },
+              "EndPoint": {
+                "_type": "gameobject",
+                "go": "79e1f946-d6f7-4ced-8bbd-fefee1045e3d"
+              },
+              "LookAtTarget": {
+                "_type": "gameobject",
+                "go": "4d11f2e9-df0a-41cf-91fd-cc8796c6c6e8"
+              },
+              "Ease": "EaseInOutSine",
+              "StartFov": 43.352715,
+              "EndFov": 58.81783,
+              "StartRoll": 8.527134,
+              "EndRoll": 6.5891476,
+              "HandheldIntensity": 0.25,
+              "HandheldSpeed": 0.85
+            }
+          ],
+          "TargetCamera": {
+            "_type": "component",
+            "component_id": "a64c3ac4-076f-401a-8ae4-52ebf6d9ff09",
+            "go": "f1b3c2c9-f78c-4db3-be2c-e23d9f4ed397",
+            "component_type": "CameraComponent"
+          }
+        },
+        {
+          "__type": "Sandbox.Bloom",
+          "__guid": "7d551855-9a92-46aa-86f7-27f9408276bc",
+          "__enabled": true,
+          "Flags": 0,
+          "__version": 1,
+          "Mode": "Additive",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Saturation": 1,
+          "Scatter": 0.7,
+          "SoftKnee": 0.5,
+          "Strength": 3.951613,
+          "Threshold": 1,
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "Sandbox.DepthOfField",
+          "__guid": "bc6579ff-a60c-41b4-ac31-97c3d17d1015",
+          "__enabled": true,
+          "Flags": 0,
+          "AnamorphicRatio": 1,
+          "BackBlur": true,
+          "BladeCount": 7,
+          "BladeRotation": 0,
+          "BladeRoundness": 0.2,
+          "BlurSize": 36.827957,
+          "DebugView": false,
+          "FocalDistance": 620,
+          "FocusRange": 15000,
+          "FrontBlur": false,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null
+        },
+        {
+          "__type": "Sandbox.ColorAdjustments",
+          "__guid": "71c576cb-97de-49cf-beb1-20315ea3b865",
+          "__enabled": true,
+          "Flags": 0,
+          "Blend": 1,
+          "Brightness": 1,
+          "Contrast": 1,
+          "HueRotate": 0,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Saturation": 1.1451613
         }
       ],
       "Children": []
@@ -69,7 +199,7 @@
         {
           "__type": "IntroSequenceController",
           "__guid": "e43532ac-8ebc-4d8d-b1bc-b5f00848eb15",
-          "__enabled": false,
+          "__enabled": true,
           "Flags": 0,
           "AllowSkip": true,
           "BlackFadeOutTime": 2.5,
@@ -92,11 +222,12 @@
           "OnComponentUpdate": null,
           "ShowSkipHint": false,
           "SkipFadeDuration": 0.7,
+          "SkipHintAlpha": 0,
           "Slides": [],
-          "TotalIntroDuration": 0,
+          "TotalIntroDuration": 46,
           "TrackFadeInDuration": 3.5,
           "TrackStartTime": 3,
-          "TrackVolume": 1,
+          "TrackVolume": 0.58104396,
           "UseDefaultPresetIfEmpty": true
         }
       ],
@@ -139,7 +270,7 @@
             {
               "__type": "Sandbox.Intro.IntroSequenceUI",
               "__guid": "ced84223-dcae-44c0-98ee-4b021e805013",
-              "__enabled": false,
+              "__enabled": true,
               "Flags": 0,
               "Controller": {
                 "_type": "component",
@@ -252,7 +383,7 @@
               "TerrainHeight": 10000,
               "Materials": [
                 {
-                  "Id": "ca663f9a-3a96-4a2d-815c-1f1ae67808d3",
+                  "Id": "8462f25e-7f1b-4184-af42-ad263049e0e5",
                   "Path": "terrains/sand.tmat"
                 },
                 {
@@ -4113,7 +4244,7 @@
           "BakedTexture": null,
           "Bounds": {
             "Mins": "-1000,-1000,-1000",
-            "Maxs": "1000,1000,1000"
+            "Maxs": "4431.93213,1000,1000"
           },
           "DelayBetweenUpdates": 0.1,
           "Feathering": 0.02,
@@ -4197,7 +4328,7 @@
           "SkyBlurDistanceEnabled": true,
           "SkyBlurDistanceRange": "0,2000",
           "SkyBlurFar": 0,
-          "StartDistance": 2392.4731,
+          "StartDistance": 0,
           "SunFadeDistance": 0,
           "SunIntensity": 1,
           "SunLightingEnabled": true,
@@ -4206,6 +4337,199 @@
           "SunStartDistance": 0
         }
       ],
+      "Children": []
+    },
+    {
+      "__guid": "9fdb0d92-4ac7-4b48-9ea7-f4a94effeec8",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Shot1_start",
+      "Position": "-338.495331,72.0809402,98.7727814",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": []
+    },
+    {
+      "__guid": "4ca14b3d-6b69-44fc-8a78-c433aff9f596",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Shot1_end",
+      "Position": "2137.01392,-36.0338669,98.7727814",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": []
+    },
+    {
+      "__guid": "fc05f673-d7fb-4ea3-be22-d5f6f7448b74",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "shot2_start",
+      "Position": "-13.2436409,2359.63745,109.956802",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": []
+    },
+    {
+      "__guid": "79e1f946-d6f7-4ced-8bbd-fefee1045e3d",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Shot2_end",
+      "Position": "546.427795,2117.16235,197.371536",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": []
+    },
+    {
+      "__guid": "2f52fdf8-391d-4ce0-9b6b-5cf10c31f78e",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "stryker_m1128_merge_",
+      "Position": "309.084442,2450.42993,0.000564575195",
+      "Rotation": "0,0,-0.707106769,0.707106769",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.Prop",
+          "__guid": "a73470ae-e497-469c-b206-61f5e86ed191",
+          "__enabled": true,
+          "Flags": 0,
+          "BodyGroups": 18446744073709551615,
+          "Health": 0,
+          "IsStatic": true,
+          "MaterialGroup": null,
+          "Model": {
+            "Id": "87eef303-740c-4024-ab1a-8ed5bffbb9af",
+            "Path": "vechicle/m1128s/stryker_m1128_merge_.vmdl"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OnGibsCreated": null,
+          "OnPropBreak": null,
+          "OnPropTakeDamage": null,
+          "StartAsleep": false,
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "bab732cb-c4a0-4e74-b306-582d586c8c4e",
+          "__enabled": true,
+          "Flags": 0,
+          "BodyGroups": 18446744073709551615,
+          "CreateAttachments": false,
+          "LightmapOffset": null,
+          "LodOverride": null,
+          "MaterialGroup": null,
+          "MaterialOverride": null,
+          "Materials": null,
+          "Model": {
+            "Id": "87eef303-740c-4024-ab1a-8ed5bffbb9af",
+            "Path": "vechicle/m1128s/stryker_m1128_merge_.vmdl"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "RenderOptions": {
+            "GameLayer": true,
+            "OverlayLayer": false,
+            "BloomLayer": false,
+            "AfterUILayer": false
+          },
+          "RenderType": "On",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "Sandbox.ModelCollider",
+          "__guid": "9270a307-8f99-4496-9498-44344f8f7746",
+          "__enabled": true,
+          "Flags": 0,
+          "ColliderFlags": 0,
+          "Elasticity": null,
+          "Friction": null,
+          "IsTrigger": false,
+          "Model": {
+            "Id": "87eef303-740c-4024-ab1a-8ed5bffbb9af",
+            "Path": "vechicle/m1128s/stryker_m1128_merge_.vmdl"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OnObjectTriggerEnter": null,
+          "OnObjectTriggerExit": null,
+          "OnTriggerEnter": null,
+          "OnTriggerExit": null,
+          "RollingResistance": null,
+          "Static": true,
+          "Surface": null,
+          "SurfaceVelocity": "0,0,0"
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "4d11f2e9-df0a-41cf-91fd-cc8796c6c6e8",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "cam_stryker_cent",
+      "Position": "277.510254,2485.4502,99.3152771",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [],
       "Children": []
     }
   ],
@@ -4251,6 +4575,7 @@
   "Title": null,
   "Description": null,
   "__references": [
+    "mapperskai.stryker_m1128_merge_#27068",
     "sourceengine.sand#204523"
   ],
   "__version": 3

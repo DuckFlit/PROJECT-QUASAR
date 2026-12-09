@@ -133,8 +133,8 @@
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/scenes/intro.scene": {
-    "WriteTime": "2026-12-09T14:56:32.7355874Z",
-    "Length": 165194,
+    "WriteTime": "2026-12-09T15:09:14.7523982Z",
+    "Length": 162658,
     "Packages": [
       "sourceengine.sand#204523"
     ]
@@ -214,9 +214,19 @@
     "Length": 10470,
     "Packages": []
   },
+  "F:/PROJECT-QUASAR/Assets/sounds/music/intro_music_3.sound": {
+    "WriteTime": "2026-12-09T15:16:22.7773652Z",
+    "Length": 1067,
+    "Packages": []
+  },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/country_road.road": {
     "WriteTime": "2026-12-09T14:20:47.860636Z",
     "Length": 1536,
+    "Packages": []
+  },
+  "F:/PROJECT-QUASAR/Assets/sounds/music/intro_music_2.sound": {
+    "WriteTime": "2026-12-09T15:10:19.7444668Z",
+    "Length": 1072,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/asphalt.road": {

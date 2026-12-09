@@ -1,30 +1,30 @@
 {
   "Source": "scenes/menu.scene",
-  "Job": "28ff27801a1049a6b19458e9a2e6937f",
+  "Job": "ac7f169e47ab4711a580ee79bccea8f2",
   "Outputs": {
     "scenes/menu.scene_c": {
-      "Size": 328983,
-      "Time": 639324229503643278,
-      "Hash": "91d3e76071a8af55"
+      "Size": 331287,
+      "Time": 639324307099432986,
+      "Hash": "f7223a0f5b9240c4"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/project-quasar/assets/scenes/menu.scene",
+      "Path": "F:/PROJECT-QUASAR/Assets/scenes/menu.scene",
       "Exists": true,
-      "Checksum": 2655713567,
-      "Size": 360263,
-      "Time": 639324229139572234
+      "Checksum": 1421836915,
+      "Size": 364199,
+      "Time": 639324307099312977
     },
     {
-      "Path": "f:/project-quasar/assets/scenes/menu.scene_d",
+      "Path": "F:/PROJECT-QUASAR/Assets/scenes/menu.scene_d",
       "Exists": true,
       "Checksum": 222692826,
       "Size": 215,
-      "Time": 639324228473816390
+      "Time": 639324307099312977
     },
     {
-      "Path": "f:/project-quasar/assets/scenes/menu_scene_data/baked.input",
+      "Path": "F:/PROJECT-QUASAR/Assets/scenes/menu_scene_data/baked.input",
       "Exists": true,
       "Checksum": 2331603567,
       "Size": 69028,
@@ -42,5 +42,5 @@
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.06
+  "Seconds": 0
 }

@@ -3,13 +3,22 @@ IntroSequenceUI {
 	width: 100%;
 	height: 100%;
 	pointer-events: none;
-	font-family: "Consolas", "Roboto Mono", monospace;
+	font-family: "Segoe UI", "Inter", "Helvetica Neue", sans-serif;
+
+	.cinematic-vignette {
+		position: absolute;
+		width: 100%;
+		height: 100%;
+		background: radial-gradient(ellipse, rgba(0, 0, 0, 0) 68%, rgba(0, 0, 0, 0.42) 100%);
+		z-index: 2;
+	}
 
 	.black-backdrop {
 		position: absolute;
 		width: 100%;
 		height: 100%;
-		background-color: #000000;
+		background-color: #040507;
+		z-index: 4;
 	}
 
 	.letterbox-top,
@@ -17,17 +26,19 @@ IntroSequenceUI {
 		position: absolute;
 		left: 0;
 		width: 100%;
-		height: 10%;
+		height: 9.5%;
 		background-color: #000000;
-		z-index: 5;
+		z-index: 6;
 	}
 
 	.letterbox-top {
 		top: 0;
+		border-bottom: 1px solid rgba(255, 255, 255, 0.05);
 	}
 
 	.letterbox-bottom {
 		bottom: 0;
+		border-top: 1px solid rgba(255, 255, 255, 0.05);
 	}
 
 	.slides-layer {
@@ -41,6 +52,7 @@ IntroSequenceUI {
 
 	.slide {
 		position: absolute;
+		display: flex;
 		flex-direction: column;
 		align-items: center;
 		justify-content: center;
@@ -49,49 +61,52 @@ IntroSequenceUI {
 	}
 
 	.slide-disclaimer {
-		gap: 14px;
-		max-width: 58%;
+		gap: 16px;
+		max-width: 56%;
 
 		.disclaimer-badge {
+			font-family: "Consolas", "Roboto Mono", monospace;
 			font-size: 11px;
 			font-weight: 700;
-			color: #0c0e12;
-			background-color: #ffbe32;
-			padding: 3px 12px;
-			letter-spacing: 3px;
+			color: #090a0d;
+			background-color: #f5b82e;
+			padding: 4px 14px;
+			letter-spacing: 3.5px;
 		}
 
 		.disclaimer-title {
-			font-size: 18px;
-			font-weight: 700;
-			color: #ffffff;
-			letter-spacing: 4px;
+			font-size: 20px;
+			font-weight: 600;
+			color: #f5f6f8;
+			letter-spacing: 5px;
+			text-transform: uppercase;
 		}
 
 		.disclaimer-divider {
-			width: 80px;
 			height: 1px;
-			background-color: rgba(255, 190, 50, 0.55);
-			margin: 4px 0;
+			background-color: rgba(245, 184, 46, 0.65);
+			margin: 2px 0;
 		}
 
 		.disclaimer-body {
 			font-size: 14px;
-			color: rgba(220, 220, 220, 0.85);
-			line-height: 1.65;
-			letter-spacing: 0.6px;
+			font-weight: 400;
+			color: rgba(226, 228, 232, 0.84);
+			line-height: 1.7;
+			letter-spacing: 0.4px;
 			white-space: pre-wrap;
 		}
 	}
 
 	.slide-dual-logo {
-		gap: 24px;
+		gap: 28px;
 
 		.logos-row {
+			display: flex;
 			flex-direction: row;
 			align-items: center;
 			justify-content: center;
-			gap: 48px;
+			gap: 54px;
 
 			.logo-img {
 				max-width: 280px;
@@ -101,94 +116,121 @@ IntroSequenceUI {
 
 			.logo-sep {
 				width: 1px;
-				height: 90px;
-				background-color: rgba(255, 255, 255, 0.22);
+				background-color: rgba(255, 255, 255, 0.24);
 			}
 		}
 
 		.logo-sub {
+			font-family: "Consolas", "Roboto Mono", monospace;
 			font-size: 12px;
-			color: rgba(255, 190, 50, 0.85);
-			letter-spacing: 6px;
+			font-weight: 600;
+			color: rgba(245, 184, 46, 0.9);
+			letter-spacing: 8px;
 			text-transform: uppercase;
 		}
 	}
 
 	.slide-credit {
-		gap: 22px;
+		gap: 26px;
 
 		.credit-block {
+			display: flex;
 			flex-direction: column;
 			align-items: center;
-			gap: 6px;
+			gap: 8px;
 
 			.credit-role {
-				font-size: 12px;
-				color: #ffbe32;
-				letter-spacing: 4px;
+				font-family: "Consolas", "Roboto Mono", monospace;
+				font-size: 11px;
+				font-weight: 600;
+				color: #f5b82e;
+				letter-spacing: 4.5px;
 				text-transform: uppercase;
 			}
 
 			.credit-name {
-				font-size: 30px;
-				font-weight: 700;
-				color: #f2f2f2;
-				letter-spacing: 6px;
+				font-size: 34px;
+				font-weight: 300;
+				color: #f6f7f9;
+				letter-spacing: 9px;
 				text-transform: uppercase;
+				text-shadow: 0 2px 20px rgba(0, 0, 0, 0.85);
 			}
 		}
 
 		.credit-line {
-			width: 44px;
 			height: 1px;
-			background-color: rgba(255, 255, 255, 0.2);
+			background-color: rgba(255, 255, 255, 0.22);
 		}
 	}
 
 	.slide-quote {
-		gap: 20px;
-		max-width: 64%;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		gap: 22px;
+		width: 62%;
+		max-width: 62%;
+
+		.quote-accent {
+			height: 2px;
+			background-color: rgba(245, 184, 46, 0.78);
+			flex-shrink: 0;
+		}
 
 		.quote-text {
-			font-size: 24px;
+			width: 100%;
+			flex-shrink: 0;
+			font-family: "Georgia", "Times New Roman", serif;
+			font-size: 26px;
 			font-weight: 400;
-			color: rgba(240, 240, 240, 0.96);
-			letter-spacing: 1.6px;
-			line-height: 1.6;
-			text-shadow: 0 2px 18px rgba(0, 0, 0, 0.9);
+			font-style: italic;
+			color: rgba(246, 246, 248, 0.96);
+			letter-spacing: 0.8px;
+			line-height: 1.65;
+			text-shadow: 0 3px 22px rgba(0, 0, 0, 0.95);
 		}
 
 		.quote-author {
-			font-size: 13px;
-			color: rgba(255, 190, 50, 0.88);
-			letter-spacing: 3.5px;
+			width: 100%;
+			flex-shrink: 0;
+			margin-top: 4px;
+			font-family: "Consolas", "Roboto Mono", monospace;
+			font-size: 12px;
+			font-weight: 600;
+			color: rgba(245, 184, 46, 0.92);
+			letter-spacing: 4.5px;
 			text-transform: uppercase;
-			text-shadow: 0 2px 12px rgba(0, 0, 0, 0.9);
+			text-shadow: 0 2px 14px rgba(0, 0, 0, 0.95);
 		}
 	}
 
 	.skip-hint {
 		position: absolute;
 		right: 48px;
-		bottom: 42px;
+		bottom: 36px;
 		z-index: 20;
+		display: flex;
 		flex-direction: row;
 		align-items: center;
 		gap: 10px;
 
 		.skip-key {
+			font-family: "Consolas", "Roboto Mono", monospace;
 			font-size: 11px;
 			font-weight: 700;
-			color: #0c0e12;
-			background-color: #ffbe32;
-			padding: 3px 8px;
+			color: #090a0d;
+			background-color: #f5b82e;
+			padding: 3px 9px;
 			letter-spacing: 1.5px;
 		}
 
 		.skip-label {
-			font-size: 12px;
-			color: rgba(255, 255, 255, 0.75);
-			letter-spacing: 2px;
+			font-family: "Consolas", "Roboto Mono", monospace;
+			font-size: 11px;
+			color: rgba(240, 242, 245, 0.82);
+			letter-spacing: 2.5px;
 		}
 	}
 }
