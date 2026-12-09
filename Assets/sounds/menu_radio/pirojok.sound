@@ -1,11 +1,14 @@
 {
   "UI": false,
-  "Volume": "0.400000006",
+  "Volume": "0.5",
   "Pitch": "1",
   "Decibels": 70,
   "SelectionMode": "Random",
   "Sounds": [
-    "sounds/menu_radio/pirojok.vsnd"
+    {
+      "Id": "ac83f9d8-3bda-4780-a2e2-b74483b8df65",
+      "Path": "sounds/menu_radio/pirojok.vsnd"
+    }
   ],
   "OcclusionEnabled": true,
   "Occlusion": true,
@@ -16,7 +19,7 @@
   "Transmission": true,
   "OcclusionRadius": 64,
   "DistanceAttenuation": true,
-  "Distance": 15000,
+  "Distance": 2000,
   "FalloffMode": "Physical",
   "MinDistance": 0,
   "Falloff": [

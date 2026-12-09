@@ -1,20 +1,20 @@
 {
   "Source": "sounds/menu_radio/pirojok.sound",
-  "Job": "9f2f9089b06d4c34a8b80243687de3ef",
+  "Job": "5d406a7089d34713868bcc8d2d504d8c",
   "Outputs": {
     "sounds/menu_radio/pirojok.sound_c": {
-      "Size": 1224,
-      "Time": 639322659917741634,
-      "Hash": "f5a5f282c092688b"
+      "Size": 1268,
+      "Time": 639322728040350287,
+      "Hash": "3e27fdf204eeb019"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/project-quasar/assets/sounds/menu_radio/pirojok.sound",
+      "Path": "F:/PROJECT-QUASAR/Assets/sounds/menu_radio/pirojok.sound",
       "Exists": true,
-      "Checksum": 1098920687,
-      "Size": 1084,
-      "Time": 639322657759354301
+      "Checksum": 1782115769,
+      "Size": 1152,
+      "Time": 639322728040320295
     },
     {
       "Path": "f:/project-quasar/assets/sounds/menu_radio/pirojok.sound_d",
@@ -35,5 +35,5 @@
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.09
+  "Seconds": 0
 }

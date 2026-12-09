@@ -15,6 +15,8 @@ public sealed class MenuRadio : Component
 	[Group( "Плейлист" ), Property] public SoundEvent SwitchSound { get; set; }
 	[Group( "Плейлист" ), Property] public bool PlayOnStart { get; set; } = true;
 	[Group( "Плейлист" ), Property] public bool Shuffle { get; set; } = false;
+	[Group( "Плейлист" ), Property] public bool TurnOffAfterLastTrack { get; set; } = true;
+	[Group( "Плейлист" ), Property] public bool AllowRightClickPowerToggle { get; set; } = true;
 	[Group( "Плейлист" ), Property, Range( 0f, 1.5f )] public float Volume { get; set; } = 0.8f;
 
 	[Group( "Подсветка шкалы" ), Property] public bool EnableDialLight { get; set; } = true;
@@ -80,6 +82,7 @@ public sealed class MenuRadio : Component
 	{
 		UpdateShake();
 		UpdateDialLight();
+		HandleRightClickPower();
 
 		if ( !_isPlaying || Tracks.Count == 0 )
 			return;
@@ -122,20 +125,52 @@ public sealed class MenuRadio : Component
 		}
 	}
 
+	private void HandleRightClickPower()
+	{
+		if ( !AllowRightClickPowerToggle || !Input.Pressed( "attack2" ) )
+			return;
+
+		var cam = Scene.Camera;
+		if ( !cam.IsValid() )
+			return;
+
+		var ray = cam.ScreenPixelToRay( Mouse.Position );
+		var tr = Scene.Trace.Ray( ray, 1000f ).Run();
+
+		if ( tr.Hit && tr.GameObject.IsValid() &&
+			(tr.GameObject == GameObject || tr.GameObject.IsDescendant( GameObject )) )
+		{
+			TogglePower();
+		}
+	}
+
 	/// <summary>
-	/// Главный метод для клика (привязывай его в MenuInteractable -> On Clicked):
-	/// если рация шипит — бьём по корпусу и чиним; если работает чисто — листаем станцию.
+	/// Главный метод для ЛКМ (привязывай его в MenuInteractable -> On Clicked):
+	/// если выключено — включает; если шипит — бьём и чиним;
+	/// если работает — листает станцию (а после последнего трека выключает).
 	/// </summary>
 	public void OnRadioClicked()
 	{
+		if ( !_isPlaying )
+		{
+			_currentIndex = -1;
+			NextTrack( playSwitchSound: true );
+			return;
+		}
+
 		if ( _isGlitching )
 		{
 			SlapToFix();
+			return;
 		}
-		else
+
+		if ( TurnOffAfterLastTrack && !Shuffle && _currentIndex >= Tracks.Count - 1 )
 		{
-			NextTrack( playSwitchSound: true );
+			TogglePower();
+			return;
 		}
+
+		NextTrack( playSwitchSound: true );
 	}
 
 	/// <summary>
@@ -204,6 +239,7 @@ public sealed class MenuRadio : Component
 		{
 			_isPlaying = false;
 			_isGlitching = false;
+			_currentIndex = -1;
 			StopCurrent();
 			StopStatic();
 
@@ -214,6 +250,7 @@ public sealed class MenuRadio : Component
 		}
 		else
 		{
+			_currentIndex = -1;
 			NextTrack( playSwitchSound: true );
 		}
 	}

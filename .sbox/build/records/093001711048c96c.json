@@ -1,44 +1,44 @@
 {
   "Source": "mats/brezent.vmat",
-  "Job": "97726e07018242d988b0af507ee688a8",
+  "Job": "23a4a8b4dc8f4b7ea14493ac75702f74",
   "Outputs": {
     "mats/brezent.vmat_c": {
       "Size": 4099,
-      "Time": 639322677634511376,
-      "Hash": "35ca14c35612f2a6"
+      "Time": 639323327304333986,
+      "Hash": "fb512a10d4924c8b"
     }
   },
   "Inputs": [
     {
-      "Path": "F:/launch/Steam/steamapps/common/sbox/core/materials/default/default_rough.tga",
+      "Path": "f:/launch/steam/steamapps/common/sbox/core/materials/default/default_rough.tga",
       "Exists": true,
       "Checksum": 2143471552,
       "Size": 47,
-      "Time": 639322655716527248
+      "Time": 639323324113065013
     },
     {
-      "Path": "F:/launch/Steam/steamapps/common/sbox/core/materials/default/default_rough.tga.meta",
+      "Path": "f:/launch/steam/steamapps/common/sbox/core/materials/default/default_rough.tga.meta",
       "Exists": true,
-      "Checksum": 799977731,
+      "Checksum": 2413875500,
       "Size": 54,
-      "Time": 639322659614273267
+      "Time": 639323327086242478
     },
     {
-      "Path": "F:/PROJECT-QUASAR/Assets/mats/brezent.vmat",
+      "Path": "f:/project-quasar/assets/mats/brezent.vmat",
       "Exists": true,
       "Checksum": 1496008466,
       "Size": 518,
       "Time": 639322677634451379
     },
     {
-      "Path": "F:/PROJECT-QUASAR/Assets/textures/brezent.jpg",
+      "Path": "f:/project-quasar/assets/textures/brezent.jpg",
       "Exists": true,
       "Checksum": 2849927358,
       "Size": 83991,
       "Time": 639322657759364333
     },
     {
-      "Path": "F:/PROJECT-QUASAR/Assets/textures/brezent.jpg.meta",
+      "Path": "f:/project-quasar/assets/textures/brezent.jpg.meta",
       "Exists": true,
       "Checksum": 666171287,
       "Size": 54,
@@ -97,11 +97,11 @@
     },
     {
       "File": "F:\\PROJECT-QUASAR\\Assets\\materials\\default\\default_rough_tga_3295f717.generated.vtex_c",
-      "Hash": "b78de7c81819564a",
+      "Hash": "2962bc28494647e9",
       "Output": "materials/default/default_rough_tga_3295f717.generated.vtex_c",
       "OrderOnly": false
     }
   ],
   "ChangedWhileCompiling": false,
-  "Seconds": 0
+  "Seconds": 0.05
 }

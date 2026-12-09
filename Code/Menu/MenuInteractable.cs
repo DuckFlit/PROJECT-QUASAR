@@ -3,22 +3,25 @@ using System;
 
 public enum MenuActionType
 {
-	LoadScene,      // Загрузить другую сцену (карта, лобби)
-	TogglePanel,    // Открыть/закрыть UI-панель (настройки, лор, титры)
-	FocusCamera,    // Перевести камеру на другую точку
-	OpenUrl,        // Открыть ссылку (Discord, Вики)
-	QuitGame,       // Выйти из игры
-	CustomOnly      // Только кастомное событие OnClicked
+	LoadScene,
+	TogglePanel,
+	FocusCamera,
+	OpenUrl,
+	QuitGame,
+	CustomOnly
 }
 
 public sealed class MenuInteractable : Component
 {
 	[Group( "Метка" ), Property] public string Title { get; set; } = "ПУНКТ МЕНЮ";
 	[Group( "Метка" ), Property] public string Subtitle { get; set; } = "ОПИСАНИЕ ДЕЙСТВИЯ";
+	[Group( "Метка" ), Property] public string ActionHint { get; set; } = "ЛКМ";
 	[Group( "Метка" ), Property] public Vector3 LabelOffset { get; set; } = new Vector3( 0, 0, 20 );
 
-	[Group( "Наведение" ), Property, Range( 1f, 1.15f )] public float HoverScale { get; set; } = 1.03f;
-	[Group( "Наведение" ), Property] public float HoverLerpSpeed { get; set; } = 10f;
+	[Group( "Подсветка на стене" ), Property] public PointLight HoverLight { get; set; }
+	[Group( "Подсветка на стене" ), Property] public Color HoverLightColor { get; set; } = Color.FromBytes( 255, 190, 90 );
+	[Group( "Подсветка на стене" ), Property, Range( 0f, 3f )] public float HoverLightIntensity { get; set; } = 0.6f;
+	[Group( "Подсветка на стене" ), Property] public float HoverLerpSpeed { get; set; } = 10f;
 
 	[Group( "Действие" ), Property] public MenuActionType ActionType { get; set; } = MenuActionType.LoadScene;
 
@@ -40,7 +43,9 @@ public sealed class MenuInteractable : Component
 	[Group( "Действие" ), Property] public SoundEvent CustomClickSound { get; set; }
 	[Group( "Действие" ), Property] public Action OnClicked { get; set; }
 
-	private Vector3 _baseScale;
+	public bool IsHovered => _isHovered;
+	public float HoverWeight => _hoverWeight;
+
 	private bool _isHovered;
 	private float _hoverWeight;
 
@@ -49,7 +54,7 @@ public sealed class MenuInteractable : Component
 
 	protected override void OnStart()
 	{
-		_baseScale = LocalScale;
+		UpdateHoverLight();
 	}
 
 	protected override void OnUpdate()
@@ -57,12 +62,12 @@ public sealed class MenuInteractable : Component
 		var target = _isHovered ? 1f : 0f;
 		if ( !MathF.Abs( _hoverWeight - target ).AlmostEqual( 0f, 0.0005f ) )
 		{
-			_hoverWeight = _hoverWeight.LerpTo( target, Time.Delta * HoverLerpSpeed );
+			_hoverWeight = _hoverWeight.LerpTo( target, Math.Clamp( Time.Delta * HoverLerpSpeed, 0f, 1f ) );
 
-			if ( MathF.Abs( _hoverWeight - target ) < 0.001f )
+			if ( MathF.Abs( _hoverWeight - target ) < 0.002f )
 				_hoverWeight = target;
 
-			LocalScale = Vector3.Lerp( _baseScale, _baseScale * HoverScale, _hoverWeight );
+			UpdateHoverLight();
 		}
 
 		if ( _activeCameraTarget.IsValid() && _activeCameraTarget == CameraTarget && Scene.Camera.IsValid() )
@@ -71,6 +76,27 @@ public sealed class MenuInteractable : Component
 			cam.WorldPosition = Vector3.Lerp( cam.WorldPosition, _activeCameraTarget.WorldPosition, Time.Delta * _activeLerpSpeed );
 			cam.WorldRotation = Rotation.Slerp( cam.WorldRotation, _activeCameraTarget.WorldRotation, Time.Delta * _activeLerpSpeed );
 		}
+	}
+
+	private void UpdateHoverLight()
+	{
+		if ( !HoverLight.IsValid() )
+			return;
+
+		if ( _hoverWeight <= 0.005f )
+		{
+			HoverLight.Enabled = false;
+			return;
+		}
+
+		HoverLight.Enabled = true;
+		float mult = HoverLightIntensity * _hoverWeight;
+		HoverLight.LightColor = new Color(
+			HoverLightColor.r * mult,
+			HoverLightColor.g * mult,
+			HoverLightColor.b * mult,
+			1f
+		);
 	}
 
 	public void SetHovered( bool hovered )

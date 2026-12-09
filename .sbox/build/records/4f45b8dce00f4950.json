@@ -1,11 +1,11 @@
 {
   "Source": "sounds/menu_radio/in_the_end.mp3",
-  "Job": "b8f8d63fe0944b839ba77363da3e855c",
+  "Job": "a1a62400d3c146798caa97eb3378a968",
   "Outputs": {
     "sounds/menu_radio/in_the_end.vsnd_c": {
-      "Size": 8854139,
-      "Time": 639322659915771242,
-      "Hash": "d4e7deb84ecb609b"
+      "Size": 8763601,
+      "Time": 639323327306680534,
+      "Hash": "31a4e28db5ef696e"
     }
   },
   "Inputs": [
@@ -21,14 +21,14 @@
       "Exists": true,
       "Checksum": 2276640737,
       "Size": 8849681,
-      "Time": 639322657757714321
+      "Time": 639322728346542276
     },
     {
       "Path": "f:/project-quasar/assets/sounds/menu_radio/in_the_end.mp3.meta",
       "Exists": true,
-      "Checksum": 4281661373,
-      "Size": 102504,
-      "Time": 639322659660777382
+      "Checksum": 1981623271,
+      "Size": 54,
+      "Time": 639323327158653156
     },
     {
       "Path": "f:/project-quasar/assets/sounds/menu_radio/in_the_end.ogg",
@@ -78,5 +78,5 @@
   },
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.43
+  "Seconds": 0.5
 }

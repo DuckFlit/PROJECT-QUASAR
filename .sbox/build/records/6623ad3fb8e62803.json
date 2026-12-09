@@ -1,27 +1,27 @@
 {
   "Source": "scenes/menu.scene",
-  "Job": "072bf45c01a846e28fe6a7f914378086",
+  "Job": "c84a81dbfd7448c9848561dab67f31d3",
   "Outputs": {
     "scenes/menu.scene_c": {
-      "Size": 72016,
-      "Time": 639322679293143124,
-      "Hash": "978c9eb577184d03"
+      "Size": 81191,
+      "Time": 639323348074195747,
+      "Hash": "2aef814480cd741e"
     }
   },
   "Inputs": [
     {
       "Path": "F:/PROJECT-QUASAR/Assets/scenes/menu.scene",
       "Exists": true,
-      "Checksum": 3005655317,
-      "Size": 108878,
-      "Time": 639322679230598529
+      "Checksum": 4250346469,
+      "Size": 122559,
+      "Time": 639323348073930371
     },
     {
       "Path": "F:/PROJECT-QUASAR/Assets/scenes/menu.scene_d",
       "Exists": true,
       "Checksum": 1700921320,
       "Size": 215,
-      "Time": 639322679230598529
+      "Time": 639323348073930371
     },
     {
       "Path": "F:/PROJECT-QUASAR/Assets/scenes/menu_scene_data/baked.input",

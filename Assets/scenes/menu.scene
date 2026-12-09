@@ -61,6 +61,34 @@
           "OnComponentFixedUpdate": null,
           "OnComponentStart": null,
           "OnComponentUpdate": null
+        },
+        {
+          "__type": "MenuCameraLive",
+          "__guid": "e13ca720-41de-426d-8410-4152dd2a13cd",
+          "__enabled": true,
+          "Flags": 0,
+          "AutoRaycastFocus": true,
+          "BreathPosAmount": 1.2,
+          "BreathRollAmount": 0.35,
+          "BreathSpeed": 0.65,
+          "FocusFovDelta": 4.5,
+          "FocusFovSmoothness": 4.5,
+          "FocusLookSmoothness": 4,
+          "FocusLookWeight": 0.40591398,
+          "FocusOffset": "0,0,0",
+          "HoverGraceTime": 0.12,
+          "MaxRayDistance": 1000,
+          "MousePitch": 1.6,
+          "MouseShift": 4,
+          "MouseYaw": 2.5,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "ScreenStickRadius": 210,
+          "Smoothness": 4
         }
       ],
       "Children": [
@@ -580,7 +608,7 @@
           "IsStatic": true,
           "MaterialGroup": null,
           "Model": {
-            "Id": "21ac211a-27de-4925-8f25-812e1ae308f8",
+            "Id": "84f62a4b-d665-4221-9283-12e07029a04a",
             "Path": "models/terrenos/terrain 1.vmdl"
           },
           "OnComponentDestroy": null,
@@ -606,12 +634,12 @@
           "LodOverride": null,
           "MaterialGroup": null,
           "MaterialOverride": {
-            "Id": "a847931b-f2d3-4fa3-ab6c-cf760cf18a39",
+            "Id": "419d8559-9281-47bc-9c0f-1c9ab4521d63",
             "Path": "materials/grass floor blend.vmat"
           },
           "Materials": null,
           "Model": {
-            "Id": "21ac211a-27de-4925-8f25-812e1ae308f8",
+            "Id": "84f62a4b-d665-4221-9283-12e07029a04a",
             "Path": "models/terrenos/terrain 1.vmdl"
           },
           "OnComponentDestroy": null,
@@ -639,7 +667,7 @@
           "Friction": null,
           "IsTrigger": false,
           "Model": {
-            "Id": "21ac211a-27de-4925-8f25-812e1ae308f8",
+            "Id": "84f62a4b-d665-4221-9283-12e07029a04a",
             "Path": "models/terrenos/terrain 1.vmdl"
           },
           "OnComponentDestroy": null,
@@ -776,7 +804,7 @@
           "CoverageRange": 0.07,
           "Decals": [
             {
-              "Id": "b9857910-7093-4d44-8f4c-f56f6a595ad7",
+              "Id": "e10eeafa-e734-4f2e-beca-f0609f1e1e0d",
               "Path": "materials/graffiti/graffiti_time.decal"
             }
           ],
@@ -1583,7 +1611,7 @@
           "IsStatic": true,
           "MaterialGroup": null,
           "Model": {
-            "Id": "02326231-96d6-42dd-9863-a0061bb88694",
+            "Id": "3b42f962-dfd8-4239-80dd-09ba922813ae",
             "Path": "military assets/pallete/pallete.vmdl"
           },
           "OnComponentDestroy": null,
@@ -1611,7 +1639,7 @@
           "MaterialOverride": null,
           "Materials": null,
           "Model": {
-            "Id": "02326231-96d6-42dd-9863-a0061bb88694",
+            "Id": "3b42f962-dfd8-4239-80dd-09ba922813ae",
             "Path": "military assets/pallete/pallete.vmdl"
           },
           "OnComponentDestroy": null,
@@ -1639,7 +1667,7 @@
           "Friction": null,
           "IsTrigger": false,
           "Model": {
-            "Id": "02326231-96d6-42dd-9863-a0061bb88694",
+            "Id": "3b42f962-dfd8-4239-80dd-09ba922813ae",
             "Path": "military assets/pallete/pallete.vmdl"
           },
           "OnComponentDestroy": null,
@@ -1686,7 +1714,7 @@
           "IsStatic": true,
           "MaterialGroup": null,
           "Model": {
-            "Id": "5fbd1656-0f3a-435c-bda8-06c839f88f6f",
+            "Id": "c70a23d6-8235-4a3f-801d-4013b01ab4fc",
             "Path": "model/31/untitled_140.vmdl"
           },
           "OnComponentDestroy": null,
@@ -1714,7 +1742,7 @@
           "MaterialOverride": null,
           "Materials": null,
           "Model": {
-            "Id": "5fbd1656-0f3a-435c-bda8-06c839f88f6f",
+            "Id": "c70a23d6-8235-4a3f-801d-4013b01ab4fc",
             "Path": "model/31/untitled_140.vmdl"
           },
           "OnComponentDestroy": null,
@@ -1742,7 +1770,7 @@
           "Friction": null,
           "IsTrigger": false,
           "Model": {
-            "Id": "5fbd1656-0f3a-435c-bda8-06c839f88f6f",
+            "Id": "c70a23d6-8235-4a3f-801d-4013b01ab4fc",
             "Path": "model/31/untitled_140.vmdl"
           },
           "OnComponentDestroy": null,
@@ -1792,7 +1820,7 @@
           "MaterialOverride": null,
           "Materials": null,
           "Model": {
-            "Id": "3a405b73-1cb7-4b3f-88f7-c5d39092c26d",
+            "Id": "6a27571f-6d4f-4b66-a55b-750bea24bcd6",
             "Path": "models workshop/rtx/military_radio.vmdl"
           },
           "OnComponentDestroy": null,
@@ -1841,12 +1869,20 @@
           "__guid": "057661a5-7461-4d12-b66d-c04e8e97bbf4",
           "__enabled": true,
           "Flags": 0,
+          "ActionHint": "ЛКМ",
           "ActionType": "OpenUrl",
           "CameraLerpSpeed": 5,
           "CameraTarget": null,
           "CustomClickSound": null,
           "HoverLerpSpeed": 10,
-          "HoverScale": 1.03,
+          "HoverLight": {
+            "_type": "component",
+            "component_id": "0a79878d-383f-4f5c-b72f-9a2a7ebd4f3f",
+            "go": "78dd2211-4be1-49ef-bcd0-9406642803bc",
+            "component_type": "PointLight"
+          },
+          "HoverLightColor": "1,0.7451,0.35294,1",
+          "HoverLightIntensity": 0.6,
           "LabelOffset": "-70,0,25",
           "OnClicked": null,
           "OnComponentDestroy": null,
@@ -1890,7 +1926,7 @@
           "IsStatic": true,
           "MaterialGroup": null,
           "Model": {
-            "Id": "9050c08b-834f-4fba-b6b8-468e85371eca",
+            "Id": "db1d6763-9824-4005-b7cc-70d2cb7baf71",
             "Path": "models/electronics/radio2/radio2.vmdl"
           },
           "OnComponentDestroy": null,
@@ -1918,7 +1954,7 @@
           "MaterialOverride": null,
           "Materials": null,
           "Model": {
-            "Id": "9050c08b-834f-4fba-b6b8-468e85371eca",
+            "Id": "db1d6763-9824-4005-b7cc-70d2cb7baf71",
             "Path": "models/electronics/radio2/radio2.vmdl"
           },
           "OnComponentDestroy": null,
@@ -1941,6 +1977,7 @@
           "__guid": "4e23c5d4-6949-4d6c-b3fe-c16a92a4ddea",
           "__enabled": true,
           "Flags": 0,
+          "AllowRightClickPowerToggle": true,
           "DialLightColor": "1,0.64706,0.23529,1",
           "DialLightIntensity": 0.1,
           "DialLightOffset": "-13.8400002,0,-5",
@@ -2005,6 +2042,7 @@
               "Frequency": "238.4 FM"
             }
           ],
+          "TurnOffAfterLastTrack": true,
           "Volume": 1.5
         },
         {
@@ -2012,14 +2050,73 @@
           "__guid": "3fe36d62-77cd-4462-8faa-2b401da2a9aa",
           "__enabled": true,
           "Flags": 0,
+          "ActionHint": "ЛКМ",
           "ActionType": "CustomOnly",
           "CameraLerpSpeed": 5,
           "CameraTarget": null,
           "CustomClickSound": null,
           "HoverLerpSpeed": 10,
-          "HoverScale": 1.03,
+          "HoverLight": null,
+          "HoverLightColor": "1,0.7451,0.35294,1",
+          "HoverLightIntensity": 0.6,
           "LabelOffset": "0,-15,0",
-          "OnClicked": null,
+          "OnClicked": {
+            "__version": 9,
+            "__guid": "ef9620c7-4b39-410f-a0b2-cf03035ca742",
+            "__changeId": 6,
+            "UserData": {
+              "Title": "On Clicked",
+              "ReferencedComponentTypes": []
+            },
+            "Variables": [],
+            "Nodes": [
+              {
+                "Id": 0,
+                "Type": "input"
+              },
+              {
+                "Id": 1,
+                "Type": "call",
+                "Properties": {
+                  "_isStatic": false,
+                  "_name": "OnRadioClicked",
+                  "_type": "MenuRadio"
+                },
+                "UserData": {
+                  "Position": "168,0"
+                }
+              },
+              {
+                "Id": 2,
+                "Type": "scene.ref",
+                "UserData": {
+                  "Position": "0,72"
+                }
+              }
+            ],
+            "Links": [
+              {
+                "SrcId": 0,
+                "SrcName": "_signal",
+                "DstId": 1,
+                "DstName": "_signal"
+              },
+              {
+                "SrcId": 2,
+                "SrcName": "_result",
+                "DstId": 1,
+                "DstName": "_target"
+              }
+            ],
+            "Defaults": {
+              "$2.component": {
+                "_type": "component",
+                "component_id": "4e23c5d4-6949-4d6c-b3fe-c16a92a4ddea",
+                "go": "f1db6284-fb3d-4dce-a9bf-fdc7a740ce02",
+                "component_type": "MenuRadio"
+              }
+            }
+          },
           "OnComponentDestroy": null,
           "OnComponentDisabled": null,
           "OnComponentEnabled": null,
@@ -2042,7 +2139,7 @@
           "Friction": null,
           "IsTrigger": false,
           "Model": {
-            "Id": "9050c08b-834f-4fba-b6b8-468e85371eca",
+            "Id": "db1d6763-9824-4005-b7cc-70d2cb7baf71",
             "Path": "models/electronics/radio2/radio2.vmdl"
           },
           "OnComponentDestroy": null,
@@ -2137,7 +2234,7 @@
               "Path": "models/props/debris/debris_cinderblock.vmdl"
             },
             {
-              "Id": "f95ec99a-659f-44c0-b67f-3c189eefef94",
+              "Id": "ea8299ec-7ae4-4380-91a9-99b74bacc38d",
               "Path": "cardboard_debris_a_01.vmdl"
             },
             {
@@ -2380,7 +2477,7 @@
           "CoverageRange": 0.07,
           "Decals": [
             {
-              "Id": "3b70f770-1e45-4790-8d80-ffb8345009fa",
+              "Id": "95454247-04ec-4ac1-aafa-e33d28ed7733",
               "Path": "materials/graffiti/graffiti_smilie.decal"
             }
           ],
@@ -2435,7 +2532,7 @@
           "CoverageRange": 0.07,
           "Decals": [
             {
-              "Id": "95d93de2-0d02-4310-b01e-94b3f383c5bb",
+              "Id": "c73d1d95-f81b-42fe-9e1d-8997a984174b",
               "Path": "materials/graffiti/graffiti_scribble03.decal"
             }
           ],
@@ -2820,7 +2917,7 @@
           "CoverageRange": 0.07,
           "Decals": [
             {
-              "Id": "6b729b46-9a4d-4d6e-8e00-60f7f2208864",
+              "Id": "29768fd3-7439-47cb-9a71-4ce521fdff27",
               "Path": "materials/graffiti/graffiti_collection03.decal"
             }
           ],
@@ -3154,10 +3251,10 @@
             },
             "Property": "Mesh",
             "Value": {
-              "Data": "AQAAAAcAAAAIAAAAdG9wb2xvZ3nEAQAACAAAABgAAAAGAAAAAAAAAAIAAAAEAAAABgAAAAgAAAAKAAAADAAAAA4AAAABAAAAAQAAAAIAAAAAAAAAAAAAAAAAAAARAAAABQAAAAIAAAADAAAABAAAAAAAAAABAAAAAgAAABQAAAADAAAAAwAAAAUAAAAGAAAAAAAAAAIAAAAEAAAAFwAAAAQAAAAAAAAABwAAAAAAAAAAAAAAAwAAAAYAAAASAAAAAgAAAAUAAAAJAAAACgAAAAEAAAAEAAAACAAAABMAAAAEAAAABgAAAAsAAAAMAAAAAQAAAAUAAAAKAAAAFgAAAAMAAAAHAAAADQAAAA4AAAABAAAABgAAAAwAAAAVAAAABQAAAAQAAAAPAAAACAAAAAEAAAAHAAAADgAAABAAAAACAAAAAAAAABEAAAAHAAAAAgAAAAcAAAAQAAAADQAAAAUAAAAEAAAAEwAAAA8AAAACAAAAAwAAABIAAAAFAAAABAAAAAYAAAAVAAAACwAAAAMAAAABAAAAFAAAAAEAAAAFAAAAAgAAABcAAAADAAAAAwAAAAUAAAAWAAAACQAAAAQAAAAGAAAADgAAABIAAAAWAAAAFwAAABUAAAAJAAAAcG9zaXRpb25zYAAAAHRawMPKfZbDgAciQXRawEPKfZbDgAciQXRawEPKfZZDgAciQXRawMPKfZZDgAciQXRawMPKfZZDgAciwXRawEPKfZZDgAciwXRawEPKfZbDgAciwXRawMPKfZbDgAciwQYAAABibGVuZHNgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABgAAAGNvbG9yc2AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAdGV4Y29vcmTAAAAA+BaIQBIUjUDwDeG/53sRwfgWiECAm5a+EhSNwOd7EcHwDeG/gJuWvvgWiMDnexHB8A3hvxIUjUCIm5a+53sRwfgWiECIm5a+8A3hP8nzDsH4FohAEhSNQIiblj7J8w7B8A3hvxIUjUD4FohAyfMOwfAN4b+Im5a+EhSNQMnzDsESFI1A53sRwfAN4b/J8w7BiJuWvsnzDsHwDeE/53sRwRIUjcDJ8w7B+BaIQOd7EcGIm5Y+53sRwfgWiMDJ8w7BDQAAAG1hdGVyaWFsaW5kZXgYAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACQAAAGVkZ2VmbGFnc2AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+              "Data": "AQAAAAcAAAAIAAAAdG9wb2xvZ3nEAQAACAAAABgAAAAGAAAAAAAAAAIAAAAEAAAABgAAAAgAAAAKAAAADAAAAA4AAAABAAAAAQAAAAIAAAAAAAAAAAAAAAAAAAARAAAABQAAAAIAAAADAAAABAAAAAAAAAABAAAAAgAAABQAAAADAAAAAwAAAAUAAAAGAAAAAAAAAAIAAAAEAAAAFwAAAAQAAAAAAAAABwAAAAAAAAAAAAAAAwAAAAYAAAASAAAAAgAAAAUAAAAJAAAACgAAAAEAAAAEAAAACAAAABMAAAAEAAAABgAAAAsAAAAMAAAAAQAAAAUAAAAKAAAAFgAAAAMAAAAHAAAADQAAAA4AAAABAAAABgAAAAwAAAAVAAAABQAAAAQAAAAPAAAACAAAAAEAAAAHAAAADgAAABAAAAACAAAAAAAAABEAAAAHAAAAAgAAAAcAAAAQAAAADQAAAAUAAAAEAAAAEwAAAA8AAAACAAAAAwAAABIAAAAFAAAABAAAAAYAAAAVAAAACwAAAAMAAAABAAAAFAAAAAEAAAAFAAAAAgAAABcAAAADAAAAAwAAAAUAAAAWAAAACQAAAAQAAAAGAAAADgAAABIAAAAWAAAAFwAAABUAAAAJAAAAcG9zaXRpb25zYAAAAHRawMPKfZbDgAciQXRawEPKfZbDgAciQXRawEPKfZZDgAciQXRawMPKfZZDgAciQXRawMPKfZZDgAciwXRawEPKfZZDgAciwXRawEPKfZbDgAciwXRawMPKfZbDgAciwQYAAABibGVuZHNgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABgAAAGNvbG9yc2AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAdGV4Y29vcmTAAAAA+BaIQBIUjUDwDeG/53sRwfgWiECAm5a+EhSNwOd7EcHwDeG/gJuWvvgWiMDnexHB8A3hvxIUjUCIm5a+53sRwfgWiECIm5a+8A3hP8nzDsH4FohAEhSNQIiblj7J8w7B8A3hvxIUjUD4FohAyfMOwfAN4b+Im5a+EhSNQMnzDsESFI1A53sRwfAN4b/J8w7BiJuWvsnzDsHwDeE/53sRwRIUjcDJ8w7B+BaIQOd7EcGIm5Y+53sRwfgWiMDJ8w7BDQAAAG1hdGVyaWFsaW5kZXgYAAAAAAAAAAEAAAABAAAAAQAAAAEAAAABAAAACQAAAGVkZ2VmbGFnc2AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
               "Materials": [
-                "materials/sbox/wall/wall_brick_b_blend_dirt.vmat",
-                "materials/sbox/ceiling/ceiling_plaster_01.vmat"
+                "materials/sbox/ceiling/ceiling_plaster_01.vmat",
+                "materials/sbox/wall/wall_brick_b_blend_dirt.vmat"
               ]
             }
           },
@@ -3235,6 +3332,346 @@
         }
       ],
       "Children": []
+    },
+    {
+      "__guid": "0e24a912-decf-41eb-b79a-c696639c232c",
+      "__version": 2,
+      "__Prefab": {
+        "Id": "e0a13167-2429-48d8-ade3-ac8d73fdf5ea",
+        "Path": "prefabs/snow.prefab"
+      },
+      "__PrefabInstancePatch": {
+        "AddedObjects": [
+          {
+            "Id": {
+              "Type": "Component",
+              "IdValue": "536b9abb-17de-44b7-af06-2a19935053f4"
+            },
+            "Parent": {
+              "Type": "GameObject",
+              "IdValue": "6f2bce10-a33e-40e6-91fd-fba1c6b10913"
+            },
+            "PreviousElement": {
+              "Type": "Component",
+              "IdValue": "b8c3488f-19a2-47a3-86f9-4378597b743e"
+            },
+            "ContainerProperty": "Components",
+            "IsContainerArray": true,
+            "Data": {
+              "__type": "WeatherStormController",
+              "__guid": "536b9abb-17de-44b7-af06-2a19935053f4",
+              "__enabled": true,
+              "Flags": 0,
+              "BaseEmitRate": 120,
+              "BaseWindStrength": 25,
+              "CurrentGust": 0,
+              "EnableSwirl": true,
+              "GustRateMultiplier": 1.65,
+              "GustSpeed": 0.35,
+              "GustStrength": 50,
+              "ModulateEmitRate": true,
+              "OnComponentDestroy": null,
+              "OnComponentDisabled": null,
+              "OnComponentEnabled": null,
+              "OnComponentFixedUpdate": null,
+              "OnComponentStart": null,
+              "OnComponentUpdate": null,
+              "SwirlSpeed": 0.6,
+              "SwirlStrength": 12,
+              "WindDirection": "35,0.449999988,0"
+            }
+          }
+        ],
+        "RemovedObjects": [],
+        "PropertyOverrides": [
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "6f2bce10-a33e-40e6-91fd-fba1c6b10913"
+            },
+            "Property": "Name",
+            "Value": "Snow"
+          },
+          {
+            "Target": {
+              "Type": "GameObject",
+              "IdValue": "6f2bce10-a33e-40e6-91fd-fba1c6b10913"
+            },
+            "Property": "Position",
+            "Value": "727.892822,-109.94854,1354.3938"
+          }
+        ],
+        "MovedObjects": []
+      },
+      "__PrefabIdToInstanceId": {
+        "6f2bce10-a33e-40e6-91fd-fba1c6b10913": "0e24a912-decf-41eb-b79a-c696639c232c",
+        "59ba662b-2aa0-4ce5-a78f-d63e5f50cfc8": "0d71d565-6637-49f3-a3d2-c3390e14b2fb",
+        "b9a753b1-bdff-4127-b42a-9c9984cb932f": "6d5e82e5-f021-475d-8c6f-f23291bf6640",
+        "b8c3488f-19a2-47a3-86f9-4378597b743e": "1c7c5b71-f61e-40cf-ac71-757a3a7426b2"
+      }
+    },
+    {
+      "__guid": "3faa14f0-92d2-4bc0-8c07-1d56641df839",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "wind-indoors",
+      "Position": "600.506592,-105.133827,1250.7373",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.SoundPointComponent",
+          "__guid": "af8fedd6-4a3e-4f09-a307-eb51cd1b2c91",
+          "__enabled": true,
+          "Flags": 0,
+          "Distance": 512,
+          "DistanceAttenuation": false,
+          "DistanceAttenuationOverride": false,
+          "Falloff": [
+            {
+              "x": 0,
+              "y": 1,
+              "in": 3.1415927,
+              "out": -3.1415927,
+              "mode": "Mirrored"
+            },
+            {
+              "x": 1,
+              "y": 0,
+              "in": 0,
+              "out": 0,
+              "mode": "Mirrored"
+            }
+          ],
+          "Force2d": false,
+          "MaxRepeatTime": 1,
+          "MinRepeatTime": 1,
+          "OcclusionEnabled": true,
+          "OcclusionOverride": false,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Pitch": 1,
+          "PlayOnStart": true,
+          "Repeat": false,
+          "ReverbEnabled": true,
+          "ReverbOverride": false,
+          "SoundEvent": {
+            "Id": "181489ab-084c-4818-b85d-623b506365d1",
+            "Path": "sounds/subzero-studios/ambience/wind/wind-indoors.sound"
+          },
+          "SoundOverride": false,
+          "StopOnNew": false,
+          "TargetMixer": {
+            "Name": "unknown",
+            "Id": "00000000-0000-0000-0000-000000000000"
+          },
+          "Volume": 1
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "78dd2211-4be1-49ef-bcd0-9406642803bc",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Spot Light",
+      "Position": "328.298889,-249.544586,1202.90283",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "light_spot,light,light_point",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.PointLight",
+          "__guid": "0a79878d-383f-4f5c-b72f-9a2a7ebd4f3f",
+          "__enabled": true,
+          "Flags": 0,
+          "__version": 1,
+          "AnimationCurve": [
+            {
+              "x": 0,
+              "y": 0,
+              "in": 0,
+              "out": 0,
+              "mode": "Mirrored"
+            },
+            {
+              "x": 0.5,
+              "y": 1,
+              "in": 0,
+              "out": 0,
+              "mode": "Mirrored"
+            },
+            {
+              "x": 1,
+              "y": 0,
+              "in": 0,
+              "out": 0,
+              "mode": "Mirrored"
+            }
+          ],
+          "AnimationDuration": 2,
+          "AnimationEnabled": false,
+          "AnimationGradient": {
+            "blend": "Linear",
+            "color": [
+              {
+                "t": 0.5,
+                "c": "1,1,1,1"
+              }
+            ],
+            "alpha": []
+          },
+          "AnimationPattern": "Flicker",
+          "AnimationSpeed": 1,
+          "AnimationTimeOffset": 0,
+          "Attenuation": 3.7087913,
+          "BakeLightIndex": -1,
+          "ConstantAttenuation": 0,
+          "Contribution": "Diffuse, Transmissive",
+          "FogMode": "Enabled",
+          "FogStrength": 1,
+          "Intensity": 1,
+          "LightColor": "0.48372,0.48372,0.48372,1",
+          "LinearAttenuation": 0,
+          "MixedShadows": false,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Radius": 20,
+          "ShadowBias": 0,
+          "ShadowHardness": 0,
+          "Shadows": true,
+          "Temperature": 6500
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "d0611d61-c05e-43f6-8ce1-1c47953da1b6",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Spot Light (1)",
+      "Position": "332.657471,-249.544586,1202.90283",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "light_spot,light,light_point",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.PointLight",
+          "__guid": "221b64bc-3ab3-4a13-a668-3e33a8833d5f",
+          "__enabled": true,
+          "Flags": 0,
+          "__version": 1,
+          "AnimationCurve": [
+            {
+              "x": 0,
+              "y": 0,
+              "in": 0,
+              "out": 0,
+              "mode": "Mirrored"
+            },
+            {
+              "x": 0.5,
+              "y": 1,
+              "in": 0,
+              "out": 0,
+              "mode": "Mirrored"
+            },
+            {
+              "x": 1,
+              "y": 0,
+              "in": 0,
+              "out": 0,
+              "mode": "Mirrored"
+            }
+          ],
+          "AnimationDuration": 2,
+          "AnimationEnabled": false,
+          "AnimationGradient": {
+            "blend": "Linear",
+            "color": [
+              {
+                "t": 0.5,
+                "c": "1,1,1,1"
+              }
+            ],
+            "alpha": []
+          },
+          "AnimationPattern": "Flicker",
+          "AnimationSpeed": 1,
+          "AnimationTimeOffset": 0,
+          "Attenuation": 10,
+          "BakeLightIndex": -1,
+          "ConstantAttenuation": 0,
+          "Contribution": "Diffuse, Transmissive",
+          "FogMode": "Enabled",
+          "FogStrength": 1,
+          "Intensity": 1.4784945,
+          "LightColor": "0.48372,0.48372,0.48372,1",
+          "LinearAttenuation": 0,
+          "MixedShadows": false,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Radius": 14,
+          "ShadowBias": 0,
+          "ShadowHardness": 0,
+          "Shadows": true,
+          "Temperature": 6500
+        },
+        {
+          "__type": "LightFlicker",
+          "__guid": "04b66ab8-943d-4deb-8af9-2ee38ab2a41c",
+          "__enabled": true,
+          "Flags": 0,
+          "CalmMaxTime": 7,
+          "CalmMinTime": 2,
+          "FlickerSound": null,
+          "GlitchDurationMax": 0.9,
+          "GlitchDurationMin": 0.25,
+          "MaxIntensity": 1,
+          "MinIntensity": 0.08,
+          "Mode": "BrokenFluorescent",
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "SoundVolume": 0.35,
+          "Speed": 0.09999919
+        }
+      ],
+      "Children": []
     }
   ],
   "SceneProperties": {
@@ -3309,6 +3746,7 @@
     "gbonn.grassfloorblend#49287",
     "jase.carddebris_a_01#12111",
     "ricomdp.terrain_1#313693",
+    "subzerostudios.windindoors#130312",
     "tesssssssssst.untitled_14001021#35433"
   ],
   "__version": 3
