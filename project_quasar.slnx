@@ -5,14 +5,13 @@
   <Project Path="Code/project_quasar.csproj" />
   <Project Path="Editor/project_quasar.editor.csproj" />
   <Folder Name="/Tools/">
-    <Project Path="../launch/Steam/steamapps/common/sbox/addons/tools/Code/Base Editor Library.csproj" />
-    <Project Path="../launch/Steam/steamapps/common/sbox/editor/ActionGraph/Code/actiongraph.csproj" />
-    <Project Path="../launch/Steam/steamapps/common/sbox/editor/AnimGraph/Code/animgraph.csproj" />
-    <Project Path="../launch/Steam/steamapps/common/sbox/editor/AnimGraph/UnitTests/animgraph.unittest.csproj" />
-    <Project Path="../launch/Steam/steamapps/common/sbox/editor/DooEditor/Code/dooeditor.csproj" />
-    <Project Path="../launch/Steam/steamapps/common/sbox/editor/Hammer/Code/hammer.csproj" />
-    <Project Path="../launch/Steam/steamapps/common/sbox/editor/MovieMaker/Code/moviemaker.csproj" />
-    <Project Path="../launch/Steam/steamapps/common/sbox/editor/MovieMaker/UnitTests/moviemaker.unittest.csproj" />
-    <Project Path="../launch/Steam/steamapps/common/sbox/editor/ShaderGraph/Code/shadergraph.csproj" />
+    <Project Path="../../launch/Steam/steamapps/common/sbox/addons/tools/Code/Base Editor Library.csproj" />
+    <Project Path="../../launch/Steam/steamapps/common/sbox/editor/ActionGraph/Code/actiongraph.csproj" />
+    <Project Path="../../launch/Steam/steamapps/common/sbox/editor/AnimGraph/Code/animgraph.csproj" />
+    <Project Path="../../launch/Steam/steamapps/common/sbox/editor/AnimGraph/UnitTests/animgraph.unittest.csproj" />
+    <Project Path="../../launch/Steam/steamapps/common/sbox/editor/Hammer/Code/hammer.csproj" />
+    <Project Path="../../launch/Steam/steamapps/common/sbox/editor/MovieMaker/Code/moviemaker.csproj" />
+    <Project Path="../../launch/Steam/steamapps/common/sbox/editor/MovieMaker/UnitTests/moviemaker.unittest.csproj" />
+    <Project Path="../../launch/Steam/steamapps/common/sbox/editor/ShaderGraph/Code/shadergraph.csproj" />
   </Folder>
 </Solution>

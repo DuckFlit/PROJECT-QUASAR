@@ -1,6 +1,6 @@
 {
   "Source": "weapons/m4a1/animations/m4a1.ag",
-  "Job": "116c47d75d504228a8de283c317b6c38",
+  "Job": "0933595fd86949b3a8aff482efec5459",
   "Outputs": {
     "weapons/m4a1/animations/m4a1.ag_c": {
       "Size": 4503,
@@ -10,7 +10,7 @@
   },
   "Inputs": [
     {
-      "Path": "f:/project-quasar/assets/weapons/m4a1/animations/m4a1.ag",
+      "Path": "f:/ppp/project-quasar/assets/weapons/m4a1/animations/m4a1.ag",
       "Exists": true,
       "Checksum": 2757524056,
       "Size": 78844,
@@ -30,5 +30,5 @@
   },
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.6
+  "Seconds": 0.53
 }

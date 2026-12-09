@@ -1,16 +1,16 @@
 {
   "Source": "mats/riftaura.vmat",
-  "Job": "f2722f40029f4bc89afe1b741d7bb235",
+  "Job": "a512097e4e3d47e6a2ad76327d1065ff",
   "Outputs": {
     "mats/riftaura.vmat_c": {
-      "Size": 2870,
-      "Time": 639322659912621212,
-      "Hash": "7782ac06812c0b10"
+      "Size": 2544,
+      "Time": 639324116900736160,
+      "Hash": "a1aa27794819b7d1"
     }
   },
   "Inputs": [
     {
-      "Path": "f:/project-quasar/assets/mats/riftaura.vmat",
+      "Path": "f:/ppp/project-quasar/assets/mats/riftaura.vmat",
       "Exists": true,
       "Checksum": 533322876,
       "Size": 289,
@@ -25,16 +25,10 @@
       "Fingerprint": 1
     },
     {
-      "Compiler": "CompileMaterial",
-      "Data": 0,
-      "Name": "Material Compiler Version",
-      "Fingerprint": 26
-    },
-    {
-      "Compiler": "CompileMaterial",
-      "Data": 0,
-      "Name": "shaders/anomaly_aura.shader",
-      "Fingerprint": 0
+      "Compiler": "SlangMaterialCompiler",
+      "Data": 1119251391,
+      "Name": "2|F:/ppp/PROJECT-QUASAR/Assets/shaders/anomaly_aura.shader|8860aace||F:/ppp/PROJECT-QUASAR/Assets/|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\menu\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\addons\\tools\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\editor\\MovieMaker\\Assets|F:\\launch\\Steam\\steamapps\\common\\sbox\\core",
+      "Fingerprint": 2288036558
     }
   ],
   "Arguments": {
@@ -42,5 +36,5 @@
   },
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.11
+  "Seconds": 0.06
 }

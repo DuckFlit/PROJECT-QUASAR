@@ -1,0 +1,23 @@
+// THIS FILE IS AUTO-GENERATED
+
+Layer0
+{
+	shader "shaders/tarp_wind.shader"
+
+	//---- Material ----
+	g_flAmbientBoost "0.000"
+	g_flRoughnessValue "0.000"
+	g_vColorTint "[1.000000 1.000000 1.000000 0.000000]"
+	TextureColor "textures/brezent.jpg"
+	TextureTranslucency "materials/default/default_trans.tga"
+
+	//---- Rendering ----
+	g_bRenderBackfaces "1"
+
+	//---- Wind ----
+	g_flSagAmount "0.000"
+	g_flSpanWidth "100.000"
+	g_flWaveFrequency "0.010"
+	g_flWindStrength "8.581"
+	g_vWindDir "[-1.000 0.000 0.150]"
+}
