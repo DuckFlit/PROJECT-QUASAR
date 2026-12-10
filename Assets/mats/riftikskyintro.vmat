@@ -8,22 +8,26 @@ Layer0
 	F_DO_NOT_CAST_SHADOWS 1
 	F_RENDER_BACKFACES 1
 
-	//---- Color ----
-	TextureColor "materials/default/default_color.tga"
-	TextureTranslucency "materials/default/default_trans.tga"
-
-	//---- Rift Colors ----
-	g_vCoreColor "[0.011765 0.000000 0.031373 0.000000]"
-	g_vEdgeColorA "[1.000000 0.450980 0.101961 0.000000]"
-	g_vEdgeColorB "[0.850980 0.149020 1.000000 0.000000]"
+	//---- Rendering ----
+	g_bRenderBackfaces "1"
+	g_bTranslucent "1"
 
 	//---- Rift Control ----
-	g_flRiftGlitch "1.000"
-	g_flRiftOpen "0.000"
-	g_flRiftTime "0.000"
+	g_flRiftGlitch "0.000"
+	g_flRiftOpen "1.000"
+	g_flRiftPulse "0.000"
+
+	//---- Rift Palette ----
+	g_vAccentColor "[0.819608 0.419608 0.619608 0.000000]"
+	g_vDeepVoidColor "[0.011765 0.011765 0.027451 0.000000]"
+	g_vNebulaColor "[0.160784 0.109804 0.278431 0.000000]"
+	g_vRimColor "[0.721569 0.780392 0.921569 0.000000]"
 
 	//---- Rift Settings ----
-	g_flGlowIntensity "13.192"
-	g_flMaxWidth "0.450"
-	g_flWarpSpeed "2.400"
+	g_flEdgeIntensity "2.561"
+	g_flFractureAmount "0.901"
+	g_flMaxWidth "0.248"
+	g_flSpectralFringe "0.703"
+	g_flSpeed "1.007"
+	g_flVoidDepth "1.063"
 }

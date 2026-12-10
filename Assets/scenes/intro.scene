@@ -52,6 +52,7 @@
           "__guid": "0090681d-f831-49ed-8c26-4c71ba5d25a9",
           "__enabled": true,
           "Flags": 0,
+          "DrawShotGizmos": true,
           "IntroController": {
             "_type": "component",
             "component_id": "e43532ac-8ebc-4d8d-b1bc-b5f00848eb15",
@@ -73,18 +74,27 @@
                 "_type": "gameobject",
                 "go": "9fdb0d92-4ac7-4b48-9ea7-f4a94effeec8"
               },
+              "MidPoint": null,
               "EndPoint": {
                 "_type": "gameobject",
                 "go": "4ca14b3d-6b69-44fc-8a78-c433aff9f596"
               },
-              "LookAtTarget": null,
               "Ease": "Linear",
+              "LookAtTarget": null,
+              "StartLookAtOffset": "0,0,0",
+              "EndLookAtOffset": "0,0,0",
+              "StartLookAtWeight": 1,
+              "EndLookAtWeight": 1,
+              "UseKeyframeUpVector": false,
+              "PositionSmoothing": 0,
+              "RotationSmoothing": 8,
               "StartFov": 50,
               "EndFov": 44,
               "StartRoll": 0,
               "EndRoll": 0,
               "HandheldIntensity": 0.84883714,
-              "HandheldSpeed": 1.8282946
+              "HandheldSpeed": 1.8282946,
+              "HandheldPositionDrift": 0.35
             },
             {
               "Name": "Shot 2",
@@ -94,21 +104,30 @@
                 "_type": "gameobject",
                 "go": "fc05f673-d7fb-4ea3-be22-d5f6f7448b74"
               },
+              "MidPoint": null,
               "EndPoint": {
                 "_type": "gameobject",
                 "go": "79e1f946-d6f7-4ced-8bbd-fefee1045e3d"
               },
+              "Ease": "EaseInOutSine",
               "LookAtTarget": {
                 "_type": "gameobject",
                 "go": "4d11f2e9-df0a-41cf-91fd-cc8796c6c6e8"
               },
-              "Ease": "EaseInOutSine",
+              "StartLookAtOffset": "0,0,0",
+              "EndLookAtOffset": "0,0,0",
+              "StartLookAtWeight": 1,
+              "EndLookAtWeight": 1,
+              "UseKeyframeUpVector": false,
+              "PositionSmoothing": 0,
+              "RotationSmoothing": 8,
               "StartFov": 43.352715,
               "EndFov": 58.81783,
               "StartRoll": 8.527134,
               "EndRoll": 6.5891476,
               "HandheldIntensity": 0.25,
-              "HandheldSpeed": 0.85
+              "HandheldSpeed": 0.85,
+              "HandheldPositionDrift": 0.35
             },
             {
               "Name": "Shot3",
@@ -118,21 +137,30 @@
                 "_type": "gameobject",
                 "go": "f8dc31b6-2872-46b9-994e-e1347506335b"
               },
+              "MidPoint": null,
               "EndPoint": {
                 "_type": "gameobject",
                 "go": "e165e564-07f0-4982-8a31-6424ef07e7cd"
               },
+              "Ease": "EaseOutExpo",
               "LookAtTarget": {
                 "_type": "gameobject",
                 "go": "505a7c0c-4438-45eb-a1b5-cc31d81132d8"
               },
-              "Ease": "EaseOutCubic",
-              "StartFov": 50,
-              "EndFov": 71.337204,
+              "StartLookAtOffset": "-12590.0088,0,0",
+              "EndLookAtOffset": "8120.11719,0,0",
+              "StartLookAtWeight": 1,
+              "EndLookAtWeight": 1,
+              "UseKeyframeUpVector": false,
+              "PositionSmoothing": 2.6162791,
+              "RotationSmoothing": 8,
+              "StartFov": 57.344963,
+              "EndFov": 87.53876,
               "StartRoll": 3.488371,
-              "EndRoll": 7.751938,
-              "HandheldIntensity": 0.25,
-              "HandheldSpeed": 0.38488373
+              "EndRoll": 10.077518,
+              "HandheldIntensity": 0.43023252,
+              "HandheldSpeed": 0.8786822,
+              "HandheldPositionDrift": 0.8333334
             }
           ],
           "TargetCamera": {
@@ -407,7 +435,7 @@
               "TerrainHeight": 10000,
               "Materials": [
                 {
-                  "Id": "8eee2c3a-c4f6-4e42-81c9-dc146365439d",
+                  "Id": "794a06ca-6701-4bdc-8704-e6eca74bc5f9",
                   "Path": "terrains/sand.tmat"
                 },
                 {
@@ -4461,7 +4489,7 @@
           "IsStatic": true,
           "MaterialGroup": null,
           "Model": {
-            "Id": "2657e0fb-deb1-45e6-96f6-07a878307be1",
+            "Id": "203db69f-3b00-4c35-a90d-8294915a1b84",
             "Path": "vechicle/m1128s/stryker_m1128_merge_.vmdl"
           },
           "OnComponentDestroy": null,
@@ -4489,7 +4517,7 @@
           "MaterialOverride": null,
           "Materials": null,
           "Model": {
-            "Id": "2657e0fb-deb1-45e6-96f6-07a878307be1",
+            "Id": "203db69f-3b00-4c35-a90d-8294915a1b84",
             "Path": "vechicle/m1128s/stryker_m1128_merge_.vmdl"
           },
           "OnComponentDestroy": null,
@@ -4505,7 +4533,7 @@
             "AfterUILayer": false
           },
           "RenderType": "On",
-          "Tint": "1,1,1,1"
+          "Tint": "0.33488,0.30373,0.30373,1"
         },
         {
           "__type": "Sandbox.ModelCollider",
@@ -4517,7 +4545,7 @@
           "Friction": null,
           "IsTrigger": false,
           "Model": {
-            "Id": "2657e0fb-deb1-45e6-96f6-07a878307be1",
+            "Id": "203db69f-3b00-4c35-a90d-8294915a1b84",
             "Path": "vechicle/m1128s/stryker_m1128_merge_.vmdl"
           },
           "OnComponentDestroy": null,
@@ -4561,9 +4589,9 @@
       "__version": 2,
       "Flags": 0,
       "Name": "Plane Rift",
-      "Position": "394.717804,2117.229,4357.29883",
+      "Position": "394.747986,2117.229,23829.7109",
       "Rotation": "0.999999821,-4.37113776E-08,-7.74860382E-07,-3.86891921E-14",
-      "Scale": "77.5754318,23.3627014,1",
+      "Scale": "274.120636,82.3736343,1",
       "Tags": "",
       "Enabled": true,
       "NetworkMode": 2,
@@ -4599,11 +4627,11 @@
           "OnComponentUpdate": null,
           "RenderOptions": {
             "GameLayer": true,
-            "OverlayLayer": false,
+            "OverlayLayer": true,
             "BloomLayer": false,
             "AfterUILayer": false
           },
-          "RenderType": "Off",
+          "RenderType": "On",
           "Tint": "1,1,1,1"
         },
         {
@@ -4670,7 +4698,7 @@
       "__version": 2,
       "Flags": 0,
       "Name": "Shot3_end",
-      "Position": "2703.25513,2122.97656,1502.44531",
+      "Position": "5248.53516,2122.97656,1502.44531",
       "Rotation": "0,0,0,1",
       "Scale": "1,1,1",
       "Tags": "",
