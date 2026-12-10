@@ -109,6 +109,30 @@
               "EndRoll": 6.5891476,
               "HandheldIntensity": 0.25,
               "HandheldSpeed": 0.85
+            },
+            {
+              "Name": "Shot3",
+              "StartTime": 42,
+              "EndTime": 59,
+              "StartPoint": {
+                "_type": "gameobject",
+                "go": "f8dc31b6-2872-46b9-994e-e1347506335b"
+              },
+              "EndPoint": {
+                "_type": "gameobject",
+                "go": "e165e564-07f0-4982-8a31-6424ef07e7cd"
+              },
+              "LookAtTarget": {
+                "_type": "gameobject",
+                "go": "505a7c0c-4438-45eb-a1b5-cc31d81132d8"
+              },
+              "Ease": "EaseOutCubic",
+              "StartFov": 50,
+              "EndFov": 71.337204,
+              "StartRoll": 3.488371,
+              "EndRoll": 7.751938,
+              "HandheldIntensity": 0.25,
+              "HandheldSpeed": 0.38488373
             }
           ],
           "TargetCamera": {
@@ -224,10 +248,10 @@
           "SkipFadeDuration": 0.7,
           "SkipHintAlpha": 0,
           "Slides": [],
-          "TotalIntroDuration": 46,
+          "TotalIntroDuration": 106,
           "TrackFadeInDuration": 3.5,
           "TrackStartTime": 3,
-          "TrackVolume": 0.58104396,
+          "TrackVolume": 0.18543956,
           "UseDefaultPresetIfEmpty": true
         }
       ],
@@ -383,7 +407,7 @@
               "TerrainHeight": 10000,
               "Materials": [
                 {
-                  "Id": "8462f25e-7f1b-4184-af42-ad263049e0e5",
+                  "Id": "8eee2c3a-c4f6-4e42-81c9-dc146365439d",
                   "Path": "terrains/sand.tmat"
                 },
                 {
@@ -4437,7 +4461,7 @@
           "IsStatic": true,
           "MaterialGroup": null,
           "Model": {
-            "Id": "87eef303-740c-4024-ab1a-8ed5bffbb9af",
+            "Id": "2657e0fb-deb1-45e6-96f6-07a878307be1",
             "Path": "vechicle/m1128s/stryker_m1128_merge_.vmdl"
           },
           "OnComponentDestroy": null,
@@ -4465,7 +4489,7 @@
           "MaterialOverride": null,
           "Materials": null,
           "Model": {
-            "Id": "87eef303-740c-4024-ab1a-8ed5bffbb9af",
+            "Id": "2657e0fb-deb1-45e6-96f6-07a878307be1",
             "Path": "vechicle/m1128s/stryker_m1128_merge_.vmdl"
           },
           "OnComponentDestroy": null,
@@ -4493,7 +4517,7 @@
           "Friction": null,
           "IsTrigger": false,
           "Model": {
-            "Id": "87eef303-740c-4024-ab1a-8ed5bffbb9af",
+            "Id": "2657e0fb-deb1-45e6-96f6-07a878307be1",
             "Path": "vechicle/m1128s/stryker_m1128_merge_.vmdl"
           },
           "OnComponentDestroy": null,
@@ -4520,6 +4544,133 @@
       "Flags": 0,
       "Name": "cam_stryker_cent",
       "Position": "277.510254,2485.4502,99.3152771",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": []
+    },
+    {
+      "__guid": "505a7c0c-4438-45eb-a1b5-cc31d81132d8",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Plane Rift",
+      "Position": "394.717804,2117.229,4357.29883",
+      "Rotation": "0.999999821,-4.37113776E-08,-7.74860382E-07,-3.86891921E-14",
+      "Scale": "77.5754318,23.3627014,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.ModelRenderer",
+          "__guid": "cd7f2376-4469-4d95-a69f-bff67728737d",
+          "__enabled": true,
+          "Flags": 0,
+          "BodyGroups": 18446744073709551615,
+          "CreateAttachments": false,
+          "LightmapOffset": null,
+          "LodOverride": null,
+          "MaterialGroup": null,
+          "MaterialOverride": {
+            "Id": "277bc3b9-348e-440d-ae5b-9e2b71c903be",
+            "Path": "mats/riftikskyintro.vmat"
+          },
+          "Materials": null,
+          "Model": {
+            "Id": "00000000-0000-0000-306d-2b8df8010000",
+            "Path": "models/dev/plane.vmdl"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "RenderOptions": {
+            "GameLayer": true,
+            "OverlayLayer": false,
+            "BloomLayer": false,
+            "AfterUILayer": false
+          },
+          "RenderType": "Off",
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "SkyRiftController",
+          "__guid": "c4115b08-78d8-4dda-bc61-81c9a05403fe",
+          "__enabled": true,
+          "Flags": 0,
+          "BaseGlitch": 1,
+          "BaseRiftMaterial": {
+            "Id": "277bc3b9-348e-440d-ae5b-9e2b71c903be",
+            "Path": "mats/riftikskyintro.vmat"
+          },
+          "CurrentOpen": 0,
+          "CurrentRiftTime": 0,
+          "IntroController": {
+            "_type": "component",
+            "component_id": "e43532ac-8ebc-4d8d-b1bc-b5f00848eb15",
+            "go": "53db7697-1361-48cb-b00c-41f38dc0755b",
+            "component_type": "IntroSequenceController"
+          },
+          "MaxLightIntensity": 4,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OpeningGlitchBoost": 2.2,
+          "RiftFlashLight": null,
+          "RiftRenderer": {
+            "_type": "component",
+            "component_id": "cd7f2376-4469-4d95-a69f-bff67728737d",
+            "go": "505a7c0c-4438-45eb-a1b5-cc31d81132d8",
+            "component_type": "ModelRenderer"
+          },
+          "TearOpenDuration": 3.5,
+          "TearSound": null,
+          "TearSoundVolume": 1,
+          "TearStartTime": 42.5
+        }
+      ],
+      "Children": []
+    },
+    {
+      "__guid": "f8dc31b6-2872-46b9-994e-e1347506335b",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Shot3_start",
+      "Position": "-2127.70557,2122.97656,1502.44531",
+      "Rotation": "0,0,0,1",
+      "Scale": "1,1,1",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [],
+      "Children": []
+    },
+    {
+      "__guid": "e165e564-07f0-4982-8a31-6424ef07e7cd",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "Shot3_end",
+      "Position": "2703.25513,2122.97656,1502.44531",
       "Rotation": "0,0,0,1",
       "Scale": "1,1,1",
       "Tags": "",

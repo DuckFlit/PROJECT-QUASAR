@@ -4,7 +4,7 @@
   "Outputs": {
     "sounds/menu_radio/pirojok.sound_c": {
       "Size": 1268,
-      "Time": 639324228477456402,
+      "Time": 639325040884691260,
       "Hash": "3e27fdf204eeb019"
     }
   },
@@ -14,7 +14,7 @@
       "Exists": true,
       "Checksum": 1782115769,
       "Size": 1152,
-      "Time": 639324228477446374
+      "Time": 639325040884681248
     },
     {
       "Path": "f:/project-quasar/assets/sounds/menu_radio/pirojok.sound_d",

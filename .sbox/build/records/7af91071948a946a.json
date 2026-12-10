@@ -4,7 +4,7 @@
   "Outputs": {
     "sounds/ambient_sounds/pulse_test.sound_c": {
       "Size": 1253,
-      "Time": 639324228473976373,
+      "Time": 639325040880981250,
       "Hash": "11ebcc8fefd8d2e4"
     }
   },
@@ -14,7 +14,7 @@
       "Exists": true,
       "Checksum": 2571084860,
       "Size": 1081,
-      "Time": 639324228473976373
+      "Time": 639325040880951252
     },
     {
       "Path": "f:/project-quasar/assets/sounds/ambient_sounds/pulse_test.sound_d",

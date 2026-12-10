@@ -1,11 +1,11 @@
 {
   "Source": "roadtool2/textures/singlewhiteline/singlewhiteline_normal_jpg_29be461e.generated.vtex",
-  "Job": "59068b6f77e8463c881eca82eeb44c57",
+  "Job": "4adc68518ef2498992cabaf4278f5166",
   "Outputs": {
     "roadtool2/textures/singlewhiteline/singlewhiteline_normal_jpg_29be461e.generated.vtex_c": {
       "Size": 655948,
-      "Time": 639324229453248952,
-      "Hash": "63b1481dc7acc311"
+      "Time": 639325046461593643,
+      "Hash": "17b28d886737ce0b"
     }
   },
   "Inputs": [
@@ -14,28 +14,28 @@
       "Exists": true,
       "Checksum": 2143471552,
       "Size": 47,
-      "Time": 639324226713020911
+      "Time": 639325042473627355
     },
     {
       "Path": "f:/launch/steam/steamapps/common/sbox/core/materials/default/default_rough.tga.meta",
       "Exists": true,
-      "Checksum": 2272268674,
+      "Checksum": 737653275,
       "Size": 54,
-      "Time": 639324228991579430
+      "Time": 639325046129305390
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/textures/singlewhiteline/singlewhiteline_normal.jpg",
       "Exists": true,
       "Checksum": 1467739747,
       "Size": 424131,
-      "Time": 639324228480466411
+      "Time": 639325040888661256
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/textures/singlewhiteline/singlewhiteline_normal.jpg.meta",
       "Exists": true,
       "Checksum": 968973707,
       "Size": 54,
-      "Time": 639324228480476357
+      "Time": 639325040888681261
     }
   ],
   "Special": [
@@ -83,7 +83,7 @@
   },
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.52,
+  "Seconds": 0.93,
   "Input": "PCEtLSBkbXggZW5jb2Rpbmcga2V5dmFsdWVzMl9ub2lkcyAxIGZvcm1hdCB2dGV4IDEgLS0+CiJDRG1lVnRleCIKewoJIm1faW5wdXRUZXh0dXJlQXJyYXkiICJlbGVtZW50X2FycmF5IgoJWwoJCSJDRG1lSW5wdXRUZXh0dXJlIgoJCXsKCQkJIm1fbmFtZSIgInN0cmluZyIgIlRleHR1cmVOb3JtYWwiCgkJCSJtX2ZpbGVOYW1lIiAic3RyaW5nIiAicm9hZHRvb2wyL3RleHR1cmVzL3NpbmdsZXdoaXRlbGluZS9zaW5nbGV3aGl0ZWxpbmVfbm9ybWFsLmpwZyIKCQkJIm1fY29sb3JTcGFjZSIgInN0cmluZyIgImxpbmVhciIKCQkJIm1fZmlsZUV4dCIgInN0cmluZyIgIm5vcm1hbCIKCQkJIm1fbk1pbkJpdHNQZXJDaGFubmVsIiAiaW50IiAiOCIKCQkJIm1fdHlwZVN0cmluZyIgInN0cmluZyIgIjJEIgoJCQkibV9pbWFnZVByb2Nlc3NvckFycmF5IiAiZWxlbWVudF9hcnJheSIKCQkJWwoJCQkJIkNEbWVJbWFnZVByb2Nlc3NvciIKCQkJCXsKCQkJCQkibV9hbGdvcml0aG0iICJzdHJpbmciICJOb3JtYWxpemVOb3JtYWxzIgoJCQkJCSJtX3N0cmluZ0FyZyIgInN0cmluZyIgIiIKCQkJCQkibV92RmxvYXQ0QXJnIiAidmVjdG9yNCIgIjAgMCAwIDAiCgkJCQl9CgkJCV0KCQl9LAoJCSJDRG1lSW5wdXRUZXh0dXJlIgoJCXsKCQkJIm1fbmFtZSIgInN0cmluZyIgIlRleHR1cmVSb3VnaG5lc3MiCgkJCSJtX2ZpbGVOYW1lIiAic3RyaW5nIiAibWF0ZXJpYWxzL2RlZmF1bHQvZGVmYXVsdF9yb3VnaC50Z2EiCgkJCSJtX2NvbG9yU3BhY2UiICJzdHJpbmciICJsaW5lYXIiCgkJCSJtX2ZpbGVFeHQiICJzdHJpbmciICJyb3VnaCIKCQkJIm1fbk1pbkJpdHNQZXJDaGFubmVsIiAiaW50IiAiOCIKCQkJIm1fdHlwZVN0cmluZyIgInN0cmluZyIgIjJEIgoJCQkibV9pbWFnZVByb2Nlc3NvckFycmF5IiAiZWxlbWVudF9hcnJheSIKCQkJWwoJCQkJIkNEbWVJbWFnZVByb2Nlc3NvciIKCQkJCXsKCQkJCQkibV9hbGdvcml0aG0iICJzdHJpbmciICJJbnZlcnNlIgoJCQkJCSJtX3N0cmluZ0FyZyIgInN0cmluZyIgIiIKCQkJCQkibV92RmxvYXQ0QXJnIiAidmVjdG9yNCIgIjAgMCAwIDAiCgkJCQl9CgkJCV0KCQl9CgldCgkibV9vdXRwdXRUeXBlU3RyaW5nIiAic3RyaW5nIiAiMkQiCgkibV9vdXRwdXRGb3JtYXQiICJzdHJpbmciICJCQzciCgkibV9vdXRwdXRDbGVhckNvbG9yIiAidmVjdG9yNCIgIjAgMCAwIDAiCgkibV9uT3V0cHV0TWluRGltZW5zaW9uIiAiaW50IiAiMCIKCSJtX25PdXRwdXRNYXhEaW1lbnNpb24iICJpbnQiICIwIgoJIm1fdGV4dHVyZU91dHB1dENoYW5uZWxBcnJheSIgImVsZW1lbnRfYXJyYXkiCglbCgkJIkNEbWVUZXh0dXJlT3V0cHV0Q2hhbm5lbCIKCQl7CgkJCSJtX2lucHV0VGV4dHVyZUFycmF5IiAic3RyaW5nX2FycmF5IgoJCQlbCgkJCQkiVGV4dHVyZU5vcm1hbCIsCgkJCQkiVGV4dHVyZVJvdWdobmVzcyIKCQkJXQoJCQkibV9zcmNDaGFubmVscyIgInN0cmluZyIgInJnYmEiCgkJCSJtX2RzdENoYW5uZWxzIiAic3RyaW5nIiAicmdiYSIKCQkJIm1fbWlwQWxnb3JpdGhtIiAiQ0RtZUltYWdlUHJvY2Vzc29yIgoJCQl7CgkJCQkibV9hbGdvcml0aG0iICJzdHJpbmciICJIZW1pT2N0SXNvUm91Z2huZXNzX1JHX0IiCgkJCQkibV9zdHJpbmdBcmciICJzdHJpbmciICIiCgkJCQkibV92RmxvYXQ0QXJnIiAidmVjdG9yNCIgIjAgMCAwIDAiCgkJCX0KCQkJIm1fb3V0cHV0Q29sb3JTcGFjZSIgInN0cmluZyIgImxpbmVhciIKCQl9CgldCgkibV92Q2xhbXAiICJ2ZWN0b3IzIiAiMCAwIDAiCgkibV9iTm9Mb2QiICJib29sIiAiMCIKfQo=",
   "Fingerprint": 495000545
 }

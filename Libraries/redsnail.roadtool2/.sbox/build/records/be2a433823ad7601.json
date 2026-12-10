@@ -1,10 +1,10 @@
 {
   "Source": "ThirdParty/3dJungle/Dirt/Materials/Dirt.vmat",
-  "Job": "25b03b30dd374088a7ed0a5ec4e5f351",
+  "Job": "10d141019cd642aaa3f69af1a9cea1bc",
   "Outputs": {
     "thirdparty/3djungle/dirt/materials/dirt.vmat_c": {
       "Size": 3542,
-      "Time": 639324229509649061,
+      "Time": 639325046481903866,
       "Hash": "59130dd41b066ffb"
     }
   },
@@ -14,7 +14,7 @@
       "Exists": true,
       "Checksum": 256310273,
       "Size": 1046,
-      "Time": 639324228480486385
+      "Time": 639325040888681261
     }
   ],
   "Special": [
@@ -55,11 +55,11 @@
     },
     {
       "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_a57ae866.generated.vtex_c",
-      "Hash": "3fe61e18aab2cf04",
+      "Hash": "c633582b211d362f",
       "Output": "materials/default/default_color_tga_a57ae866.generated.vtex_c",
       "OrderOnly": false
     }
   ],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.03
+  "Seconds": 0.05
 }

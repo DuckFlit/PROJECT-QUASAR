@@ -1,0 +1,29 @@
+// THIS FILE IS AUTO-GENERATED
+
+Layer0
+{
+	shader "shaders/sky_rift.shader"
+
+	//---- Rendering ----
+	F_DO_NOT_CAST_SHADOWS 1
+	F_RENDER_BACKFACES 1
+
+	//---- Color ----
+	TextureColor "materials/default/default_color.tga"
+	TextureTranslucency "materials/default/default_trans.tga"
+
+	//---- Rift Colors ----
+	g_vCoreColor "[0.011765 0.000000 0.031373 0.000000]"
+	g_vEdgeColorA "[1.000000 0.450980 0.101961 0.000000]"
+	g_vEdgeColorB "[0.850980 0.149020 1.000000 0.000000]"
+
+	//---- Rift Control ----
+	g_flRiftGlitch "1.000"
+	g_flRiftOpen "0.000"
+	g_flRiftTime "0.000"
+
+	//---- Rift Settings ----
+	g_flGlowIntensity "13.192"
+	g_flMaxWidth "0.450"
+	g_flWarpSpeed "2.400"
+}

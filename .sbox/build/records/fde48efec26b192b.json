@@ -4,7 +4,7 @@
   "Outputs": {
     "prefabs/block.prefab_c": {
       "Size": 272683,
-      "Time": 639324228473766373,
+      "Time": 639325040880551309,
       "Hash": "6f916f9ad7903f9f"
     }
   },
@@ -14,7 +14,7 @@
       "Exists": true,
       "Checksum": 1252459791,
       "Size": 267412,
-      "Time": 639324228473756372
+      "Time": 639325040880541279
     },
     {
       "Path": "f:/project-quasar/assets/prefabs/block.prefab_d",

@@ -4,7 +4,7 @@
   "Outputs": {
     "weapons/m4a1/animations/m4a1_fire.ag_c": {
       "Size": 2882,
-      "Time": 639324228478296368,
+      "Time": 639325040886191290,
       "Hash": "e1a2ecad1bc543eb"
     }
   },
@@ -14,7 +14,7 @@
       "Exists": true,
       "Checksum": 3470235854,
       "Size": 12294,
-      "Time": 639324228478296368
+      "Time": 639325040886191290
     }
   ],
   "Special": [

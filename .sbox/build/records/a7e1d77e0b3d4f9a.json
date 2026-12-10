@@ -4,7 +4,7 @@
   "Outputs": {
     "gear/weapons/m4a1.weapon_c": {
       "Size": 2589,
-      "Time": 639324228473716397,
+      "Time": 639325040880501279,
       "Hash": "1eeca84f5548d55c"
     }
   },
@@ -14,7 +14,7 @@
       "Exists": true,
       "Checksum": 3919794876,
       "Size": 1991,
-      "Time": 639324228473716397
+      "Time": 639325040880501279
     },
     {
       "Path": "f:/project-quasar/assets/gear/weapons/m4a1.weapon_d",

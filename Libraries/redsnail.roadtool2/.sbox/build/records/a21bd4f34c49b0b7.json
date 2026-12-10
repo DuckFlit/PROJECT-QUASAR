@@ -1,10 +1,10 @@
 {
   "Source": "ThirdParty/StratoArt/Streetlight/Materials/Streetlight.vmat",
-  "Job": "b3ff93a437d6412eab70c072f6285ae0",
+  "Job": "803ae64e673d454296790842018f85c1",
   "Outputs": {
     "thirdparty/stratoart/streetlight/materials/streetlight.vmat_c": {
       "Size": 3550,
-      "Time": 639324229496363361,
+      "Time": 639325046480620382,
       "Hash": "aec698cb4e22c605"
     }
   },
@@ -14,7 +14,7 @@
       "Exists": true,
       "Checksum": 3585215804,
       "Size": 1078,
-      "Time": 639324228480976367
+      "Time": 639325040889391268
     }
   ],
   "Special": [
@@ -43,23 +43,23 @@
     },
     {
       "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\thirdparty\\stratoart\\streetlight\\textures\\streetlight_roughness_jpg_07e15be8.generated.vtex_c",
-      "Hash": "01409ca86532d63c",
+      "Hash": "b2842775f2d9abb0",
       "Output": "thirdparty/stratoart/streetlight/textures/streetlight_roughness_jpg_07e15be8.generated.vtex_c",
       "OrderOnly": false
     },
     {
       "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_ao_tga_5621c7bf.generated.vtex_c",
-      "Hash": "7e4cf256aa0c93ce",
+      "Hash": "1cc136f37376de5d",
       "Output": "materials/default/default_ao_tga_5621c7bf.generated.vtex_c",
       "OrderOnly": false
     },
     {
       "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_a57ae866.generated.vtex_c",
-      "Hash": "3fe61e18aab2cf04",
+      "Hash": "c633582b211d362f",
       "Output": "materials/default/default_color_tga_a57ae866.generated.vtex_c",
       "OrderOnly": false
     }
   ],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.05
+  "Seconds": 0.16
 }

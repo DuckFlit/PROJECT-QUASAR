@@ -4,7 +4,7 @@
   "Outputs": {
     "sounds/menu_radio/kletka.sound_c": {
       "Size": 1222,
-      "Time": 639324228475696450,
+      "Time": 639325040882731247,
       "Hash": "3de132e6ca7182e0"
     }
   },
@@ -14,7 +14,7 @@
       "Exists": true,
       "Checksum": 986759953,
       "Size": 1082,
-      "Time": 639324228475696450
+      "Time": 639325040882731247
     },
     {
       "Path": "f:/project-quasar/assets/sounds/menu_radio/kletka.sound_d",

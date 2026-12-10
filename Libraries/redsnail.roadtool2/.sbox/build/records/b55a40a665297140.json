@@ -1,10 +1,10 @@
 {
   "Source": "ThirdParty/RaphaelEscamilla/Mailbox/Models/mailbox.vmdl",
-  "Job": "89bd7ac1a2d7433daac85ccbae5561af",
+  "Job": "bac3257c39424e698aa80bec40240b66",
   "Outputs": {
     "thirdparty/raphaelescamilla/mailbox/models/mailbox.vmdl_c": {
       "Size": 92472,
-      "Time": 639324229512744290,
+      "Time": 639325046483938745,
       "Hash": "2f29ce220e101e2a"
     }
   },
@@ -14,14 +14,14 @@
       "Exists": true,
       "Checksum": 1724848033,
       "Size": 248720,
-      "Time": 639324228480936360
+      "Time": 639325040889331286
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/mailbox/models/mailbox.vmdl",
       "Exists": true,
       "Checksum": 4287173072,
       "Size": 3879,
-      "Time": 639324228480936360
+      "Time": 639325040889341325
     }
   ],
   "Special": [
@@ -53,5 +53,5 @@
     }
   ],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.08
+  "Seconds": 0.14
 }

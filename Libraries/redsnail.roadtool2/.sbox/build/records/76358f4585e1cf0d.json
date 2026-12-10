@@ -1,10 +1,10 @@
 {
   "Source": "RoadTool2/Scenes/Demo.scene",
-  "Job": "3488becc59ec405a843612de599af081",
+  "Job": "4ab266ac6f714a1f966b47a566a3de44",
   "Outputs": {
     "roadtool2/scenes/demo.scene_c": {
       "Size": 11111100,
-      "Time": 639324229505428514,
+      "Time": 639325046476807791,
       "Hash": "5757aa89a1c3f109"
     }
   },
@@ -14,14 +14,14 @@
       "Exists": true,
       "Checksum": 458421858,
       "Size": 1822795,
-      "Time": 639324228478656448
+      "Time": 639325040886591264
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/scenes/demo.scene_d",
       "Exists": true,
       "Checksum": 1219493452,
       "Size": 10088924,
-      "Time": 639324228478966362
+      "Time": 639325040886941234
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/scenes/demo_scene_data/baked.input",
@@ -42,5 +42,5 @@
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.08
+  "Seconds": 0.3
 }

@@ -1,11 +1,11 @@
 {
   "Source": "roadtool2/textures/doubleyellowlines/doubleyellowlines_normal_jpg_9c1fdaee.generated.vtex",
-  "Job": "909b0d60781f48efa83a495d22cc18ba",
+  "Job": "feef57520fce4bf482081b5ca9262cff",
   "Outputs": {
     "roadtool2/textures/doubleyellowlines/doubleyellowlines_normal_jpg_9c1fdaee.generated.vtex_c": {
       "Size": 957304,
-      "Time": 639324229334365769,
-      "Hash": "99cc5ca425ec1117"
+      "Time": 639325046439604082,
+      "Hash": "6f230c80e78673f5"
     }
   },
   "Inputs": [
@@ -14,28 +14,28 @@
       "Exists": true,
       "Checksum": 2143471552,
       "Size": 47,
-      "Time": 639324226713020911
+      "Time": 639325042473627355
     },
     {
       "Path": "f:/launch/steam/steamapps/common/sbox/core/materials/default/default_rough.tga.meta",
       "Exists": true,
-      "Checksum": 2272268674,
+      "Checksum": 737653275,
       "Size": 54,
-      "Time": 639324228991579430
+      "Time": 639325046129305390
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/textures/doubleyellowlines/doubleyellowlines_normal.jpg",
       "Exists": true,
       "Checksum": 1670083351,
       "Size": 945927,
-      "Time": 639324228480226361
+      "Time": 639325040888391260
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/textures/doubleyellowlines/doubleyellowlines_normal.jpg.meta",
       "Exists": true,
       "Checksum": 3851905342,
       "Size": 54,
-      "Time": 639324228480246387
+      "Time": 639325040888411299
     }
   ],
   "Special": [
@@ -83,7 +83,7 @@
   },
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.72,
+  "Seconds": 1.58,
   "Input": "PCEtLSBkbXggZW5jb2Rpbmcga2V5dmFsdWVzMl9ub2lkcyAxIGZvcm1hdCB2dGV4IDEgLS0+CiJDRG1lVnRleCIKewoJIm1faW5wdXRUZXh0dXJlQXJyYXkiICJlbGVtZW50X2FycmF5IgoJWwoJCSJDRG1lSW5wdXRUZXh0dXJlIgoJCXsKCQkJIm1fbmFtZSIgInN0cmluZyIgIlRleHR1cmVOb3JtYWwiCgkJCSJtX2ZpbGVOYW1lIiAic3RyaW5nIiAicm9hZHRvb2wyL3RleHR1cmVzL2RvdWJsZXllbGxvd2xpbmVzL2RvdWJsZXllbGxvd2xpbmVzX25vcm1hbC5qcGciCgkJCSJtX2NvbG9yU3BhY2UiICJzdHJpbmciICJsaW5lYXIiCgkJCSJtX2ZpbGVFeHQiICJzdHJpbmciICJub3JtYWwiCgkJCSJtX25NaW5CaXRzUGVyQ2hhbm5lbCIgImludCIgIjgiCgkJCSJtX3R5cGVTdHJpbmciICJzdHJpbmciICIyRCIKCQkJIm1faW1hZ2VQcm9jZXNzb3JBcnJheSIgImVsZW1lbnRfYXJyYXkiCgkJCVsKCQkJCSJDRG1lSW1hZ2VQcm9jZXNzb3IiCgkJCQl7CgkJCQkJIm1fYWxnb3JpdGhtIiAic3RyaW5nIiAiTm9ybWFsaXplTm9ybWFscyIKCQkJCQkibV9zdHJpbmdBcmciICJzdHJpbmciICIiCgkJCQkJIm1fdkZsb2F0NEFyZyIgInZlY3RvcjQiICIwIDAgMCAwIgoJCQkJfQoJCQldCgkJfSwKCQkiQ0RtZUlucHV0VGV4dHVyZSIKCQl7CgkJCSJtX25hbWUiICJzdHJpbmciICJUZXh0dXJlUm91Z2huZXNzIgoJCQkibV9maWxlTmFtZSIgInN0cmluZyIgIm1hdGVyaWFscy9kZWZhdWx0L2RlZmF1bHRfcm91Z2gudGdhIgoJCQkibV9jb2xvclNwYWNlIiAic3RyaW5nIiAibGluZWFyIgoJCQkibV9maWxlRXh0IiAic3RyaW5nIiAicm91Z2giCgkJCSJtX25NaW5CaXRzUGVyQ2hhbm5lbCIgImludCIgIjgiCgkJCSJtX3R5cGVTdHJpbmciICJzdHJpbmciICIyRCIKCQkJIm1faW1hZ2VQcm9jZXNzb3JBcnJheSIgImVsZW1lbnRfYXJyYXkiCgkJCVsKCQkJCSJDRG1lSW1hZ2VQcm9jZXNzb3IiCgkJCQl7CgkJCQkJIm1fYWxnb3JpdGhtIiAic3RyaW5nIiAiSW52ZXJzZSIKCQkJCQkibV9zdHJpbmdBcmciICJzdHJpbmciICIiCgkJCQkJIm1fdkZsb2F0NEFyZyIgInZlY3RvcjQiICIwIDAgMCAwIgoJCQkJfQoJCQldCgkJfQoJXQoJIm1fb3V0cHV0VHlwZVN0cmluZyIgInN0cmluZyIgIjJEIgoJIm1fb3V0cHV0Rm9ybWF0IiAic3RyaW5nIiAiQkM3IgoJIm1fb3V0cHV0Q2xlYXJDb2xvciIgInZlY3RvcjQiICIwIDAgMCAwIgoJIm1fbk91dHB1dE1pbkRpbWVuc2lvbiIgImludCIgIjAiCgkibV9uT3V0cHV0TWF4RGltZW5zaW9uIiAiaW50IiAiMCIKCSJtX3RleHR1cmVPdXRwdXRDaGFubmVsQXJyYXkiICJlbGVtZW50X2FycmF5IgoJWwoJCSJDRG1lVGV4dHVyZU91dHB1dENoYW5uZWwiCgkJewoJCQkibV9pbnB1dFRleHR1cmVBcnJheSIgInN0cmluZ19hcnJheSIKCQkJWwoJCQkJIlRleHR1cmVOb3JtYWwiLAoJCQkJIlRleHR1cmVSb3VnaG5lc3MiCgkJCV0KCQkJIm1fc3JjQ2hhbm5lbHMiICJzdHJpbmciICJyZ2JhIgoJCQkibV9kc3RDaGFubmVscyIgInN0cmluZyIgInJnYmEiCgkJCSJtX21pcEFsZ29yaXRobSIgIkNEbWVJbWFnZVByb2Nlc3NvciIKCQkJewoJCQkJIm1fYWxnb3JpdGhtIiAic3RyaW5nIiAiSGVtaU9jdElzb1JvdWdobmVzc19SR19CIgoJCQkJIm1fc3RyaW5nQXJnIiAic3RyaW5nIiAiIgoJCQkJIm1fdkZsb2F0NEFyZyIgInZlY3RvcjQiICIwIDAgMCAwIgoJCQl9CgkJCSJtX291dHB1dENvbG9yU3BhY2UiICJzdHJpbmciICJsaW5lYXIiCgkJfQoJXQoJIm1fdkNsYW1wIiAidmVjdG9yMyIgIjAgMCAwIgoJIm1fYk5vTG9kIiAiYm9vbCIgIjAiCn0K",
   "Fingerprint": 3118335934
 }

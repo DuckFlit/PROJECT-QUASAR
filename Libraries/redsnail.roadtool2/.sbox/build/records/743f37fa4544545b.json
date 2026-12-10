@@ -1,10 +1,10 @@
 {
   "Source": "ThirdParty/RaphaelEscamilla/BlueCityTrashCan/Prefabs/bluecitytrashcan.prefab",
-  "Job": "9ace9cc86d8f41fcab2b9a5026ec5bd5",
+  "Job": "5160a2de69b4444abba4fe74441ba5f3",
   "Outputs": {
     "thirdparty/raphaelescamilla/bluecitytrashcan/prefabs/bluecitytrashcan.prefab_c": {
       "Size": 2429,
-      "Time": 639324229507388510,
+      "Time": 639325046488739756,
       "Hash": "0672522e96ee6a04"
     }
   },
@@ -14,7 +14,7 @@
       "Exists": true,
       "Checksum": 2413310629,
       "Size": 2424,
-      "Time": 639324228480886370
+      "Time": 639325040889221265
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/bluecitytrashcan/prefabs/bluecitytrashcan.prefab_d",
@@ -35,5 +35,5 @@
   "Arguments": {},
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.02
+  "Seconds": 0.07
 }

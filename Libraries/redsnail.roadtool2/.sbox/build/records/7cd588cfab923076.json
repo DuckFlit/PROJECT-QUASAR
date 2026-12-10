@@ -1,10 +1,10 @@
 {
   "Source": "ThirdParty/ROH3D/FireHydrant/Materials/FireHydrant.vmat",
-  "Job": "9b543c8796a747eebc5861a52fbb8063",
+  "Job": "617ca7626ced4602af16855d7133fcf1",
   "Outputs": {
     "thirdparty/roh3d/firehydrant/materials/firehydrant.vmat_c": {
       "Size": 3545,
-      "Time": 639324229513054296,
+      "Time": 639325046482660480,
       "Hash": "635ea42a30a47aac"
     }
   },
@@ -14,7 +14,7 @@
       "Exists": true,
       "Checksum": 981771397,
       "Size": 1114,
-      "Time": 639324228480756387
+      "Time": 639325040888971269
     }
   ],
   "Special": [
@@ -55,11 +55,11 @@
     },
     {
       "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_a57ae866.generated.vtex_c",
-      "Hash": "3fe61e18aab2cf04",
+      "Hash": "c633582b211d362f",
       "Output": "materials/default/default_color_tga_a57ae866.generated.vtex_c",
       "OrderOnly": false
     }
   ],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.03
+  "Seconds": 0.07
 }

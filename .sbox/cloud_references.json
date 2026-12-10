@@ -1,77 +1,82 @@
 {
   "F:/PROJECT-QUASAR/Assets/sounds/menu_radio/in_the_end.sound": {
-    "WriteTime": "2026-12-09T14:20:47.4936473Z",
+    "WriteTime": "2026-12-10T12:54:48.1921301Z",
     "Length": 1163,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/thirdparty/raphaelescamilla/bluecitytrashcan/prefabs/bluecitytrashcan.prefab": {
-    "WriteTime": "2026-12-09T14:20:48.088637Z",
+    "WriteTime": "2026-12-10T12:54:48.9221265Z",
     "Length": 2424,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/gear/weapons/mp5.weapon": {
-    "WriteTime": "2026-12-09T14:20:47.3716397Z",
+    "WriteTime": "2026-12-10T12:54:48.0511315Z",
     "Length": 1906,
     "Packages": []
   },
+  "F:/PROJECT-QUASAR/Assets/sounds/music/intro_music_4.sound": {
+    "WriteTime": "2026-12-10T13:20:59.5419872Z",
+    "Length": 1067,
+    "Packages": []
+  },
   "F:/PROJECT-QUASAR/Assets/sprites/rain_dot.sprite": {
-    "WriteTime": "2026-12-09T14:20:47.820637Z",
-    "Length": 1525,
+    "WriteTime": "2026-12-10T12:54:48.6081256Z",
+    "Length": 1523,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/thirdparty/3djungle/grass/materials/grass.tmat": {
-    "WriteTime": "2026-12-09T14:20:48.0596399Z",
+    "WriteTime": "2026-12-10T12:54:48.8811258Z",
     "Length": 659,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/gear/weapons/m4a1.weapon": {
-    "WriteTime": "2026-12-09T14:20:47.3716397Z",
+    "WriteTime": "2026-12-10T12:54:48.0501279Z",
     "Length": 1991,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/scenes/minimal.scene": {
-    "WriteTime": "2026-12-09T14:20:47.3846374Z",
+    "WriteTime": "2026-12-10T12:54:48.0761295Z",
     "Length": 38645,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/bridges/railing_highway.bridg": {
-    "WriteTime": "2026-12-09T14:20:47.8596358Z",
+    "WriteTime": "2026-12-10T12:54:48.6521281Z",
     "Length": 752,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/nocrossings.road": {
-    "WriteTime": "2026-12-09T14:20:47.860636Z",
+    "WriteTime": "2026-12-10T12:54:48.6551331Z",
     "Length": 1567,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/props/streetlights.props": {
-    "WriteTime": "2026-12-09T14:20:47.8616353Z",
+    "WriteTime": "2026-12-10T12:54:48.6551331Z",
     "Length": 1670,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/thirdparty/roh3d/firehydrant/prefabs/firehydrant.prefab": {
-    "WriteTime": "2026-12-09T14:20:48.0806369Z",
+    "WriteTime": "2026-12-10T12:54:48.9031278Z",
     "Length": 2998,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/resource.terrain": {
-    "WriteTime": "2026-12-09T14:34:16.9707108Z",
+    "WriteTime": "2026-12-10T12:54:48.0561275Z",
     "Length": 862,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/highway.road": {
-    "WriteTime": "2026-12-09T14:20:47.860636Z",
+    "WriteTime": "2026-12-10T12:54:48.6541269Z",
     "Length": 1566,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/bridges/railing.bridg": {
-    "WriteTime": "2026-12-09T14:20:47.8596358Z",
+    "WriteTime": "2026-12-10T12:54:48.6521281Z",
     "Length": 682,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/scenes/menu.scene": {
-    "WriteTime": "2026-12-09T14:21:53.9572234Z",
-    "Length": 360263,
+    "WriteTime": "2026-12-10T13:18:33.7693722Z",
+    "Length": 364201,
     "Packages": [
       "blackbarrel.pallete#293212",
       "defqwop.militaryradio#205987",
@@ -94,10 +99,6 @@
       "facepunch.decalplaster03#440911",
       "facepunch.decalplaster04#440912",
       "facepunch.electricdouble01#441800",
-      "facepunch.graffiti_collection03#441118",
-      "facepunch.graffiti_scribble03#441133",
-      "facepunch.graffiti_smilie#441150",
-      "facepunch.graffiti_time#441152",
       "facepunch.leaves_pile_a5#442440",
       "frogpond.radio2#12959",
       "gbonn.grassfloorblend#49287",
@@ -108,134 +109,135 @@
     ]
   },
   "F:/PROJECT-QUASAR/Assets/sounds/menu_radio/leto.sound": {
-    "WriteTime": "2026-12-09T14:20:47.6636409Z",
+    "WriteTime": "2026-12-10T12:54:48.3791277Z",
     "Length": 1080,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/bridges/concrete_wall.bridg": {
-    "WriteTime": "2026-12-09T14:20:47.8586364Z",
+    "WriteTime": "2026-12-10T12:54:48.6511315Z",
     "Length": 683,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/entrance.road": {
-    "WriteTime": "2026-12-09T14:20:47.860636Z",
+    "WriteTime": "2026-12-10T12:54:48.6541269Z",
     "Length": 1352,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/sounds/music/intro_music.sound": {
-    "WriteTime": "2026-12-09T14:20:47.820637Z",
-    "Length": 1067,
+    "WriteTime": "2026-12-10T12:54:48.5501277Z",
+    "Length": 1065,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/scenes/demo.scene": {
-    "WriteTime": "2026-12-09T14:20:47.8656448Z",
+    "WriteTime": "2026-12-10T12:54:48.6591264Z",
     "Length": 1822795,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/scenes/intro.scene": {
-    "WriteTime": "2026-12-09T15:09:14.7523982Z",
-    "Length": 162658,
+    "WriteTime": "2026-12-10T14:18:10.571503Z",
+    "Length": 178031,
     "Packages": [
+      "mapperskai.stryker_m1128_merge_#27068",
       "sourceengine.sand#204523"
     ]
   },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/thirdparty/3djungle/dirt/materials/dirt.tmat": {
-    "WriteTime": "2026-12-09T14:20:48.0486385Z",
+    "WriteTime": "2026-12-10T12:54:48.8681261Z",
     "Length": 636,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/sounds/menu_radio/pirojok.sound": {
-    "WriteTime": "2026-12-09T14:20:47.7446374Z",
+    "WriteTime": "2026-12-10T12:54:48.4681248Z",
     "Length": 1152,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/sounds/menu_radio/kletka.sound": {
-    "WriteTime": "2026-12-09T14:20:47.569645Z",
+    "WriteTime": "2026-12-10T12:54:48.2731247Z",
     "Length": 1082,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/prefabs/block.prefab": {
-    "WriteTime": "2026-12-09T14:20:47.3756372Z",
+    "WriteTime": "2026-12-10T12:54:48.0541279Z",
     "Length": 267412,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/thirdparty/stratoart/streetlight/prefabs/streetlight.prefab": {
-    "WriteTime": "2026-12-09T14:20:48.1046377Z",
+    "WriteTime": "2026-12-10T12:54:48.9461321Z",
     "Length": 2391,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/sounds/ambient_sounds/pulse_test.sound": {
-    "WriteTime": "2026-12-09T14:20:47.3976373Z",
+    "WriteTime": "2026-12-10T12:54:48.0951252Z",
     "Length": 1081,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/parking/parking.park": {
-    "WriteTime": "2026-12-09T14:20:47.8596358Z",
+    "WriteTime": "2026-12-10T12:54:48.6521281Z",
     "Length": 339,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/sounds/menu_radio/hrizantemi.sound": {
-    "WriteTime": "2026-12-09T14:20:47.4296365Z",
+    "WriteTime": "2026-12-10T12:54:48.125124Z",
     "Length": 1086,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/city_street.road": {
-    "WriteTime": "2026-12-09T14:20:47.860636Z",
+    "WriteTime": "2026-12-10T12:54:48.6531318Z",
     "Length": 1648,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/dirt_road.road": {
-    "WriteTime": "2026-12-09T14:20:47.860636Z",
+    "WriteTime": "2026-12-10T12:54:48.6541269Z",
     "Length": 2108,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/thirdparty/raphaelescamilla/mailbox/prefabs/mailbox.prefab": {
-    "WriteTime": "2026-12-09T14:20:48.0946373Z",
+    "WriteTime": "2026-12-10T12:54:48.93513Z",
     "Length": 3031,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/bridges/highway.bridg": {
-    "WriteTime": "2026-12-09T14:20:47.8586364Z",
+    "WriteTime": "2026-12-10T12:54:48.6511315Z",
     "Length": 680,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/prefabs/snow.prefab": {
-    "WriteTime": "2026-12-09T14:20:47.3756372Z",
+    "WriteTime": "2026-12-10T12:54:48.0541279Z",
     "Length": 5449,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/scenes/test_range.scene": {
-    "WriteTime": "2026-12-09T14:20:47.385637Z",
+    "WriteTime": "2026-12-10T12:54:48.0761295Z",
     "Length": 80337,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/prefabs/player.prefab": {
-    "WriteTime": "2026-12-09T14:20:47.3766373Z",
+    "WriteTime": "2026-12-10T12:54:48.0551309Z",
     "Length": 10470,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/sounds/music/intro_music_3.sound": {
-    "WriteTime": "2026-12-09T15:16:22.7773652Z",
+    "WriteTime": "2026-12-10T12:54:48.6081256Z",
     "Length": 1067,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/country_road.road": {
-    "WriteTime": "2026-12-09T14:20:47.860636Z",
+    "WriteTime": "2026-12-10T12:54:48.6541269Z",
     "Length": 1536,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/sounds/music/intro_music_2.sound": {
-    "WriteTime": "2026-12-09T15:10:19.7444668Z",
+    "WriteTime": "2026-12-10T12:54:48.573127Z",
     "Length": 1072,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/asphalt.road": {
-    "WriteTime": "2026-12-09T14:20:47.8596358Z",
+    "WriteTime": "2026-12-10T12:54:48.6521281Z",
     "Length": 1418,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/terrains/demo.terrain": {
-    "WriteTime": "2026-12-09T14:20:47.8976363Z",
+    "WriteTime": "2026-12-10T12:54:48.6971247Z",
     "Length": 854,
     "Packages": []
   }

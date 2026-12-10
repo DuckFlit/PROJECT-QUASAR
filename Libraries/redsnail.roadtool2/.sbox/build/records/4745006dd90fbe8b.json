@@ -1,10 +1,10 @@
 {
   "Source": "roadtool2/textures/asphalt/asphalt_normal_png_f7fce84d.generated.vtex",
-  "Job": "e51f6363393d4850a984afefac985d3f",
+  "Job": "2cde9c9c51344fa69c9d20757e81cc86",
   "Outputs": {
     "roadtool2/textures/asphalt/asphalt_normal_png_f7fce84d.generated.vtex_c": {
       "Size": 5190949,
-      "Time": 639324229244420110,
+      "Time": 639325046387430435,
       "Hash": "959016067746c044"
     }
   },
@@ -14,28 +14,28 @@
       "Exists": true,
       "Checksum": 4052741124,
       "Size": 10593996,
-      "Time": 639324228479596416
+      "Time": 639325040887671268
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/textures/asphalt/asphalt_normal.png.meta",
       "Exists": true,
       "Checksum": 3602564321,
       "Size": 54,
-      "Time": 639324228479636353
+      "Time": 639325040887721303
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/textures/asphalt/asphalt_roughness.png",
       "Exists": true,
       "Checksum": 4044580583,
       "Size": 1543819,
-      "Time": 639324228479636353
+      "Time": 639325040887711256
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/textures/asphalt/asphalt_roughness.png.meta",
       "Exists": true,
       "Checksum": 3929794137,
       "Size": 54,
-      "Time": 639324228479636353
+      "Time": 639325040887721303
     }
   ],
   "Special": [
@@ -83,7 +83,7 @@
   },
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 3.56,
+  "Seconds": 8.43,
   "Input": "PCEtLSBkbXggZW5jb2Rpbmcga2V5dmFsdWVzMl9ub2lkcyAxIGZvcm1hdCB2dGV4IDEgLS0+CiJDRG1lVnRleCIKewoJIm1faW5wdXRUZXh0dXJlQXJyYXkiICJlbGVtZW50X2FycmF5IgoJWwoJCSJDRG1lSW5wdXRUZXh0dXJlIgoJCXsKCQkJIm1fbmFtZSIgInN0cmluZyIgIlRleHR1cmVOb3JtYWwiCgkJCSJtX2ZpbGVOYW1lIiAic3RyaW5nIiAicm9hZHRvb2wyL3RleHR1cmVzL2FzcGhhbHQvYXNwaGFsdF9ub3JtYWwucG5nIgoJCQkibV9jb2xvclNwYWNlIiAic3RyaW5nIiAibGluZWFyIgoJCQkibV9maWxlRXh0IiAic3RyaW5nIiAibm9ybWFsIgoJCQkibV9uTWluQml0c1BlckNoYW5uZWwiICJpbnQiICI4IgoJCQkibV90eXBlU3RyaW5nIiAic3RyaW5nIiAiMkQiCgkJCSJtX2ltYWdlUHJvY2Vzc29yQXJyYXkiICJlbGVtZW50X2FycmF5IgoJCQlbCgkJCQkiQ0RtZUltYWdlUHJvY2Vzc29yIgoJCQkJewoJCQkJCSJtX2FsZ29yaXRobSIgInN0cmluZyIgIk5vcm1hbGl6ZU5vcm1hbHMiCgkJCQkJIm1fc3RyaW5nQXJnIiAic3RyaW5nIiAiIgoJCQkJCSJtX3ZGbG9hdDRBcmciICJ2ZWN0b3I0IiAiMCAwIDAgMCIKCQkJCX0KCQkJXQoJCX0sCgkJIkNEbWVJbnB1dFRleHR1cmUiCgkJewoJCQkibV9uYW1lIiAic3RyaW5nIiAiVGV4dHVyZVJvdWdobmVzcyIKCQkJIm1fZmlsZU5hbWUiICJzdHJpbmciICJyb2FkdG9vbDIvdGV4dHVyZXMvYXNwaGFsdC9hc3BoYWx0X3JvdWdobmVzcy5wbmciCgkJCSJtX2NvbG9yU3BhY2UiICJzdHJpbmciICJsaW5lYXIiCgkJCSJtX2ZpbGVFeHQiICJzdHJpbmciICJyb3VnaCIKCQkJIm1fbk1pbkJpdHNQZXJDaGFubmVsIiAiaW50IiAiOCIKCQkJIm1fdHlwZVN0cmluZyIgInN0cmluZyIgIjJEIgoJCQkibV9pbWFnZVByb2Nlc3NvckFycmF5IiAiZWxlbWVudF9hcnJheSIKCQkJWwoJCQkJIkNEbWVJbWFnZVByb2Nlc3NvciIKCQkJCXsKCQkJCQkibV9hbGdvcml0aG0iICJzdHJpbmciICJJbnZlcnNlIgoJCQkJCSJtX3N0cmluZ0FyZyIgInN0cmluZyIgIiIKCQkJCQkibV92RmxvYXQ0QXJnIiAidmVjdG9yNCIgIjAgMCAwIDAiCgkJCQl9CgkJCV0KCQl9CgldCgkibV9vdXRwdXRUeXBlU3RyaW5nIiAic3RyaW5nIiAiMkQiCgkibV9vdXRwdXRGb3JtYXQiICJzdHJpbmciICJCQzciCgkibV9vdXRwdXRDbGVhckNvbG9yIiAidmVjdG9yNCIgIjAgMCAwIDAiCgkibV9uT3V0cHV0TWluRGltZW5zaW9uIiAiaW50IiAiMCIKCSJtX25PdXRwdXRNYXhEaW1lbnNpb24iICJpbnQiICIwIgoJIm1fdGV4dHVyZU91dHB1dENoYW5uZWxBcnJheSIgImVsZW1lbnRfYXJyYXkiCglbCgkJIkNEbWVUZXh0dXJlT3V0cHV0Q2hhbm5lbCIKCQl7CgkJCSJtX2lucHV0VGV4dHVyZUFycmF5IiAic3RyaW5nX2FycmF5IgoJCQlbCgkJCQkiVGV4dHVyZU5vcm1hbCIsCgkJCQkiVGV4dHVyZVJvdWdobmVzcyIKCQkJXQoJCQkibV9zcmNDaGFubmVscyIgInN0cmluZyIgInJnYmEiCgkJCSJtX2RzdENoYW5uZWxzIiAic3RyaW5nIiAicmdiYSIKCQkJIm1fbWlwQWxnb3JpdGhtIiAiQ0RtZUltYWdlUHJvY2Vzc29yIgoJCQl7CgkJCQkibV9hbGdvcml0aG0iICJzdHJpbmciICJIZW1pT2N0SXNvUm91Z2huZXNzX1JHX0IiCgkJCQkibV9zdHJpbmdBcmciICJzdHJpbmciICIiCgkJCQkibV92RmxvYXQ0QXJnIiAidmVjdG9yNCIgIjAgMCAwIDAiCgkJCX0KCQkJIm1fb3V0cHV0Q29sb3JTcGFjZSIgInN0cmluZyIgImxpbmVhciIKCQl9CgldCgkibV92Q2xhbXAiICJ2ZWN0b3IzIiAiMCAwIDAiCgkibV9iTm9Mb2QiICJib29sIiAiMCIKfQo=",
   "Fingerprint": 3403851263
 }

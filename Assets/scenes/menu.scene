@@ -608,7 +608,7 @@
           "IsStatic": true,
           "MaterialGroup": null,
           "Model": {
-            "Id": "ecee445e-dd71-4671-b72a-5a0cd673a7d9",
+            "Id": "d95ae072-34c5-43cf-b6ff-485188778c6f",
             "Path": "models/terrenos/terrain 1.vmdl"
           },
           "OnComponentDestroy": null,
@@ -634,12 +634,12 @@
           "LodOverride": null,
           "MaterialGroup": null,
           "MaterialOverride": {
-            "Id": "68a59862-0cce-4089-9000-cc2c43adfdc1",
+            "Id": "a6086d71-c3ad-4aa4-b0d4-653b8248d70a",
             "Path": "materials/grass floor blend.vmat"
           },
           "Materials": null,
           "Model": {
-            "Id": "ecee445e-dd71-4671-b72a-5a0cd673a7d9",
+            "Id": "d95ae072-34c5-43cf-b6ff-485188778c6f",
             "Path": "models/terrenos/terrain 1.vmdl"
           },
           "OnComponentDestroy": null,
@@ -667,7 +667,7 @@
           "Friction": null,
           "IsTrigger": false,
           "Model": {
-            "Id": "ecee445e-dd71-4671-b72a-5a0cd673a7d9",
+            "Id": "d95ae072-34c5-43cf-b6ff-485188778c6f",
             "Path": "models/terrenos/terrain 1.vmdl"
           },
           "OnComponentDestroy": null,
@@ -1611,7 +1611,7 @@
           "IsStatic": true,
           "MaterialGroup": null,
           "Model": {
-            "Id": "ece74e98-dcd9-43e2-8743-3001e8d5773d",
+            "Id": "08bb9013-458a-492e-abb2-fa18b2430197",
             "Path": "military assets/pallete/pallete.vmdl"
           },
           "OnComponentDestroy": null,
@@ -1639,7 +1639,7 @@
           "MaterialOverride": null,
           "Materials": null,
           "Model": {
-            "Id": "ece74e98-dcd9-43e2-8743-3001e8d5773d",
+            "Id": "08bb9013-458a-492e-abb2-fa18b2430197",
             "Path": "military assets/pallete/pallete.vmdl"
           },
           "OnComponentDestroy": null,
@@ -1667,7 +1667,7 @@
           "Friction": null,
           "IsTrigger": false,
           "Model": {
-            "Id": "ece74e98-dcd9-43e2-8743-3001e8d5773d",
+            "Id": "08bb9013-458a-492e-abb2-fa18b2430197",
             "Path": "military assets/pallete/pallete.vmdl"
           },
           "OnComponentDestroy": null,
@@ -1714,7 +1714,7 @@
           "IsStatic": true,
           "MaterialGroup": null,
           "Model": {
-            "Id": "23af08af-2cee-4a3f-bd81-0e0b2dda1b7a",
+            "Id": "20bf52d0-bc85-43eb-8465-8a737aeeb47c",
             "Path": "model/31/untitled_140.vmdl"
           },
           "OnComponentDestroy": null,
@@ -1742,7 +1742,7 @@
           "MaterialOverride": null,
           "Materials": null,
           "Model": {
-            "Id": "23af08af-2cee-4a3f-bd81-0e0b2dda1b7a",
+            "Id": "20bf52d0-bc85-43eb-8465-8a737aeeb47c",
             "Path": "model/31/untitled_140.vmdl"
           },
           "OnComponentDestroy": null,
@@ -1770,7 +1770,7 @@
           "Friction": null,
           "IsTrigger": false,
           "Model": {
-            "Id": "23af08af-2cee-4a3f-bd81-0e0b2dda1b7a",
+            "Id": "20bf52d0-bc85-43eb-8465-8a737aeeb47c",
             "Path": "model/31/untitled_140.vmdl"
           },
           "OnComponentDestroy": null,
@@ -1820,7 +1820,7 @@
           "MaterialOverride": null,
           "Materials": null,
           "Model": {
-            "Id": "7e7de1f5-7be7-40ca-829f-b325fc77f039",
+            "Id": "285669fe-b92b-4920-a130-c6b1138cd9f6",
             "Path": "models workshop/rtx/military_radio.vmdl"
           },
           "OnComponentDestroy": null,
@@ -1926,7 +1926,7 @@
           "IsStatic": true,
           "MaterialGroup": null,
           "Model": {
-            "Id": "752a60bb-492f-4f58-b493-5ea206007ff4",
+            "Id": "52c8d9db-ccdd-46eb-be5d-9f659bc94e78",
             "Path": "models/electronics/radio2/radio2.vmdl"
           },
           "OnComponentDestroy": null,
@@ -1954,7 +1954,7 @@
           "MaterialOverride": null,
           "Materials": null,
           "Model": {
-            "Id": "752a60bb-492f-4f58-b493-5ea206007ff4",
+            "Id": "52c8d9db-ccdd-46eb-be5d-9f659bc94e78",
             "Path": "models/electronics/radio2/radio2.vmdl"
           },
           "OnComponentDestroy": null,
@@ -2051,7 +2051,7 @@
           "__enabled": true,
           "Flags": 0,
           "ActionHint": "ЛКМ",
-          "ActionType": "QuitGame",
+          "ActionType": "CustomOnly",
           "CameraLerpSpeed": 5,
           "CameraTarget": null,
           "CustomClickSound": null,
@@ -2139,7 +2139,7 @@
           "Friction": null,
           "IsTrigger": false,
           "Model": {
-            "Id": "752a60bb-492f-4f58-b493-5ea206007ff4",
+            "Id": "52c8d9db-ccdd-46eb-be5d-9f659bc94e78",
             "Path": "models/electronics/radio2/radio2.vmdl"
           },
           "OnComponentDestroy": null,
@@ -2234,7 +2234,7 @@
               "Path": "models/props/debris/debris_cinderblock.vmdl"
             },
             {
-              "Id": "93b22946-5dd8-40d2-ad0d-7db9939b55dd",
+              "Id": "2bdd3662-f5ce-49a4-ad49-f231e32f1884",
               "Path": "cardboard_debris_a_01.vmdl"
             },
             {
@@ -3536,7 +3536,7 @@
           "ReverbEnabled": true,
           "ReverbOverride": false,
           "SoundEvent": {
-            "Id": "55f8b346-a2b3-4125-b2e2-b8480620b17d",
+            "Id": "bc0297d4-eca5-4927-a453-674681c50b1d",
             "Path": "sounds/subzero-studios/ambience/wind/wind-indoors.sound"
           },
           "SoundOverride": false,

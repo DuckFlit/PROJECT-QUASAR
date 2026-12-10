@@ -1,10 +1,10 @@
 {
   "Source": "RoadTool2/Materials/Asphalt.vmat",
-  "Job": "bf0d096764aa4505a67646c851ca9bd0",
+  "Job": "c13190fbb0d14a77834a67ed488c249d",
   "Outputs": {
     "roadtool2/materials/asphalt.vmat_c": {
       "Size": 3489,
-      "Time": 639324229505798492,
+      "Time": 639325046481280512,
       "Hash": "a07a81d0162eb6e7"
     }
   },
@@ -14,7 +14,7 @@
       "Exists": true,
       "Checksum": 3027739829,
       "Size": 1030,
-      "Time": 639324228478566361
+      "Time": 639325040886491298
     }
   ],
   "Special": [
@@ -55,11 +55,11 @@
     },
     {
       "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_a57ae866.generated.vtex_c",
-      "Hash": "3fe61e18aab2cf04",
+      "Hash": "c633582b211d362f",
       "Output": "materials/default/default_color_tga_a57ae866.generated.vtex_c",
       "OrderOnly": false
     }
   ],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.03
+  "Seconds": 0.18
 }

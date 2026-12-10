@@ -1,0 +1,89 @@
+{
+  "Source": "roadtool2/textures/asphalt/asphalt_normal_png_34d5f293.generated.vtex",
+  "Job": "162e371ac0014dd5b09f96f2cd60722d",
+  "Outputs": {
+    "roadtool2/textures/asphalt/asphalt_normal_png_34d5f293.generated.vtex_c": {
+      "Size": 5190949,
+      "Time": 639325068211674689,
+      "Hash": "cf6b995275a286c7"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/textures/asphalt/asphalt_normal.png",
+      "Exists": true,
+      "Checksum": 4052741124,
+      "Size": 10593996,
+      "Time": 639325040887671268
+    },
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/textures/asphalt/asphalt_normal.png.meta",
+      "Exists": true,
+      "Checksum": 3602564321,
+      "Size": 54,
+      "Time": 639325040887721303
+    },
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/textures/asphalt/asphalt_roughness.png",
+      "Exists": true,
+      "Checksum": 4044580583,
+      "Size": 1543819,
+      "Time": 639325040887711256
+    },
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/roadtool2/textures/asphalt/asphalt_roughness.png.meta",
+      "Exists": true,
+      "Checksum": 3929794137,
+      "Size": 54,
+      "Time": 639325040887721303
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "CompileTexture",
+      "Data": 0,
+      "Name": "Texture Compiler Version",
+      "Fingerprint": 19
+    },
+    {
+      "Compiler": "CompileTexture",
+      "Data": 0,
+      "Name": "Texture Compiler Version Image NormalizeNormals",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "CompileTexture",
+      "Data": 0,
+      "Name": "Texture Compiler Version Image Inverse",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "CompileTexture",
+      "Data": 0,
+      "Name": "Texture Compiler Version Mip HemiOctIsoRoughness_RG_B",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "CompileTexture",
+      "Data": 0,
+      "Name": "Texture Compiler Version Mip HemiOctAnisoRoughness",
+      "Fingerprint": 3
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null,
+    "fast": null,
+    "disableTextureRdo": null,
+    "minmipsize": null,
+    "maxmipsize": null,
+    "roadtool2/textures/asphalt/asphalt_normal.png": null,
+    "roadtool2/textures/asphalt/asphalt_roughness.png": null,
+    "etc": null,
+    "maxcompiledtextureres": null
+  },
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 7.1,
+  "Input": "PCEtLSBkbXggZW5jb2Rpbmcga2V5dmFsdWVzMl9ub2lkcyAxIGZvcm1hdCB2dGV4IDEgLS0+CiJDRG1lVnRleCIKewoJIm1faW5wdXRUZXh0dXJlQXJyYXkiICJlbGVtZW50X2FycmF5IgoJWwoJCSJDRG1lSW5wdXRUZXh0dXJlIgoJCXsKCQkJIm1fbmFtZSIgInN0cmluZyIgIlRleHR1cmVOb3JtYWxCIgoJCQkibV9maWxlTmFtZSIgInN0cmluZyIgInJvYWR0b29sMi90ZXh0dXJlcy9hc3BoYWx0L2FzcGhhbHRfbm9ybWFsLnBuZyIKCQkJIm1fY29sb3JTcGFjZSIgInN0cmluZyIgImxpbmVhciIKCQkJIm1fZmlsZUV4dCIgInN0cmluZyIgIm5vcm1hbCIKCQkJIm1fbk1pbkJpdHNQZXJDaGFubmVsIiAiaW50IiAiOCIKCQkJIm1fdHlwZVN0cmluZyIgInN0cmluZyIgIjJEIgoJCQkibV9pbWFnZVByb2Nlc3NvckFycmF5IiAiZWxlbWVudF9hcnJheSIKCQkJWwoJCQkJIkNEbWVJbWFnZVByb2Nlc3NvciIKCQkJCXsKCQkJCQkibV9hbGdvcml0aG0iICJzdHJpbmciICJOb3JtYWxpemVOb3JtYWxzIgoJCQkJCSJtX3N0cmluZ0FyZyIgInN0cmluZyIgIiIKCQkJCQkibV92RmxvYXQ0QXJnIiAidmVjdG9yNCIgIjAgMCAwIDAiCgkJCQl9CgkJCV0KCQl9LAoJCSJDRG1lSW5wdXRUZXh0dXJlIgoJCXsKCQkJIm1fbmFtZSIgInN0cmluZyIgIlRleHR1cmVSb3VnaG5lc3NCIgoJCQkibV9maWxlTmFtZSIgInN0cmluZyIgInJvYWR0b29sMi90ZXh0dXJlcy9hc3BoYWx0L2FzcGhhbHRfcm91Z2huZXNzLnBuZyIKCQkJIm1fY29sb3JTcGFjZSIgInN0cmluZyIgImxpbmVhciIKCQkJIm1fZmlsZUV4dCIgInN0cmluZyIgInJvdWdoIgoJCQkibV9uTWluQml0c1BlckNoYW5uZWwiICJpbnQiICI4IgoJCQkibV90eXBlU3RyaW5nIiAic3RyaW5nIiAiMkQiCgkJCSJtX2ltYWdlUHJvY2Vzc29yQXJyYXkiICJlbGVtZW50X2FycmF5IgoJCQlbCgkJCQkiQ0RtZUltYWdlUHJvY2Vzc29yIgoJCQkJewoJCQkJCSJtX2FsZ29yaXRobSIgInN0cmluZyIgIkludmVyc2UiCgkJCQkJIm1fc3RyaW5nQXJnIiAic3RyaW5nIiAiIgoJCQkJCSJtX3ZGbG9hdDRBcmciICJ2ZWN0b3I0IiAiMCAwIDAgMCIKCQkJCX0KCQkJXQoJCX0KCV0KCSJtX291dHB1dFR5cGVTdHJpbmciICJzdHJpbmciICIyRCIKCSJtX291dHB1dEZvcm1hdCIgInN0cmluZyIgIkJDNyIKCSJtX291dHB1dENsZWFyQ29sb3IiICJ2ZWN0b3I0IiAiMCAwIDAgMCIKCSJtX25PdXRwdXRNaW5EaW1lbnNpb24iICJpbnQiICIwIgoJIm1fbk91dHB1dE1heERpbWVuc2lvbiIgImludCIgIjAiCgkibV90ZXh0dXJlT3V0cHV0Q2hhbm5lbEFycmF5IiAiZWxlbWVudF9hcnJheSIKCVsKCQkiQ0RtZVRleHR1cmVPdXRwdXRDaGFubmVsIgoJCXsKCQkJIm1faW5wdXRUZXh0dXJlQXJyYXkiICJzdHJpbmdfYXJyYXkiCgkJCVsKCQkJCSJUZXh0dXJlTm9ybWFsQiIsCgkJCQkiVGV4dHVyZVJvdWdobmVzc0IiCgkJCV0KCQkJIm1fc3JjQ2hhbm5lbHMiICJzdHJpbmciICJyZ2JhIgoJCQkibV9kc3RDaGFubmVscyIgInN0cmluZyIgInJnYmEiCgkJCSJtX21pcEFsZ29yaXRobSIgIkNEbWVJbWFnZVByb2Nlc3NvciIKCQkJewoJCQkJIm1fYWxnb3JpdGhtIiAic3RyaW5nIiAiSGVtaU9jdElzb1JvdWdobmVzc19SR19CIgoJCQkJIm1fc3RyaW5nQXJnIiAic3RyaW5nIiAiIgoJCQkJIm1fdkZsb2F0NEFyZyIgInZlY3RvcjQiICIwIDAgMCAwIgoJCQl9CgkJCSJtX291dHB1dENvbG9yU3BhY2UiICJzdHJpbmciICJsaW5lYXIiCgkJfQoJXQoJIm1fdkNsYW1wIiAidmVjdG9yMyIgIjAgMCAwIgoJIm1fYk5vTG9kIiAiYm9vbCIgIjAiCn0K",
+  "Fingerprint": 141653963
+}

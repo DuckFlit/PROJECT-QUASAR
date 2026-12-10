@@ -1,10 +1,10 @@
 {
   "Source": "RoadTool2/Materials/LineWhite.vmat",
-  "Job": "412e82e7cac74162a72987700256fcc9",
+  "Job": "4cb509193ae345caa47391762116af62",
   "Outputs": {
     "roadtool2/materials/linewhite.vmat_c": {
       "Size": 3659,
-      "Time": 639324229515946277,
+      "Time": 639325046489557757,
       "Hash": "da251d444abcb3aa"
     }
   },
@@ -14,7 +14,7 @@
       "Exists": true,
       "Checksum": 2729699773,
       "Size": 1323,
-      "Time": 639324228478576460
+      "Time": 639325040886501251
     }
   ],
   "Special": [
@@ -43,23 +43,23 @@
     },
     {
       "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\roadtool2\\textures\\singlewhiteline\\singlewhiteline_normal_jpg_29be461e.generated.vtex_c",
-      "Hash": "63b1481dc7acc311",
+      "Hash": "17b28d886737ce0b",
       "Output": "roadtool2/textures/singlewhiteline/singlewhiteline_normal_jpg_29be461e.generated.vtex_c",
       "OrderOnly": false
     },
     {
       "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_ao_tga_5621c7bf.generated.vtex_c",
-      "Hash": "7e4cf256aa0c93ce",
+      "Hash": "1cc136f37376de5d",
       "Output": "materials/default/default_ao_tga_5621c7bf.generated.vtex_c",
       "OrderOnly": false
     },
     {
       "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_a57ae866.generated.vtex_c",
-      "Hash": "3fe61e18aab2cf04",
+      "Hash": "c633582b211d362f",
       "Output": "materials/default/default_color_tga_a57ae866.generated.vtex_c",
       "OrderOnly": false
     }
   ],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.02
+  "Seconds": 0.1
 }

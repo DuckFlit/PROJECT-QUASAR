@@ -1,10 +1,10 @@
 {
   "Source": "thirdparty/roh3d/firehydrant/textures/firehydrant_normal_jpg_d7a5982a.generated.vtex",
-  "Job": "cec04fe3abe046a5a02eb7a307c31205",
+  "Job": "ba7e51688c1447b283c752182a306c8f",
   "Outputs": {
     "thirdparty/roh3d/firehydrant/textures/firehydrant_normal_jpg_d7a5982a.generated.vtex_c": {
       "Size": 352124,
-      "Time": 639324229477366075,
+      "Time": 639325046474607802,
       "Hash": "be60731827c10534"
     }
   },
@@ -14,28 +14,28 @@
       "Exists": true,
       "Checksum": 1574118398,
       "Size": 194773,
-      "Time": 639324228480846359
+      "Time": 639325040889141278
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/roh3d/firehydrant/textures/firehydrant_normal.jpg.meta",
       "Exists": true,
       "Checksum": 2705134041,
       "Size": 54,
-      "Time": 639324228480856450
+      "Time": 639325040889141278
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/roh3d/firehydrant/textures/firehydrant_roughness.jpg",
       "Exists": true,
       "Checksum": 1193491347,
       "Size": 100476,
-      "Time": 639324228480846359
+      "Time": 639325040889141278
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/roh3d/firehydrant/textures/firehydrant_roughness.jpg.meta",
       "Exists": true,
       "Checksum": 116115535,
       "Size": 54,
-      "Time": 639324228480856450
+      "Time": 639325040889151286
     }
   ],
   "Special": [
@@ -83,7 +83,7 @@
   },
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.19,
+  "Seconds": 0.54,
   "Input": "PCEtLSBkbXggZW5jb2Rpbmcga2V5dmFsdWVzMl9ub2lkcyAxIGZvcm1hdCB2dGV4IDEgLS0+CiJDRG1lVnRleCIKewoJIm1faW5wdXRUZXh0dXJlQXJyYXkiICJlbGVtZW50X2FycmF5IgoJWwoJCSJDRG1lSW5wdXRUZXh0dXJlIgoJCXsKCQkJIm1fbmFtZSIgInN0cmluZyIgIlRleHR1cmVOb3JtYWwiCgkJCSJtX2ZpbGVOYW1lIiAic3RyaW5nIiAidGhpcmRwYXJ0eS9yb2gzZC9maXJlaHlkcmFudC90ZXh0dXJlcy9maXJlaHlkcmFudF9ub3JtYWwuanBnIgoJCQkibV9jb2xvclNwYWNlIiAic3RyaW5nIiAibGluZWFyIgoJCQkibV9maWxlRXh0IiAic3RyaW5nIiAibm9ybWFsIgoJCQkibV9uTWluQml0c1BlckNoYW5uZWwiICJpbnQiICI4IgoJCQkibV90eXBlU3RyaW5nIiAic3RyaW5nIiAiMkQiCgkJCSJtX2ltYWdlUHJvY2Vzc29yQXJyYXkiICJlbGVtZW50X2FycmF5IgoJCQlbCgkJCQkiQ0RtZUltYWdlUHJvY2Vzc29yIgoJCQkJewoJCQkJCSJtX2FsZ29yaXRobSIgInN0cmluZyIgIk5vcm1hbGl6ZU5vcm1hbHMiCgkJCQkJIm1fc3RyaW5nQXJnIiAic3RyaW5nIiAiIgoJCQkJCSJtX3ZGbG9hdDRBcmciICJ2ZWN0b3I0IiAiMCAwIDAgMCIKCQkJCX0KCQkJXQoJCX0sCgkJIkNEbWVJbnB1dFRleHR1cmUiCgkJewoJCQkibV9uYW1lIiAic3RyaW5nIiAiVGV4dHVyZVJvdWdobmVzcyIKCQkJIm1fZmlsZU5hbWUiICJzdHJpbmciICJ0aGlyZHBhcnR5L3JvaDNkL2ZpcmVoeWRyYW50L3RleHR1cmVzL2ZpcmVoeWRyYW50X3JvdWdobmVzcy5qcGciCgkJCSJtX2NvbG9yU3BhY2UiICJzdHJpbmciICJsaW5lYXIiCgkJCSJtX2ZpbGVFeHQiICJzdHJpbmciICJyb3VnaCIKCQkJIm1fbk1pbkJpdHNQZXJDaGFubmVsIiAiaW50IiAiOCIKCQkJIm1fdHlwZVN0cmluZyIgInN0cmluZyIgIjJEIgoJCQkibV9pbWFnZVByb2Nlc3NvckFycmF5IiAiZWxlbWVudF9hcnJheSIKCQkJWwoJCQkJIkNEbWVJbWFnZVByb2Nlc3NvciIKCQkJCXsKCQkJCQkibV9hbGdvcml0aG0iICJzdHJpbmciICJJbnZlcnNlIgoJCQkJCSJtX3N0cmluZ0FyZyIgInN0cmluZyIgIiIKCQkJCQkibV92RmxvYXQ0QXJnIiAidmVjdG9yNCIgIjAgMCAwIDAiCgkJCQl9CgkJCV0KCQl9CgldCgkibV9vdXRwdXRUeXBlU3RyaW5nIiAic3RyaW5nIiAiMkQiCgkibV9vdXRwdXRGb3JtYXQiICJzdHJpbmciICJCQzciCgkibV9vdXRwdXRDbGVhckNvbG9yIiAidmVjdG9yNCIgIjAgMCAwIDAiCgkibV9uT3V0cHV0TWluRGltZW5zaW9uIiAiaW50IiAiMCIKCSJtX25PdXRwdXRNYXhEaW1lbnNpb24iICJpbnQiICIwIgoJIm1fdGV4dHVyZU91dHB1dENoYW5uZWxBcnJheSIgImVsZW1lbnRfYXJyYXkiCglbCgkJIkNEbWVUZXh0dXJlT3V0cHV0Q2hhbm5lbCIKCQl7CgkJCSJtX2lucHV0VGV4dHVyZUFycmF5IiAic3RyaW5nX2FycmF5IgoJCQlbCgkJCQkiVGV4dHVyZU5vcm1hbCIsCgkJCQkiVGV4dHVyZVJvdWdobmVzcyIKCQkJXQoJCQkibV9zcmNDaGFubmVscyIgInN0cmluZyIgInJnYmEiCgkJCSJtX2RzdENoYW5uZWxzIiAic3RyaW5nIiAicmdiYSIKCQkJIm1fbWlwQWxnb3JpdGhtIiAiQ0RtZUltYWdlUHJvY2Vzc29yIgoJCQl7CgkJCQkibV9hbGdvcml0aG0iICJzdHJpbmciICJIZW1pT2N0SXNvUm91Z2huZXNzX1JHX0IiCgkJCQkibV9zdHJpbmdBcmciICJzdHJpbmciICIiCgkJCQkibV92RmxvYXQ0QXJnIiAidmVjdG9yNCIgIjAgMCAwIDAiCgkJCX0KCQkJIm1fb3V0cHV0Q29sb3JTcGFjZSIgInN0cmluZyIgImxpbmVhciIKCQl9CgldCgkibV92Q2xhbXAiICJ2ZWN0b3IzIiAiMCAwIDAiCgkibV9iTm9Mb2QiICJib29sIiAiMCIKfQo=",
   "Fingerprint": 3175579308
 }

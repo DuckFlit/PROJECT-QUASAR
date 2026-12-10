@@ -1,0 +1,89 @@
+{
+  "Source": "thirdparty/3djungle/dirt/textures/dirt_normal_jpg_8481c995.generated.vtex",
+  "Job": "aac4274949b74741ba0556b4a16c839a",
+  "Outputs": {
+    "thirdparty/3djungle/dirt/textures/dirt_normal_jpg_8481c995.generated.vtex_c": {
+      "Size": 318975,
+      "Time": 639325068236340414,
+      "Hash": "dab19b6e2a791da1"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_normal.jpg",
+      "Exists": true,
+      "Checksum": 3641363267,
+      "Size": 366696,
+      "Time": 639325040888791242
+    },
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_normal.jpg.meta",
+      "Exists": true,
+      "Checksum": 3128537729,
+      "Size": 54,
+      "Time": 639325040888801268
+    },
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_roughness.jpg",
+      "Exists": true,
+      "Checksum": 1330398191,
+      "Size": 70914,
+      "Time": 639325040888801268
+    },
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_roughness.jpg.meta",
+      "Exists": true,
+      "Checksum": 3076432999,
+      "Size": 54,
+      "Time": 639325040888801268
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "CompileTexture",
+      "Data": 0,
+      "Name": "Texture Compiler Version",
+      "Fingerprint": 19
+    },
+    {
+      "Compiler": "CompileTexture",
+      "Data": 0,
+      "Name": "Texture Compiler Version Image NormalizeNormals",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "CompileTexture",
+      "Data": 0,
+      "Name": "Texture Compiler Version Image Inverse",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "CompileTexture",
+      "Data": 0,
+      "Name": "Texture Compiler Version Mip HemiOctIsoRoughness_RG_B",
+      "Fingerprint": 1
+    },
+    {
+      "Compiler": "CompileTexture",
+      "Data": 0,
+      "Name": "Texture Compiler Version Mip HemiOctAnisoRoughness",
+      "Fingerprint": 3
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null,
+    "fast": null,
+    "disableTextureRdo": null,
+    "minmipsize": null,
+    "maxmipsize": null,
+    "thirdparty/3djungle/dirt/textures/dirt_normal.jpg": null,
+    "thirdparty/3djungle/dirt/textures/dirt_roughness.jpg": null,
+    "etc": null,
+    "maxcompiledtextureres": null
+  },
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 0.63,
+  "Input": "PCEtLSBkbXggZW5jb2Rpbmcga2V5dmFsdWVzMl9ub2lkcyAxIGZvcm1hdCB2dGV4IDEgLS0+CiJDRG1lVnRleCIKewoJIm1faW5wdXRUZXh0dXJlQXJyYXkiICJlbGVtZW50X2FycmF5IgoJWwoJCSJDRG1lSW5wdXRUZXh0dXJlIgoJCXsKCQkJIm1fbmFtZSIgInN0cmluZyIgIlRleHR1cmVOb3JtYWxCIgoJCQkibV9maWxlTmFtZSIgInN0cmluZyIgInRoaXJkcGFydHkvM2RqdW5nbGUvZGlydC90ZXh0dXJlcy9kaXJ0X25vcm1hbC5qcGciCgkJCSJtX2NvbG9yU3BhY2UiICJzdHJpbmciICJsaW5lYXIiCgkJCSJtX2ZpbGVFeHQiICJzdHJpbmciICJub3JtYWwiCgkJCSJtX25NaW5CaXRzUGVyQ2hhbm5lbCIgImludCIgIjgiCgkJCSJtX3R5cGVTdHJpbmciICJzdHJpbmciICIyRCIKCQkJIm1faW1hZ2VQcm9jZXNzb3JBcnJheSIgImVsZW1lbnRfYXJyYXkiCgkJCVsKCQkJCSJDRG1lSW1hZ2VQcm9jZXNzb3IiCgkJCQl7CgkJCQkJIm1fYWxnb3JpdGhtIiAic3RyaW5nIiAiTm9ybWFsaXplTm9ybWFscyIKCQkJCQkibV9zdHJpbmdBcmciICJzdHJpbmciICIiCgkJCQkJIm1fdkZsb2F0NEFyZyIgInZlY3RvcjQiICIwIDAgMCAwIgoJCQkJfQoJCQldCgkJfSwKCQkiQ0RtZUlucHV0VGV4dHVyZSIKCQl7CgkJCSJtX25hbWUiICJzdHJpbmciICJUZXh0dXJlUm91Z2huZXNzQiIKCQkJIm1fZmlsZU5hbWUiICJzdHJpbmciICJ0aGlyZHBhcnR5LzNkanVuZ2xlL2RpcnQvdGV4dHVyZXMvZGlydF9yb3VnaG5lc3MuanBnIgoJCQkibV9jb2xvclNwYWNlIiAic3RyaW5nIiAibGluZWFyIgoJCQkibV9maWxlRXh0IiAic3RyaW5nIiAicm91Z2giCgkJCSJtX25NaW5CaXRzUGVyQ2hhbm5lbCIgImludCIgIjgiCgkJCSJtX3R5cGVTdHJpbmciICJzdHJpbmciICIyRCIKCQkJIm1faW1hZ2VQcm9jZXNzb3JBcnJheSIgImVsZW1lbnRfYXJyYXkiCgkJCVsKCQkJCSJDRG1lSW1hZ2VQcm9jZXNzb3IiCgkJCQl7CgkJCQkJIm1fYWxnb3JpdGhtIiAic3RyaW5nIiAiSW52ZXJzZSIKCQkJCQkibV9zdHJpbmdBcmciICJzdHJpbmciICIiCgkJCQkJIm1fdkZsb2F0NEFyZyIgInZlY3RvcjQiICIwIDAgMCAwIgoJCQkJfQoJCQldCgkJfQoJXQoJIm1fb3V0cHV0VHlwZVN0cmluZyIgInN0cmluZyIgIjJEIgoJIm1fb3V0cHV0Rm9ybWF0IiAic3RyaW5nIiAiQkM3IgoJIm1fb3V0cHV0Q2xlYXJDb2xvciIgInZlY3RvcjQiICIwIDAgMCAwIgoJIm1fbk91dHB1dE1pbkRpbWVuc2lvbiIgImludCIgIjAiCgkibV9uT3V0cHV0TWF4RGltZW5zaW9uIiAiaW50IiAiMCIKCSJtX3RleHR1cmVPdXRwdXRDaGFubmVsQXJyYXkiICJlbGVtZW50X2FycmF5IgoJWwoJCSJDRG1lVGV4dHVyZU91dHB1dENoYW5uZWwiCgkJewoJCQkibV9pbnB1dFRleHR1cmVBcnJheSIgInN0cmluZ19hcnJheSIKCQkJWwoJCQkJIlRleHR1cmVOb3JtYWxCIiwKCQkJCSJUZXh0dXJlUm91Z2huZXNzQiIKCQkJXQoJCQkibV9zcmNDaGFubmVscyIgInN0cmluZyIgInJnYmEiCgkJCSJtX2RzdENoYW5uZWxzIiAic3RyaW5nIiAicmdiYSIKCQkJIm1fbWlwQWxnb3JpdGhtIiAiQ0RtZUltYWdlUHJvY2Vzc29yIgoJCQl7CgkJCQkibV9hbGdvcml0aG0iICJzdHJpbmciICJIZW1pT2N0SXNvUm91Z2huZXNzX1JHX0IiCgkJCQkibV9zdHJpbmdBcmciICJzdHJpbmciICIiCgkJCQkibV92RmxvYXQ0QXJnIiAidmVjdG9yNCIgIjAgMCAwIDAiCgkJCX0KCQkJIm1fb3V0cHV0Q29sb3JTcGFjZSIgInN0cmluZyIgImxpbmVhciIKCQl9CgldCgkibV92Q2xhbXAiICJ2ZWN0b3IzIiAiMCAwIDAiCgkibV9iTm9Mb2QiICJib29sIiAiMCIKfQo=",
+  "Fingerprint": 3361130352
+}

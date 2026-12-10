@@ -1,0 +1,71 @@
+{
+  "Source": "thirdparty/3djungle/dirt/textures/dirt_basecolor_jpg_6cbd49b3.generated.vtex",
+  "Job": "a12c998caf8b48528e0680cf9ac97d7f",
+  "Outputs": {
+    "thirdparty/3djungle/dirt/textures/dirt_basecolor_jpg_6cbd49b3.generated.vtex_c": {
+      "Size": 1247124,
+      "Time": 639325068242020745,
+      "Hash": "faa845d75bd01de1"
+    }
+  },
+  "Inputs": [
+    {
+      "Path": "f:/launch/steam/steamapps/common/sbox/core/materials/default/default.tga",
+      "Exists": true,
+      "Checksum": 2143471552,
+      "Size": 47,
+      "Time": 639325042473807460
+    },
+    {
+      "Path": "f:/launch/steam/steamapps/common/sbox/core/materials/default/default.tga.meta",
+      "Exists": true,
+      "Checksum": 3290263392,
+      "Size": 54,
+      "Time": 639325046129015377
+    },
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_basecolor.jpg",
+      "Exists": true,
+      "Checksum": 2627804000,
+      "Size": 727194,
+      "Time": 639325040888731274
+    },
+    {
+      "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_basecolor.jpg.meta",
+      "Exists": true,
+      "Checksum": 586889523,
+      "Size": 54,
+      "Time": 639325040888801268
+    }
+  ],
+  "Special": [
+    {
+      "Compiler": "CompileTexture",
+      "Data": 0,
+      "Name": "Texture Compiler Version",
+      "Fingerprint": 19
+    },
+    {
+      "Compiler": "CompileTexture",
+      "Data": 0,
+      "Name": "Texture Compiler Version Mip Box",
+      "Fingerprint": 1
+    }
+  ],
+  "Arguments": {
+    "___OverrideInputData___": null,
+    "fast": null,
+    "disableTextureRdo": null,
+    "minmipsize": null,
+    "maxmipsize": null,
+    "thirdparty/3djungle/dirt/textures/dirt_basecolor.jpg": null,
+    "materials/default/default.tga": null,
+    "etc": null,
+    "maxcompiledtextureres": null
+  },
+  "Prerequisites": [],
+  "ChangedWhileCompiling": false,
+  "Seconds": 1.21,
+  "Input": "PCEtLSBkbXggZW5jb2Rpbmcga2V5dmFsdWVzMl9ub2lkcyAxIGZvcm1hdCB2dGV4IDEgLS0+CiJDRG1lVnRleCIKewoJIm1faW5wdXRUZXh0dXJlQXJyYXkiICJlbGVtZW50X2FycmF5IgoJWwoJCSJDRG1lSW5wdXRUZXh0dXJlIgoJCXsKCQkJIm1fbmFtZSIgInN0cmluZyIgIlRleHR1cmVDb2xvckIiCgkJCSJtX2ZpbGVOYW1lIiAic3RyaW5nIiAidGhpcmRwYXJ0eS8zZGp1bmdsZS9kaXJ0L3RleHR1cmVzL2RpcnRfYmFzZWNvbG9yLmpwZyIKCQkJIm1fY29sb3JTcGFjZSIgInN0cmluZyIgInNyZ2IiCgkJCSJtX2ZpbGVFeHQiICJzdHJpbmciICJjb2xvciIKCQkJIm1fbk1pbkJpdHNQZXJDaGFubmVsIiAiaW50IiAiOCIKCQkJIm1fdHlwZVN0cmluZyIgInN0cmluZyIgIjJEIgoJCQkibV9pbWFnZVByb2Nlc3NvckFycmF5IiAiZWxlbWVudF9hcnJheSIKCQkJWwoJCQkJIkNEbWVJbWFnZVByb2Nlc3NvciIKCQkJCXsKCQkJCQkibV9hbGdvcml0aG0iICJzdHJpbmciICIiCgkJCQkJIm1fc3RyaW5nQXJnIiAic3RyaW5nIiAiIgoJCQkJCSJtX3ZGbG9hdDRBcmciICJ2ZWN0b3I0IiAiMCAwIDAgMCIKCQkJCX0KCQkJXQoJCX0sCgkJIkNEbWVJbnB1dFRleHR1cmUiCgkJewoJCQkibV9uYW1lIiAic3RyaW5nIiAiVGV4dHVyZVRpbnRNYXNrQiIKCQkJIm1fZmlsZU5hbWUiICJzdHJpbmciICJtYXRlcmlhbHMvZGVmYXVsdC9kZWZhdWx0LnRnYSIKCQkJIm1fY29sb3JTcGFjZSIgInN0cmluZyIgImxpbmVhciIKCQkJIm1fZmlsZUV4dCIgInN0cmluZyIgInRpbnQiCgkJCSJtX25NaW5CaXRzUGVyQ2hhbm5lbCIgImludCIgIjgiCgkJCSJtX3R5cGVTdHJpbmciICJzdHJpbmciICIyRCIKCQkJIm1faW1hZ2VQcm9jZXNzb3JBcnJheSIgImVsZW1lbnRfYXJyYXkiCgkJCVsKCQkJCSJDRG1lSW1hZ2VQcm9jZXNzb3IiCgkJCQl7CgkJCQkJIm1fYWxnb3JpdGhtIiAic3RyaW5nIiAiIgoJCQkJCSJtX3N0cmluZ0FyZyIgInN0cmluZyIgIiIKCQkJCQkibV92RmxvYXQ0QXJnIiAidmVjdG9yNCIgIjAgMCAwIDAiCgkJCQl9CgkJCV0KCQl9CgldCgkibV9vdXRwdXRUeXBlU3RyaW5nIiAic3RyaW5nIiAiMkQiCgkibV9vdXRwdXRGb3JtYXQiICJzdHJpbmciICJCQzciCgkibV9vdXRwdXRDbGVhckNvbG9yIiAidmVjdG9yNCIgIjAgMCAwIDAiCgkibV9uT3V0cHV0TWluRGltZW5zaW9uIiAiaW50IiAiMCIKCSJtX25PdXRwdXRNYXhEaW1lbnNpb24iICJpbnQiICIwIgoJIm1fdGV4dHVyZU91dHB1dENoYW5uZWxBcnJheSIgImVsZW1lbnRfYXJyYXkiCglbCgkJIkNEbWVUZXh0dXJlT3V0cHV0Q2hhbm5lbCIKCQl7CgkJCSJtX2lucHV0VGV4dHVyZUFycmF5IiAic3RyaW5nX2FycmF5IgoJCQlbCgkJCQkiVGV4dHVyZUNvbG9yQiIKCQkJXQoJCQkibV9zcmNDaGFubmVscyIgInN0cmluZyIgInJnYiIKCQkJIm1fZHN0Q2hhbm5lbHMiICJzdHJpbmciICJyZ2IiCgkJCSJtX21pcEFsZ29yaXRobSIgIkNEbWVJbWFnZVByb2Nlc3NvciIKCQkJewoJCQkJIm1fYWxnb3JpdGhtIiAic3RyaW5nIiAiQm94IgoJCQkJIm1fc3RyaW5nQXJnIiAic3RyaW5nIiAiIgoJCQkJIm1fdkZsb2F0NEFyZyIgInZlY3RvcjQiICIwIDAgMCAwIgoJCQl9CgkJCSJtX291dHB1dENvbG9yU3BhY2UiICJzdHJpbmciICJzcmdiIgoJCX0sCgkJIkNEbWVUZXh0dXJlT3V0cHV0Q2hhbm5lbCIKCQl7CgkJCSJtX2lucHV0VGV4dHVyZUFycmF5IiAic3RyaW5nX2FycmF5IgoJCQlbCgkJCQkiVGV4dHVyZVRpbnRNYXNrQiIKCQkJXQoJCQkibV9zcmNDaGFubmVscyIgInN0cmluZyIgInIiCgkJCSJtX2RzdENoYW5uZWxzIiAic3RyaW5nIiAiYSIKCQkJIm1fbWlwQWxnb3JpdGhtIiAiQ0RtZUltYWdlUHJvY2Vzc29yIgoJCQl7CgkJCQkibV9hbGdvcml0aG0iICJzdHJpbmciICJCb3giCgkJCQkibV9zdHJpbmdBcmciICJzdHJpbmciICIiCgkJCQkibV92RmxvYXQ0QXJnIiAidmVjdG9yNCIgIjAgMCAwIDAiCgkJCX0KCQkJIm1fb3V0cHV0Q29sb3JTcGFjZSIgInN0cmluZyIgImxpbmVhciIKCQl9CgldCgkibV92Q2xhbXAiICJ2ZWN0b3IzIiAiMCAwIDAiCgkibV9iTm9Mb2QiICJib29sIiAiMCIKfQo=",
+  "Fingerprint": 998005216
+}

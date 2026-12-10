@@ -4,7 +4,7 @@
   "Outputs": {
     "scenes/minimal.scene_c": {
       "Size": 25168,
-      "Time": 639324228473856370,
+      "Time": 639325040880761295,
       "Hash": "7fcbfbd345c92390"
     }
   },
@@ -14,7 +14,7 @@
       "Exists": true,
       "Checksum": 3976698380,
       "Size": 38645,
-      "Time": 639324228473846374
+      "Time": 639325040880761295
     },
     {
       "Path": "f:/project-quasar/assets/scenes/minimal.scene_d",

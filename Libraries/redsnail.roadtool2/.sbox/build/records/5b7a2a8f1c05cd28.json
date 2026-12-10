@@ -1,10 +1,10 @@
 {
   "Source": "ThirdParty/RaphaelEscamilla/BlueCityTrashCan/Materials/BlueCityTrashCan.vmat",
-  "Job": "46653c699dfb480da961793f11fb2cfb",
+  "Job": "c72e27a108684d628a1bf83794c3b928",
   "Outputs": {
     "thirdparty/raphaelescamilla/bluecitytrashcan/materials/bluecitytrashcan.vmat_c": {
       "Size": 3704,
-      "Time": 639324229509959067,
+      "Time": 639325046482415270,
       "Hash": "8a86a5e70724baea"
     }
   },
@@ -14,7 +14,7 @@
       "Exists": true,
       "Checksum": 1355025455,
       "Size": 1268,
-      "Time": 639324228480856450
+      "Time": 639325040889151286
     }
   ],
   "Special": [
@@ -55,11 +55,11 @@
     },
     {
       "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_a57ae866.generated.vtex_c",
-      "Hash": "3fe61e18aab2cf04",
+      "Hash": "c633582b211d362f",
       "Output": "materials/default/default_color_tga_a57ae866.generated.vtex_c",
       "OrderOnly": false
     }
   ],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.03
+  "Seconds": 0.08
 }

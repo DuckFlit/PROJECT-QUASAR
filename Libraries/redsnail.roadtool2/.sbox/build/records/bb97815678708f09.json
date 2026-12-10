@@ -1,10 +1,10 @@
 {
   "Source": "RoadTool2/Materials/CrossingStrip.vmat",
-  "Job": "fa3920ee60274c6086516364b234dbe4",
+  "Job": "1632d60c4b8b4b86a3bd75b468f43952",
   "Outputs": {
     "roadtool2/materials/crossingstrip.vmat_c": {
       "Size": 3658,
-      "Time": 639324229506608491,
+      "Time": 639325046481000406,
       "Hash": "f0e3d38adb7bd2c7"
     }
   },
@@ -14,7 +14,7 @@
       "Exists": true,
       "Checksum": 3093510206,
       "Size": 1298,
-      "Time": 639324228478576460
+      "Time": 639325040886501251
     }
   ],
   "Special": [
@@ -43,23 +43,23 @@
     },
     {
       "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\roadtool2\\textures\\crossing\\crossingstrip_normal_jpg_1a7b70f1.generated.vtex_c",
-      "Hash": "54b237b38c7da8ba",
+      "Hash": "48d11ea5faa2ea46",
       "Output": "roadtool2/textures/crossing/crossingstrip_normal_jpg_1a7b70f1.generated.vtex_c",
       "OrderOnly": false
     },
     {
       "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_ao_tga_5621c7bf.generated.vtex_c",
-      "Hash": "7e4cf256aa0c93ce",
+      "Hash": "1cc136f37376de5d",
       "Output": "materials/default/default_ao_tga_5621c7bf.generated.vtex_c",
       "OrderOnly": false
     },
     {
       "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_a57ae866.generated.vtex_c",
-      "Hash": "3fe61e18aab2cf04",
+      "Hash": "c633582b211d362f",
       "Output": "materials/default/default_color_tga_a57ae866.generated.vtex_c",
       "OrderOnly": false
     }
   ],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.04
+  "Seconds": 0.18
 }

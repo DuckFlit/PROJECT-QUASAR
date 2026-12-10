@@ -1,10 +1,10 @@
 {
   "Source": "ThirdParty/RaphaelEscamilla/BlueCityTrashCan/Models/bluecitytrashcan.vmdl",
-  "Job": "98cede7ecec84f6b8293a9441735caaf",
+  "Job": "f480c1253a9340e38a644f6268f26c72",
   "Outputs": {
     "thirdparty/raphaelescamilla/bluecitytrashcan/models/bluecitytrashcan.vmdl_c": {
       "Size": 184513,
-      "Time": 639324229511374304,
+      "Time": 639325046484339903,
       "Hash": "dffcf44202e98b26"
     }
   },
@@ -14,14 +14,14 @@
       "Exists": true,
       "Checksum": 2748500120,
       "Size": 533659,
-      "Time": 639324228480876383
+      "Time": 639325040889171330
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/raphaelescamilla/bluecitytrashcan/models/bluecitytrashcan.vmdl",
       "Exists": true,
       "Checksum": 1050495794,
       "Size": 4253,
-      "Time": 639324228480886370
+      "Time": 639325040889211337
     }
   ],
   "Special": [
@@ -53,5 +53,5 @@
     }
   ],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.11
+  "Seconds": 0.18
 }

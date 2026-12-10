@@ -1,10 +1,10 @@
 {
   "Source": "RoadTool2/Materials/DirtRoad.vmat",
-  "Job": "45b367644fac437f9f8e1f988f35e8df",
+  "Job": "fba72f4457344496a0ca1bea0e7ef655",
   "Outputs": {
     "roadtool2/materials/dirtroad.vmat_c": {
       "Size": 3502,
-      "Time": 639324229506168503,
+      "Time": 639325046481944845,
       "Hash": "2e9b40699092f978"
     }
   },
@@ -14,7 +14,7 @@
       "Exists": true,
       "Checksum": 3581839764,
       "Size": 1038,
-      "Time": 639324228478576460
+      "Time": 639325040886501251
     }
   ],
   "Special": [
@@ -55,11 +55,11 @@
     },
     {
       "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_a57ae866.generated.vtex_c",
-      "Hash": "3fe61e18aab2cf04",
+      "Hash": "c633582b211d362f",
       "Output": "materials/default/default_color_tga_a57ae866.generated.vtex_c",
       "OrderOnly": false
     }
   ],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.03
+  "Seconds": 0.07
 }

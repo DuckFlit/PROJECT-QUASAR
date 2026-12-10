@@ -1,20 +1,20 @@
 {
   "Source": "ThirdParty/3dJungle/Grass/Materials/Grass.tmat",
-  "Job": "716b81b9d94748ab83bcc6b9ae446c2f",
+  "Job": "24077ed4ff0e47a1814f049a1c1547c9",
   "Outputs": {
     "thirdparty/3djungle/grass/materials/grass_tmat_bcr.generated.vtex_c": {
       "Size": 3006832,
-      "Time": 639324229297169321,
+      "Time": 639325046341335777,
       "Hash": "27ce2eab55328a2c"
     },
     "thirdparty/3djungle/grass/materials/grass_tmat_nho.generated.vtex_c": {
       "Size": 3007072,
-      "Time": 639324229307715811,
+      "Time": 639325046370558694,
       "Hash": "f8f9a5e2549d864e"
     },
     "thirdparty/3djungle/grass/materials/grass.tmat_c": {
       "Size": 3139,
-      "Time": 639324229307745794,
+      "Time": 639325046370638685,
       "Hash": "e2a8f1d0c42ec6f6"
     }
   },
@@ -24,77 +24,77 @@
       "Exists": true,
       "Checksum": 1585171625,
       "Size": 659,
-      "Time": 639324228480596399
+      "Time": 639325040888811258
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/grass/textures/grass_ao.jpg",
       "Exists": true,
       "Checksum": 1065007611,
       "Size": 909779,
-      "Time": 639324228480616418
+      "Time": 639325040888831312
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/grass/textures/grass_ao.jpg.meta",
       "Exists": true,
       "Checksum": 3653158680,
       "Size": 54,
-      "Time": 639324228480756387
+      "Time": 639325040888971269
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/grass/textures/grass_basecolor.jpg",
       "Exists": true,
       "Checksum": 303882142,
       "Size": 1069931,
-      "Time": 639324228480656389
+      "Time": 639325040888871268
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/grass/textures/grass_basecolor.jpg.meta",
       "Exists": true,
       "Checksum": 223520877,
       "Size": 54,
-      "Time": 639324228480756387
+      "Time": 639325040888971269
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/grass/textures/grass_height.jpg",
       "Exists": true,
       "Checksum": 2952308750,
       "Size": 1094109,
-      "Time": 639324228480686362
+      "Time": 639325040888901267
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/grass/textures/grass_height.jpg.meta",
       "Exists": true,
       "Checksum": 3320215432,
       "Size": 54,
-      "Time": 639324228480756387
+      "Time": 639325040888971269
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/grass/textures/grass_normal.jpg",
       "Exists": true,
       "Checksum": 3044746930,
       "Size": 1522142,
-      "Time": 639324228480726363
+      "Time": 639325040888941291
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/grass/textures/grass_normal.jpg.meta",
       "Exists": true,
       "Checksum": 2699262474,
       "Size": 54,
-      "Time": 639324228480756387
+      "Time": 639325040888971269
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/grass/textures/grass_roughness.jpg",
       "Exists": true,
       "Checksum": 1698581247,
       "Size": 796808,
-      "Time": 639324228480746371
+      "Time": 639325040888971269
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/grass/textures/grass_roughness.jpg.meta",
       "Exists": true,
       "Checksum": 4069983748,
       "Size": 54,
-      "Time": 639324228480756387
+      "Time": 639325040888971269
     }
   ],
   "Special": [
@@ -133,5 +133,5 @@
   },
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 3.04
+  "Seconds": 5.7
 }

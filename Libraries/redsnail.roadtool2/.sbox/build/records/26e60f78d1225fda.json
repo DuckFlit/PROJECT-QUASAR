@@ -1,21 +1,21 @@
 {
   "Source": "ThirdParty/3dJungle/Dirt/Materials/Dirt.tmat",
-  "Job": "231a16964d65415ab1018cea239e5a9e",
+  "Job": "1ffbb84baa7446b888559c58534d1cb8",
   "Outputs": {
     "thirdparty/3djungle/dirt/materials/dirt_tmat_bcr.generated.vtex_c": {
       "Size": 1305709,
-      "Time": 639324229416666855,
+      "Time": 639325046417774070,
       "Hash": "53741e7f050dc81f"
     },
     "thirdparty/3djungle/dirt/materials/dirt_tmat_nho.generated.vtex_c": {
       "Size": 351948,
-      "Time": 639324229417689769,
-      "Hash": "7f55e8c3b9eccd7e"
+      "Time": 639325046422134081,
+      "Hash": "639d5241dbdef444"
     },
     "thirdparty/3djungle/dirt/materials/dirt.tmat_c": {
       "Size": 3004,
-      "Time": 639324229417705130,
-      "Hash": "d6f0d0e8594bd352"
+      "Time": 639325046422484077,
+      "Hash": "2e39aa40fc2ce468"
     }
   },
   "Inputs": [
@@ -24,77 +24,77 @@
       "Exists": true,
       "Checksum": 922825290,
       "Size": 812,
-      "Time": 639324226433037467
+      "Time": 639325042472647368
     },
     {
       "Path": "f:/launch/steam/steamapps/common/sbox/core/materials/default/default_ao.tga.meta",
       "Exists": true,
-      "Checksum": 3521975443,
+      "Checksum": 3948266660,
       "Size": 54,
-      "Time": 639324228991543736
+      "Time": 639325046129015377
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/materials/dirt.tmat",
       "Exists": true,
       "Checksum": 203528748,
       "Size": 636,
-      "Time": 639324228480486385
+      "Time": 639325040888681261
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_ao.jpg",
       "Exists": true,
       "Checksum": 2647344437,
       "Size": 145722,
-      "Time": 639324228480496394
+      "Time": 639325040888701326
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_ao.jpg.meta",
       "Exists": true,
       "Checksum": 3576507370,
       "Size": 54,
-      "Time": 639324228480596399
+      "Time": 639325040888801268
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_basecolor_tmat.jpg",
       "Exists": true,
       "Checksum": 290035969,
       "Size": 670204,
-      "Time": 639324228480556369
+      "Time": 639325040888771298
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_basecolor_tmat.jpg.meta",
       "Exists": true,
       "Checksum": 2096564812,
       "Size": 54,
-      "Time": 639324228480596399
+      "Time": 639325040888801268
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_normal.jpg",
       "Exists": true,
       "Checksum": 3641363267,
       "Size": 366696,
-      "Time": 639324228480586509
+      "Time": 639325040888791242
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_normal.jpg.meta",
       "Exists": true,
       "Checksum": 3128537729,
       "Size": 54,
-      "Time": 639324228480596399
+      "Time": 639325040888801268
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_roughness.jpg",
       "Exists": true,
       "Checksum": 1330398191,
       "Size": 70914,
-      "Time": 639324228480586509
+      "Time": 639325040888801268
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/3djungle/dirt/textures/dirt_roughness.jpg.meta",
       "Exists": true,
       "Checksum": 3076432999,
       "Size": 54,
-      "Time": 639324228480596399
+      "Time": 639325040888801268
     }
   ],
   "Special": [
@@ -133,5 +133,5 @@
   },
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.94
+  "Seconds": 2.02
 }

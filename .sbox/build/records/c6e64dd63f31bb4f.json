@@ -4,7 +4,7 @@
   "Outputs": {
     "prefabs/player.prefab_c": {
       "Size": 7029,
-      "Time": 639324228473766373,
+      "Time": 639325040880561275,
       "Hash": "8789a7267e99d616"
     }
   },
@@ -14,7 +14,7 @@
       "Exists": true,
       "Checksum": 1251837519,
       "Size": 10470,
-      "Time": 639324228473766373
+      "Time": 639325040880551309
     },
     {
       "Path": "f:/project-quasar/assets/prefabs/player.prefab_d",

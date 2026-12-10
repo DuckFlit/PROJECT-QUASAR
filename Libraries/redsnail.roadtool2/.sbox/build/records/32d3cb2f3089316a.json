@@ -1,10 +1,10 @@
 {
   "Source": "ThirdParty/ROH3D/FireHydrant/Models/firehydrant.vmdl",
-  "Job": "8778aacde04746a7a1c0db35a8d48eba",
+  "Job": "c76bbc214da545a9bfa001d3fbacc571",
   "Outputs": {
     "thirdparty/roh3d/firehydrant/models/firehydrant.vmdl_c": {
       "Size": 383524,
-      "Time": 639324229515645728,
+      "Time": 639325046486071833,
       "Hash": "66d3479ce44eb073"
     }
   },
@@ -14,14 +14,14 @@
       "Exists": true,
       "Checksum": 2441967358,
       "Size": 1109481,
-      "Time": 639324228480796370
+      "Time": 639325040889021270
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/roh3d/firehydrant/models/firehydrant.vmdl",
       "Exists": true,
       "Checksum": 3456390526,
       "Size": 4708,
-      "Time": 639324228480806369
+      "Time": 639325040889021270
     }
   ],
   "Special": [
@@ -53,5 +53,5 @@
     }
   ],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.24
+  "Seconds": 0.32
 }

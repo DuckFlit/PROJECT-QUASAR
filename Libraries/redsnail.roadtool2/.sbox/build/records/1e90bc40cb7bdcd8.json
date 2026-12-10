@@ -1,11 +1,11 @@
 {
   "Source": "materials/default/default_color_tga_a57ae866.generated.vtex",
-  "Job": "9343e1a6ca704556974c4d6806f5e6b6",
+  "Job": "b5e90d40f958405c8ca9f1890a02d37f",
   "Outputs": {
     "materials/default/default_color_tga_a57ae866.generated.vtex_c": {
       "Size": 1908,
-      "Time": 639324229494586121,
-      "Hash": "3fe61e18aab2cf04"
+      "Time": 639325046479189851,
+      "Hash": "c633582b211d362f"
     }
   },
   "Inputs": [
@@ -14,14 +14,14 @@
       "Exists": true,
       "Checksum": 2928344946,
       "Size": 47,
-      "Time": 639324226161206781
+      "Time": 639325041964264982
     },
     {
       "Path": "f:/launch/steam/steamapps/common/sbox/core/materials/default/default_color.tga.meta",
       "Exists": true,
-      "Checksum": 3726708889,
+      "Checksum": 3081980028,
       "Size": 54,
-      "Time": 639324228991599523
+      "Time": 639325046129045376
     }
   ],
   "Special": [
@@ -50,7 +50,7 @@
   },
   "Prerequisites": [],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.03,
+  "Seconds": 0.12,
   "Input": "PCEtLSBkbXggZW5jb2Rpbmcga2V5dmFsdWVzMl9ub2lkcyAxIGZvcm1hdCB2dGV4IDEgLS0+CiJDRG1lVnRleCIKewoJIm1faW5wdXRUZXh0dXJlQXJyYXkiICJlbGVtZW50X2FycmF5IgoJWwoJCSJDRG1lSW5wdXRUZXh0dXJlIgoJCXsKCQkJIm1fbmFtZSIgInN0cmluZyIgIlRleHR1cmVUcmFuc21pc3NpdmVDb2xvciIKCQkJIm1fZmlsZU5hbWUiICJzdHJpbmciICJtYXRlcmlhbHMvZGVmYXVsdC9kZWZhdWx0X2NvbG9yLnRnYSIKCQkJIm1fY29sb3JTcGFjZSIgInN0cmluZyIgInNyZ2IiCgkJCSJtX2ZpbGVFeHQiICJzdHJpbmciICJjb2xvciIKCQkJIm1fbk1pbkJpdHNQZXJDaGFubmVsIiAiaW50IiAiOCIKCQkJIm1fdHlwZVN0cmluZyIgInN0cmluZyIgIjJEIgoJCQkibV9pbWFnZVByb2Nlc3NvckFycmF5IiAiZWxlbWVudF9hcnJheSIKCQkJWwoJCQkJIkNEbWVJbWFnZVByb2Nlc3NvciIKCQkJCXsKCQkJCQkibV9hbGdvcml0aG0iICJzdHJpbmciICIiCgkJCQkJIm1fc3RyaW5nQXJnIiAic3RyaW5nIiAiIgoJCQkJCSJtX3ZGbG9hdDRBcmciICJ2ZWN0b3I0IiAiMCAwIDAgMCIKCQkJCX0KCQkJXQoJCX0KCV0KCSJtX291dHB1dFR5cGVTdHJpbmciICJzdHJpbmciICIyRCIKCSJtX291dHB1dEZvcm1hdCIgInN0cmluZyIgIkJDNyIKCSJtX291dHB1dENsZWFyQ29sb3IiICJ2ZWN0b3I0IiAiMCAwIDAgMCIKCSJtX25PdXRwdXRNaW5EaW1lbnNpb24iICJpbnQiICIwIgoJIm1fbk91dHB1dE1heERpbWVuc2lvbiIgImludCIgIjAiCgkibV90ZXh0dXJlT3V0cHV0Q2hhbm5lbEFycmF5IiAiZWxlbWVudF9hcnJheSIKCVsKCQkiQ0RtZVRleHR1cmVPdXRwdXRDaGFubmVsIgoJCXsKCQkJIm1faW5wdXRUZXh0dXJlQXJyYXkiICJzdHJpbmdfYXJyYXkiCgkJCVsKCQkJCSJUZXh0dXJlVHJhbnNtaXNzaXZlQ29sb3IiCgkJCV0KCQkJIm1fc3JjQ2hhbm5lbHMiICJzdHJpbmciICJyZ2IiCgkJCSJtX2RzdENoYW5uZWxzIiAic3RyaW5nIiAicmdiIgoJCQkibV9taXBBbGdvcml0aG0iICJDRG1lSW1hZ2VQcm9jZXNzb3IiCgkJCXsKCQkJCSJtX2FsZ29yaXRobSIgInN0cmluZyIgIkJveCIKCQkJCSJtX3N0cmluZ0FyZyIgInN0cmluZyIgIiIKCQkJCSJtX3ZGbG9hdDRBcmciICJ2ZWN0b3I0IiAiMCAwIDAgMCIKCQkJfQoJCQkibV9vdXRwdXRDb2xvclNwYWNlIiAic3RyaW5nIiAic3JnYiIKCQl9CgldCgkibV92Q2xhbXAiICJ2ZWN0b3IzIiAiMCAwIDAiCgkibV9iTm9Mb2QiICJib29sIiAiMCIKfQo=",
   "Fingerprint": 985655178
 }

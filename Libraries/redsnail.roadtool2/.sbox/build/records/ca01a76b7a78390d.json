@@ -1,10 +1,10 @@
 {
   "Source": "ThirdParty/StratoArt/Streetlight/Models/streetlight.vmdl",
-  "Job": "da07c0fad2c14394a925d3d8f6bc67a4",
+  "Job": "15c16b3a2ec54b4a8a240978bfe44543",
   "Outputs": {
     "thirdparty/stratoart/streetlight/models/streetlight.vmdl_c": {
       "Size": 417081,
-      "Time": 639324229500633288,
+      "Time": 639325046487227995,
       "Hash": "52736c290af804dd"
     }
   },
@@ -14,14 +14,14 @@
       "Exists": true,
       "Checksum": 3015230398,
       "Size": 1541957,
-      "Time": 639324228481036364
+      "Time": 639325040889451246
     },
     {
       "Path": "f:/project-quasar/libraries/redsnail.roadtool2/assets/thirdparty/stratoart/streetlight/models/streetlight.vmdl",
       "Exists": true,
       "Checksum": 1172858305,
       "Size": 5205,
-      "Time": 639324228481046377
+      "Time": 639325040889461321
     }
   ],
   "Special": [
@@ -53,5 +53,5 @@
     }
   ],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.4
+  "Seconds": 0.63
 }

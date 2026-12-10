@@ -1,10 +1,10 @@
 {
   "Source": "ThirdParty/RaphaelEscamilla/Mailbox/Materials/Mailbox.vmat",
-  "Job": "1072495c7962429ca77c253f02a6ba88",
+  "Job": "09ec37146358414b9feaee4c313b929d",
   "Outputs": {
     "thirdparty/raphaelescamilla/mailbox/materials/mailbox.vmat_c": {
       "Size": 3566,
-      "Time": 639324229511664291,
+      "Time": 639325046482650499,
       "Hash": "cf633e90722d902e"
     }
   },
@@ -14,7 +14,7 @@
       "Exists": true,
       "Checksum": 2828440201,
       "Size": 1129,
-      "Time": 639324228480926360
+      "Time": 639325040889321261
     }
   ],
   "Special": [
@@ -55,11 +55,11 @@
     },
     {
       "File": "F:\\PROJECT-QUASAR\\Libraries\\redsnail.roadtool2\\Assets\\materials\\default\\default_color_tga_a57ae866.generated.vtex_c",
-      "Hash": "3fe61e18aab2cf04",
+      "Hash": "c633582b211d362f",
       "Output": "materials/default/default_color_tga_a57ae866.generated.vtex_c",
       "OrderOnly": false
     }
   ],
   "ChangedWhileCompiling": false,
-  "Seconds": 0.03
+  "Seconds": 0.07
 }
