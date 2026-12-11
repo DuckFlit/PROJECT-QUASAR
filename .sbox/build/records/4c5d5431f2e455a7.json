@@ -4,7 +4,7 @@
   "Outputs": {
     "gear/weapons/mp5.weapon_c": {
       "Size": 2515,
-      "Time": 639325040880511315,
+      "Time": 639325939760839928,
       "Hash": "f8031c9cbff11171"
     }
   },
@@ -14,7 +14,7 @@
       "Exists": true,
       "Checksum": 3877048388,
       "Size": 1906,
-      "Time": 639325040880511315
+      "Time": 639325939760829908
     },
     {
       "Path": "f:/project-quasar/assets/gear/weapons/mp5.weapon_d",

@@ -4,7 +4,7 @@
   "Outputs": {
     "mats/riftaura.vmat_c": {
       "Size": 2544,
-      "Time": 639325040880521327,
+      "Time": 639325939760899905,
       "Hash": "a1aa27794819b7d1"
     }
   },
@@ -14,7 +14,7 @@
       "Exists": true,
       "Checksum": 533322876,
       "Size": 289,
-      "Time": 639325040880511315
+      "Time": 639325939760889911
     }
   ],
   "Special": [

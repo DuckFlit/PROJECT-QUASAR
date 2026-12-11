@@ -38,9 +38,4 @@
 		<Reference Include="../../launch/Steam/steamapps/common/sbox/bin/managed/Microsoft.AspNetCore.Components.dll"/> 
 	</ItemGroup>
 
-	<ItemGroup>
-		<ProjectReference Include="../Libraries/redsnail.roadtool2/Code/roadtool2.csproj" />
-		<ProjectReference Include="../Libraries/sturnus.terraingenerationtool/Code/terraingenerationtool.csproj" />
-	</ItemGroup>
-
 </Project>

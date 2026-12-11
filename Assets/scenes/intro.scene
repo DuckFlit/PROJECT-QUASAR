@@ -402,6 +402,7 @@
           "__enabled": true,
           "Flags": 0,
           "__version": 1,
+          "BakedCollision": null,
           "ClipMapLodExtentTexels": 512,
           "ClipMapLodLevels": 6,
           "ColliderFlags": 0,
@@ -435,7 +436,7 @@
               "TerrainHeight": 10000,
               "Materials": [
                 {
-                  "Id": "794a06ca-6701-4bdc-8704-e6eca74bc5f9",
+                  "Id": "4bdc961b-27fc-400a-8152-8fcdb6f15a7b",
                   "Path": "terrains/sand.tmat"
                 },
                 {
@@ -4489,7 +4490,7 @@
           "IsStatic": true,
           "MaterialGroup": null,
           "Model": {
-            "Id": "203db69f-3b00-4c35-a90d-8294915a1b84",
+            "Id": "d0cdf91c-90ab-419d-92d9-017c4ad4eea2",
             "Path": "vechicle/m1128s/stryker_m1128_merge_.vmdl"
           },
           "OnComponentDestroy": null,
@@ -4517,7 +4518,7 @@
           "MaterialOverride": null,
           "Materials": null,
           "Model": {
-            "Id": "203db69f-3b00-4c35-a90d-8294915a1b84",
+            "Id": "d0cdf91c-90ab-419d-92d9-017c4ad4eea2",
             "Path": "vechicle/m1128s/stryker_m1128_merge_.vmdl"
           },
           "OnComponentDestroy": null,
@@ -4533,7 +4534,7 @@
             "AfterUILayer": false
           },
           "RenderType": "On",
-          "Tint": "0.33488,0.30373,0.30373,1"
+          "Tint": "1,1,1,1"
         },
         {
           "__type": "Sandbox.ModelCollider",
@@ -4545,7 +4546,7 @@
           "Friction": null,
           "IsTrigger": false,
           "Model": {
-            "Id": "203db69f-3b00-4c35-a90d-8294915a1b84",
+            "Id": "d0cdf91c-90ab-419d-92d9-017c4ad4eea2",
             "Path": "vechicle/m1128s/stryker_m1128_merge_.vmdl"
           },
           "OnComponentDestroy": null,

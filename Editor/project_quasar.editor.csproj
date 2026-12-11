@@ -48,9 +48,7 @@
 		<ProjectReference Include="../../launch/Steam/steamapps/common/sbox/addons/tools/Code/Base Editor Library.csproj" />
 		<ProjectReference Include="../../launch/Steam/steamapps/common/sbox/editor/MovieMaker/Code/moviemaker.csproj" />
 		<ProjectReference Include="../Code/project_quasar.csproj" />
-		<ProjectReference Include="../Libraries/redsnail.roadtool2/Editor/roadtool2.editor.csproj" />
 		<ProjectReference Include="../../launch/Steam/steamapps/common/sbox/editor/ShaderGraph/Code/shadergraph.csproj" />
-		<ProjectReference Include="../Libraries/sturnus.terraingenerationtool/Editor/terraingenerationtool.editor.csproj" />
 	</ItemGroup>
 
 </Project>

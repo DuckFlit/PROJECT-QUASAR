@@ -4,12 +4,6 @@
   </Configurations>
   <Project Path="Code/project_quasar.csproj" />
   <Project Path="Editor/project_quasar.editor.csproj" />
-  <Folder Name="/Libraries/">
-    <Project Path="Libraries/redsnail.roadtool2/Code/roadtool2.csproj" />
-    <Project Path="Libraries/redsnail.roadtool2/Editor/roadtool2.editor.csproj" />
-    <Project Path="Libraries/sturnus.terraingenerationtool/Code/terraingenerationtool.csproj" />
-    <Project Path="Libraries/sturnus.terraingenerationtool/Editor/terraingenerationtool.editor.csproj" />
-  </Folder>
   <Folder Name="/Tools/">
     <Project Path="../launch/Steam/steamapps/common/sbox/addons/tools/Code/Base Editor Library.csproj" />
     <Project Path="../launch/Steam/steamapps/common/sbox/editor/ActionGraph/Code/actiongraph.csproj" />

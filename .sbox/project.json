@@ -1,12 +1,12 @@
 {
   "LocalAssetBrowser.History": {
-    "Value": "[\u0022F:\\\\PROJECT-QUASAR\\\\Assets\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\materials\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\materials\\\\default\u0022,\u0022F:\\\\PROJECT-QUASAR\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\materials\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\gear\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\materials\\\\default\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\mats\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\shaders\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\mats\u0022]",
-    "Timeout": 1799509831,
+    "Value": "[\u0022F:\\\\PROJECT-QUASAR\\\\Assets\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\materials\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\materials\\\\default\u0022,\u0022F:\\\\PROJECT-QUASAR\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\materials\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\gear\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\materials\\\\default\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\mats\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\gear\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\\\\gear\\\\weapons\u0022,\u0022F:\\\\PROJECT-QUASAR\\\\Assets\u0022]",
+    "Timeout": 1799590540,
     "DeleteAt": 0
   },
   "LocalAssetBrowser.HistoryIdx": {
     "Value": "12",
-    "Timeout": 1799509831,
+    "Timeout": 1799590540,
     "DeleteAt": 0
   },
   "scenes/minimal.scene.Viewport0": {
@@ -15,13 +15,13 @@
     "DeleteAt": 0
   },
   "SceneView.Viewport0.Settings": {
-    "Value": "{\u0022CameraPosition\u0022:\u002278.08638,-119.635956,1230.50452\u0022,\u0022CameraRotation\u0022:\u0022-0.000785665878,0.0375069454,0.0209278725,0.999076903\u0022,\u0022View\u0022:0,\u0022RenderMode\u0022:0,\u0022WireframeMode\u0022:false,\u0022Shading\u0022:0,\u0022EnablePostProcessing\u0022:true,\u0022EnablePrefabLighting\u0022:true,\u0022ShowSkyIn2D\u0022:true,\u0022ShowGrid\u0022:true,\u0022GridOpacity\u0022:0.2,\u0022GridAxis\u0022:0,\u0022CameraOrthoHeight\u0022:1000}",
-    "Timeout": 1799511059,
+    "Value": "{\u0022CameraPosition\u0022:\u002282.4536133,-141.472198,1276.37537\u0022,\u0022CameraRotation\u0022:\u0022-0.000785665878,0.0375069454,0.0209278725,0.999076903\u0022,\u0022View\u0022:0,\u0022RenderMode\u0022:0,\u0022WireframeMode\u0022:false,\u0022Shading\u0022:0,\u0022EnablePostProcessing\u0022:true,\u0022EnablePrefabLighting\u0022:true,\u0022ShowSkyIn2D\u0022:true,\u0022ShowGrid\u0022:true,\u0022GridOpacity\u0022:0.2,\u0022GridAxis\u0022:0,\u0022CameraOrthoHeight\u0022:1000}",
+    "Timeout": 1799590890,
     "DeleteAt": 0
   },
   "ProjectSettings.LastCategory": {
     "Value": "Packages",
-    "Timeout": 1799410637,
+    "Timeout": 1799589978,
     "DeleteAt": 0
   },
   "LocalAssetBrowser.Scene.History": {
@@ -36,12 +36,12 @@
   },
   "SceneView.Layout": {
     "Value": "{\u0022Layout\u0022:0,\u0022SplitterState\u0022:[]}",
-    "Timeout": 1799511059,
+    "Timeout": 1799590891,
     "DeleteAt": 0
   },
   "scenes/menu.scene.Viewport0": {
-    "Value": "{\u0022CameraPosition\u0022:\u002278.08638,-119.635956,1230.50452\u0022,\u0022CameraRotation\u0022:\u0022-0.000785665878,0.0375069454,0.0209278725,0.999076903\u0022,\u0022CameraOrthoHeight\u0022:1000,\u0022CameraOrtho\u0022:false}",
-    "Timeout": 1799511059,
+    "Value": "{\u0022CameraPosition\u0022:\u002282.4536133,-141.472198,1276.37537\u0022,\u0022CameraRotation\u0022:\u0022-0.000785665878,0.0375069454,0.0209278725,0.999076903\u0022,\u0022CameraOrthoHeight\u0022:1000,\u0022CameraOrtho\u0022:false}",
+    "Timeout": 1799590890,
     "DeleteAt": 0
   },
   "LocalAssetBrowser.Material.History": {
@@ -121,22 +121,22 @@
   },
   "editor.openscenes": {
     "Value": "[\u0022scenes/menu.scene\u0022,\u0022scenes/intro.scene\u0022]",
-    "Timeout": 1799511059,
+    "Timeout": 1799590890,
     "DeleteAt": 0
   },
   "editor.activescene": {
     "Value": "\u0022scenes/intro.scene\u0022",
-    "Timeout": 1799511059,
+    "Timeout": 1799590890,
     "DeleteAt": 0
   },
   "Window.SboxSceneEditor.Dock": {
-    "Value": "AAAHPnjatVVdb5swFH3fr7jivQMCVahEqLJW7So1W7Yk27OBG2oV7Mp2smbqj59NFj5CoF2lSSjBvodz7j32tcPL5yKHLQpJOZtY7kfHAmQJTynLJtZqeXMWWJdR\u002BE1N0y1hCabXPHnUscVOKizgR/WhBSuJojm\u002B4kwRyvTMxPL0EJkSJP9J0wzVxGoNrSis0HCTc6JKeUfPL55yqpSe/iqo/kRHDP2Lod8wZZijcCqQwJLEcq\u002B7EQJN6DNFQUTysNOQvQ58IQU2A3CVc4mpkbKj0DZEfZJnb5FsV6VLIVmJOErgCHYqiYaA1xCYSqlZPgn\u002BS7t9TNsOtmnb\u002BpxJnuMQZMa3FGFGHjtM3QSDRoIz\u002BtxN7Bq3sOQ8lzWV21Gc5jlPSrMHYbfzFXxHyTciwUHgiqV8KL7AHBMjBwtUg0xzFGsuCrP/BwXvYE4YDle596cNOOw7\u002BhtlNB75MPJdcCC09zP6/\u002B\u002BObLk\u002Barh\u002Bx\u002BSTLoZ3nK8DA2t9T7MH03E97VAm4QUuuM44AN8/P5mZXXXw6WY2TXCLvEAldpHjQnoBqQNJDI4Djlf\u002BVo8LwUU9jMnh/RxiPLx7EOB78d1nDME/q4d2Vc\u002BrZ4bbf2bc01ifRjvda4xk3d45Dg9sHee/L8yoZZNb2eTDel1j1sF78cML81a21xemvj/KO8Z4ZveaZvfcftGHP8Q1Kcg=",
-    "Timeout": 1799511059,
+    "Value": "AAAG1HjatVVdb5swFH3fr7jivQMSolCJUKWt2lVatnQk27MDN6lVY1e2kzVTf3xt0hIghHXVKiGwfY/Puef6g\u002BjsMWewQamo4CPH/\u002Bw5gDwVGeWrkTOfXZ2Ezlkc3epxtiE8xexSpPcmlmyVxhx\u002BlhMdmCuU1f6F4JpQbkZGTt90kWtJ2C\u002BarVCPnFrXiaMSDVdMEF3Ie2Y8eWBUazP8XVIzxUQs/ZOlX3NtmeNoLJHAjCzUTnctJdrQF4qSyPRuayA7HfhGcqwG4IIJhZmVcuPItUTHJE/eIll3ZayQVYFoJNCAtSVREQiqAoIrwbBJOFbKtM\u002Bl\u002BG0WoUFYV36Z3wFJkGFqPUOCWu2R/gFyIjYUYULuq5p\u002Bu4lhxcSEPpoZDbJL3MBMCNapOGZMpMWCdMKup3P4gUqsZYqdwDnPRFd8inIpZG53fifNDUwJx\u002B7cd65b65TQP6jiYW8AvcAHDyJ3N2K\u002BL3uxVstepZY3XD2Y5RIH9dwHOtb6K13d2bN25CAUSfRDH3xvGEIQDFozc8uz236M7fa/RpGjltvY8yE7hcyDdAGeB16/eJePD\u002BHpvrsgr\u002B0BLPC13YcQ34s/fIYQ/rN65JZ\u002B/npBFZeYrZn7YUXr1Sz4pYUAlss9Zhm\u002BF99dtLey/eeiuUf\u002BSfGnZ7ojB18=",
+    "Timeout": 1799590890,
     "DeleteAt": 0
   },
   "gizmo.settings": {
     "Value": "{\u0022EditMode\u0022:\u0022position\u0022,\u0022Selection\u0022:true,\u0022ViewMode\u0022:\u00223d\u0022,\u0022GizmosEnabled\u0022:true,\u0022GizmoScale\u0022:1,\u0022WorldSpaceGizmos\u0022:false,\u0022GizmoDepthTest\u0022:false,\u0022GizmoRenderDistance\u0022:0,\u0022GridSpacing\u0022:32,\u0022SnapToGrid\u0022:false,\u0022SnapToAngles\u0022:true,\u0022AngleSpacing\u0022:15,\u0022GlobalSpace\u0022:false,\u0022DebugActionGraphs\u0022:false,\u0022DisabledGizmos\u0022:{}}",
-    "Timeout": 1799511059,
+    "Timeout": 1799590891,
     "DeleteAt": 0
   },
   "LocalAssetBrowser.Sprite.History": {
@@ -196,7 +196,7 @@
   },
   "shaderupgrade.dontask": {
     "Value": "true",
-    "Timeout": 1799499854,
+    "Timeout": 1799589629,
     "DeleteAt": 0
   },
   "LocalAssetBrowser.Model.History": {
@@ -265,8 +265,8 @@
     "DeleteAt": 0
   },
   "scenes/intro.scene.Viewport0": {
-    "Value": "{\u0022CameraPosition\u0022:\u0022633.419861,725.358276,6337.34521\u0022,\u0022CameraRotation\u0022:\u00220.402688235,-0.431074053,0.551213384,0.590068817\u0022,\u0022CameraOrthoHeight\u0022:1000,\u0022CameraOrtho\u0022:false}",
-    "Timeout": 1799511059,
+    "Value": "{\u0022CameraPosition\u0022:\u0022-530.667786,76.4179611,160.336792\u0022,\u0022CameraRotation\u0022:\u00220.00119334157,0.0488366298,-0.0243989229,0.998508036\u0022,\u0022CameraOrthoHeight\u0022:1000,\u0022CameraOrtho\u0022:false}",
+    "Timeout": 1799590890,
     "DeleteAt": 0
   },
   "LocalAssetBrowser.Terrain Material.History": {

@@ -1,81 +1,81 @@
 {
   "F:/PROJECT-QUASAR/Assets/sounds/menu_radio/in_the_end.sound": {
-    "WriteTime": "2026-12-10T12:54:48.1921301Z",
+    "WriteTime": "2026-12-11T13:52:56.4177106Z",
     "Length": 1163,
     "Packages": []
   },
-  "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/thirdparty/raphaelescamilla/bluecitytrashcan/prefabs/bluecitytrashcan.prefab": {
-    "WriteTime": "2026-12-10T12:54:48.9221265Z",
-    "Length": 2424,
-    "Packages": []
-  },
   "F:/PROJECT-QUASAR/Assets/gear/weapons/mp5.weapon": {
-    "WriteTime": "2026-12-10T12:54:48.0511315Z",
+    "WriteTime": "2026-12-11T13:52:56.0829908Z",
     "Length": 1906,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/sounds/music/intro_music_4.sound": {
-    "WriteTime": "2026-12-10T13:20:59.5419872Z",
+    "WriteTime": "2026-12-11T13:52:57.2847322Z",
     "Length": 1067,
     "Packages": []
   },
+  "F:/PROJECT-QUASAR/Assets/roadtool2/resources/bridges/railing.bridg": {
+    "WriteTime": "2026-11-01T10:12:02Z",
+    "Length": 654,
+    "Packages": []
+  },
   "F:/PROJECT-QUASAR/Assets/sprites/rain_dot.sprite": {
-    "WriteTime": "2026-12-10T12:54:48.6081256Z",
+    "WriteTime": "2026-12-11T13:52:57.286732Z",
     "Length": 1523,
     "Packages": []
   },
-  "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/thirdparty/3djungle/grass/materials/grass.tmat": {
-    "WriteTime": "2026-12-10T12:54:48.8811258Z",
-    "Length": 659,
+  "F:/PROJECT-QUASAR/Assets/roadtool2/resources/profiles/nocrossings.road": {
+    "WriteTime": "2026-11-01T10:12:02Z",
+    "Length": 1502,
+    "Packages": []
+  },
+  "F:/PROJECT-QUASAR/Assets/roadtool2/resources/bridges/concrete_wall.bridg": {
+    "WriteTime": "2026-11-01T10:12:02Z",
+    "Length": 654,
+    "Packages": []
+  },
+  "F:/PROJECT-QUASAR/Assets/roadtool2/resources/profiles/entrance.road": {
+    "WriteTime": "2026-11-01T10:12:02Z",
+    "Length": 1292,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/gear/weapons/m4a1.weapon": {
-    "WriteTime": "2026-12-10T12:54:48.0501279Z",
+    "WriteTime": "2026-12-11T13:52:56.0809924Z",
     "Length": 1991,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/scenes/minimal.scene": {
-    "WriteTime": "2026-12-10T12:54:48.0761295Z",
+    "WriteTime": "2026-12-11T13:52:56.14861Z",
     "Length": 38645,
     "Packages": []
   },
-  "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/bridges/railing_highway.bridg": {
-    "WriteTime": "2026-12-10T12:54:48.6521281Z",
-    "Length": 752,
+  "F:/PROJECT-QUASAR/Assets/thirdparty/roh3d/firehydrant/prefabs/firehydrant.prefab": {
+    "WriteTime": "2026-11-01T10:12:02Z",
+    "Length": 2897,
     "Packages": []
   },
-  "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/nocrossings.road": {
-    "WriteTime": "2026-12-10T12:54:48.6551331Z",
-    "Length": 1567,
-    "Packages": []
-  },
-  "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/props/streetlights.props": {
-    "WriteTime": "2026-12-10T12:54:48.6551331Z",
-    "Length": 1670,
-    "Packages": []
-  },
-  "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/thirdparty/roh3d/firehydrant/prefabs/firehydrant.prefab": {
-    "WriteTime": "2026-12-10T12:54:48.9031278Z",
-    "Length": 2998,
+  "F:/PROJECT-QUASAR/Assets/roadtool2/resources/parking/parking.park": {
+    "WriteTime": "2026-11-01T10:12:02Z",
+    "Length": 321,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/resource.terrain": {
-    "WriteTime": "2026-12-10T12:54:48.0561275Z",
+    "WriteTime": "2026-12-11T13:52:56.1015237Z",
     "Length": 862,
     "Packages": []
   },
-  "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/highway.road": {
-    "WriteTime": "2026-12-10T12:54:48.6541269Z",
-    "Length": 1566,
+  "F:/PROJECT-QUASAR/Assets/roadtool2/resources/profiles/asphalt.road": {
+    "WriteTime": "2026-11-01T10:12:02Z",
+    "Length": 1356,
     "Packages": []
   },
-  "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/bridges/railing.bridg": {
-    "WriteTime": "2026-12-10T12:54:48.6521281Z",
-    "Length": 682,
+  "F:/PROJECT-QUASAR/Assets/thirdparty/3djungle/dirt/materials/dirt.tmat": {
+    "WriteTime": "2026-11-01T10:12:02Z",
+    "Length": 618,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/scenes/menu.scene": {
-    "WriteTime": "2026-12-10T13:18:33.7693722Z",
+    "WriteTime": "2026-12-11T13:57:17.477576Z",
     "Length": 364201,
     "Packages": [
       "blackbarrel.pallete#293212",
@@ -109,136 +109,136 @@
     ]
   },
   "F:/PROJECT-QUASAR/Assets/sounds/menu_radio/leto.sound": {
-    "WriteTime": "2026-12-10T12:54:48.3791277Z",
+    "WriteTime": "2026-12-11T13:52:56.7967188Z",
     "Length": 1080,
     "Packages": []
   },
-  "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/entrance.road": {
-    "WriteTime": "2026-12-10T12:54:48.6541269Z",
-    "Length": 1352,
-    "Packages": []
-  },
-  "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/bridges/concrete_wall.bridg": {
-    "WriteTime": "2026-12-10T12:54:48.6511315Z",
-    "Length": 683,
+  "F:/PROJECT-QUASAR/Assets/thirdparty/raphaelescamilla/bluecitytrashcan/prefabs/bluecitytrashcan.prefab": {
+    "WriteTime": "2026-11-01T10:12:02Z",
+    "Length": 2345,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/sounds/music/intro_music.sound": {
-    "WriteTime": "2026-12-10T12:54:48.5501277Z",
+    "WriteTime": "2026-12-11T13:52:57.128729Z",
     "Length": 1065,
     "Packages": []
   },
-  "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/scenes/demo.scene": {
-    "WriteTime": "2026-12-10T12:54:48.6591264Z",
-    "Length": 1822795,
-    "Packages": []
-  },
   "F:/PROJECT-QUASAR/Assets/scenes/intro.scene": {
-    "WriteTime": "2026-12-10T15:47:36.2487087Z",
-    "Length": 178041,
+    "WriteTime": "2026-12-11T14:11:48.9989279Z",
+    "Length": 179240,
     "Packages": [
       "mapperskai.stryker_m1128_merge_#27068",
       "sourceengine.sand#204523"
     ]
   },
-  "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/thirdparty/3djungle/dirt/materials/dirt.tmat": {
-    "WriteTime": "2026-12-10T12:54:48.8681261Z",
-    "Length": 636,
+  "F:/PROJECT-QUASAR/Assets/roadtool2/resources/bridges/railing_highway.bridg": {
+    "WriteTime": "2026-11-01T10:12:02Z",
+    "Length": 721,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/sounds/menu_radio/pirojok.sound": {
-    "WriteTime": "2026-12-10T12:54:48.4681248Z",
+    "WriteTime": "2026-12-11T13:52:56.9747274Z",
     "Length": 1152,
     "Packages": []
   },
+  "F:/PROJECT-QUASAR/Assets/roadtool2/resources/props/streetlights.props": {
+    "WriteTime": "2026-11-01T10:12:02Z",
+    "Length": 1599,
+    "Packages": []
+  },
   "F:/PROJECT-QUASAR/Assets/sounds/menu_radio/kletka.sound": {
-    "WriteTime": "2026-12-10T12:54:48.2731247Z",
+    "WriteTime": "2026-12-11T13:52:56.593717Z",
     "Length": 1082,
     "Packages": []
   },
+  "F:/PROJECT-QUASAR/Assets/thirdparty/3djungle/grass/materials/grass.tmat": {
+    "WriteTime": "2026-11-01T10:12:02Z",
+    "Length": 641,
+    "Packages": []
+  },
   "F:/PROJECT-QUASAR/Assets/prefabs/block.prefab": {
-    "WriteTime": "2026-12-10T12:54:48.0541279Z",
+    "WriteTime": "2026-12-11T13:52:56.0975233Z",
     "Length": 267412,
     "Packages": []
   },
-  "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/thirdparty/stratoart/streetlight/prefabs/streetlight.prefab": {
-    "WriteTime": "2026-12-10T12:54:48.9461321Z",
-    "Length": 2391,
+  "F:/PROJECT-QUASAR/Assets/roadtool2/resources/bridges/highway.bridg": {
+    "WriteTime": "2026-11-01T10:12:02Z",
+    "Length": 652,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/sounds/ambient_sounds/pulse_test.sound": {
-    "WriteTime": "2026-12-10T12:54:48.0951252Z",
+    "WriteTime": "2026-12-11T13:52:56.204705Z",
     "Length": 1081,
     "Packages": []
   },
-  "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/parking/parking.park": {
-    "WriteTime": "2026-12-10T12:54:48.6521281Z",
-    "Length": 339,
-    "Packages": []
-  },
   "F:/PROJECT-QUASAR/Assets/sounds/menu_radio/hrizantemi.sound": {
-    "WriteTime": "2026-12-10T12:54:48.125124Z",
+    "WriteTime": "2026-12-11T13:52:56.2677067Z",
     "Length": 1086,
     "Packages": []
   },
-  "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/city_street.road": {
-    "WriteTime": "2026-12-10T12:54:48.6531318Z",
-    "Length": 1648,
+  "F:/PROJECT-QUASAR/Assets/roadtool2/terrains/demo.terrain": {
+    "WriteTime": "2026-11-01T10:12:02Z",
+    "Length": 820,
     "Packages": []
   },
-  "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/dirt_road.road": {
-    "WriteTime": "2026-12-10T12:54:48.6541269Z",
-    "Length": 2108,
-    "Packages": []
-  },
-  "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/thirdparty/raphaelescamilla/mailbox/prefabs/mailbox.prefab": {
-    "WriteTime": "2026-12-10T12:54:48.93513Z",
-    "Length": 3031,
+  "F:/PROJECT-QUASAR/Assets/roadtool2/resources/profiles/highway.road": {
+    "WriteTime": "2026-11-01T10:12:02Z",
+    "Length": 1501,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/prefabs/snow.prefab": {
-    "WriteTime": "2026-12-10T12:54:48.0541279Z",
+    "WriteTime": "2026-12-11T13:52:56.0975233Z",
     "Length": 5449,
     "Packages": []
   },
-  "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/bridges/highway.bridg": {
-    "WriteTime": "2026-12-10T12:54:48.6511315Z",
-    "Length": 680,
-    "Packages": []
-  },
-  "F:/PROJECT-QUASAR/Assets/prefabs/player.prefab": {
-    "WriteTime": "2026-12-10T12:54:48.0551309Z",
-    "Length": 10470,
-    "Packages": []
-  },
   "F:/PROJECT-QUASAR/Assets/scenes/test_range.scene": {
-    "WriteTime": "2026-12-10T12:54:48.0761295Z",
+    "WriteTime": "2026-12-11T13:52:56.1526101Z",
     "Length": 80337,
     "Packages": []
   },
+  "F:/PROJECT-QUASAR/Assets/prefabs/player.prefab": {
+    "WriteTime": "2026-12-11T13:52:56.1005247Z",
+    "Length": 10470,
+    "Packages": []
+  },
+  "F:/PROJECT-QUASAR/Assets/roadtool2/scenes/demo.scene": {
+    "WriteTime": "2026-11-01T10:12:02Z",
+    "Length": 1773534,
+    "Packages": []
+  },
   "F:/PROJECT-QUASAR/Assets/sounds/music/intro_music_3.sound": {
-    "WriteTime": "2026-12-10T12:54:48.6081256Z",
+    "WriteTime": "2026-12-11T13:52:57.2287318Z",
     "Length": 1067,
     "Packages": []
   },
-  "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/country_road.road": {
-    "WriteTime": "2026-12-10T12:54:48.6541269Z",
-    "Length": 1536,
+  "F:/PROJECT-QUASAR/Assets/roadtool2/resources/profiles/country_road.road": {
+    "WriteTime": "2026-11-01T10:12:02Z",
+    "Length": 1471,
+    "Packages": []
+  },
+  "F:/PROJECT-QUASAR/Assets/thirdparty/stratoart/streetlight/prefabs/streetlight.prefab": {
+    "WriteTime": "2026-11-01T10:12:02Z",
+    "Length": 2312,
     "Packages": []
   },
   "F:/PROJECT-QUASAR/Assets/sounds/music/intro_music_2.sound": {
-    "WriteTime": "2026-12-10T12:54:48.573127Z",
+    "WriteTime": "2026-12-11T13:52:57.1677328Z",
     "Length": 1072,
     "Packages": []
   },
-  "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/resources/profiles/asphalt.road": {
-    "WriteTime": "2026-12-10T12:54:48.6521281Z",
-    "Length": 1418,
+  "F:/PROJECT-QUASAR/Assets/roadtool2/resources/profiles/dirt_road.road": {
+    "WriteTime": "2026-11-01T10:12:02Z",
+    "Length": 2015,
     "Packages": []
   },
-  "F:/PROJECT-QUASAR/Libraries/redsnail.roadtool2/Assets/roadtool2/terrains/demo.terrain": {
-    "WriteTime": "2026-12-10T12:54:48.6971247Z",
-    "Length": 854,
+  "F:/PROJECT-QUASAR/Assets/thirdparty/raphaelescamilla/mailbox/prefabs/mailbox.prefab": {
+    "WriteTime": "2026-11-01T10:12:02Z",
+    "Length": 2929,
+    "Packages": []
+  },
+  "F:/PROJECT-QUASAR/Assets/roadtool2/resources/profiles/city_street.road": {
+    "WriteTime": "2026-11-01T10:12:02Z",
+    "Length": 1580,
     "Packages": []
   }
 }
