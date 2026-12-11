@@ -1,6 +1,6 @@
 using Sandbox;
 
-[Title( "Heat Haze Controller 1" )]
+[Title( "Heat Haze Controller" )]
 [Category( "Post Processing" )]
 [Icon( "local_fire_department" )]
 public sealed class HeatHazeController : Component
