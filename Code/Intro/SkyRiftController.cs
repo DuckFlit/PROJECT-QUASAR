@@ -1,5 +1,4 @@
 using Sandbox;
-using Sandbox.Surfaces;
 using System;
 
 public sealed class SkyRiftController : Component
@@ -23,9 +22,6 @@ public sealed class SkyRiftController : Component
 	[Group( "Отладка" ), Property, ReadOnly] public float CurrentRiftTime { get; private set; }
 
 	private Material _runtimeMaterial;
-	private SkyRift _surface;
-	private bool _hasSurface;
-
 	private bool _soundPlayed;
 	private float _fallbackTime;
 
@@ -87,7 +83,7 @@ public sealed class SkyRiftController : Component
 
 	private void EnsureRuntimeMaterial()
 	{
-		if ( _hasSurface )
+		if ( _runtimeMaterial is not null )
 			return;
 
 		var renderer = RiftRenderer ?? Components.Get<ModelRenderer>();
@@ -100,9 +96,6 @@ public sealed class SkyRiftController : Component
 
 		_runtimeMaterial = sourceMat.CreateCopy();
 		renderer.MaterialOverride = _runtimeMaterial;
-
-		_surface = new SkyRift( _runtimeMaterial );
-		_hasSurface = true;
 	}
 
 	private void ApplyRiftParams( float open, float glitch, float pulse )
@@ -113,11 +106,11 @@ public sealed class SkyRiftController : Component
 			bool visible = open > 0.002f;
 			renderer.Enabled = visible;
 
-			if ( _hasSurface && visible )
+			if ( _runtimeMaterial is not null && visible )
 			{
-				_surface.RiftOpen = open;
-				_surface.RiftGlitch = glitch;
-				_surface.RiftPulse = pulse;
+				_runtimeMaterial.Set( "RiftOpen", open );
+				_runtimeMaterial.Set( "RiftGlitch", glitch );
+				_runtimeMaterial.Set( "RiftPulse", pulse );
 			}
 
 			if ( renderer.SceneObject.IsValid() )

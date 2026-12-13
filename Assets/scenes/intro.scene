@@ -436,7 +436,11 @@
               "TerrainHeight": 10000,
               "Materials": [
                 {
-                  "Id": "4bdc961b-27fc-400a-8152-8fcdb6f15a7b",
+                  "Id": "466ea106-6e41-4270-8d51-bcb2b37feca2",
+                  "Path": "terrain/material/sand.tmat"
+                },
+                {
+                  "Id": "6fc9983b-ff52-4fad-a90b-3f9f0ff28644",
                   "Path": "terrains/sand.tmat"
                 },
                 {
@@ -446,7 +450,7 @@
               ],
               "MaterialSettings": {
                 "HeightBlendEnabled": false,
-                "HeightBlendSharpness": 0.44402984,
+                "HeightBlendSharpness": 0.5261194,
                 "Sampler": {
                   "Filter": "Anisotropic",
                   "AddressModeU": "Wrap",
@@ -4465,109 +4469,6 @@
       "Children": []
     },
     {
-      "__guid": "2f52fdf8-391d-4ce0-9b6b-5cf10c31f78e",
-      "__version": 2,
-      "Flags": 0,
-      "Name": "stryker_m1128_merge_",
-      "Position": "309.084442,2450.42993,0.000564575195",
-      "Rotation": "0,0,-0.707106769,0.707106769",
-      "Scale": "1,1,1",
-      "Tags": "",
-      "Enabled": true,
-      "NetworkMode": 2,
-      "NetworkFlags": 0,
-      "NetworkOrphaned": 0,
-      "NetworkTransmit": true,
-      "OwnerTransfer": 1,
-      "Components": [
-        {
-          "__type": "Sandbox.Prop",
-          "__guid": "a73470ae-e497-469c-b206-61f5e86ed191",
-          "__enabled": true,
-          "Flags": 0,
-          "BodyGroups": 18446744073709551615,
-          "Health": 0,
-          "IsStatic": true,
-          "MaterialGroup": null,
-          "Model": {
-            "Id": "d0cdf91c-90ab-419d-92d9-017c4ad4eea2",
-            "Path": "vechicle/m1128s/stryker_m1128_merge_.vmdl"
-          },
-          "OnComponentDestroy": null,
-          "OnComponentDisabled": null,
-          "OnComponentEnabled": null,
-          "OnComponentFixedUpdate": null,
-          "OnComponentStart": null,
-          "OnComponentUpdate": null,
-          "OnGibsCreated": null,
-          "OnPropBreak": null,
-          "OnPropTakeDamage": null,
-          "StartAsleep": false,
-          "Tint": "1,1,1,1"
-        },
-        {
-          "__type": "Sandbox.ModelRenderer",
-          "__guid": "bab732cb-c4a0-4e74-b306-582d586c8c4e",
-          "__enabled": true,
-          "Flags": 0,
-          "BodyGroups": 18446744073709551615,
-          "CreateAttachments": false,
-          "LightmapOffset": null,
-          "LodOverride": null,
-          "MaterialGroup": null,
-          "MaterialOverride": null,
-          "Materials": null,
-          "Model": {
-            "Id": "d0cdf91c-90ab-419d-92d9-017c4ad4eea2",
-            "Path": "vechicle/m1128s/stryker_m1128_merge_.vmdl"
-          },
-          "OnComponentDestroy": null,
-          "OnComponentDisabled": null,
-          "OnComponentEnabled": null,
-          "OnComponentFixedUpdate": null,
-          "OnComponentStart": null,
-          "OnComponentUpdate": null,
-          "RenderOptions": {
-            "GameLayer": true,
-            "OverlayLayer": false,
-            "BloomLayer": false,
-            "AfterUILayer": false
-          },
-          "RenderType": "On",
-          "Tint": "1,1,1,1"
-        },
-        {
-          "__type": "Sandbox.ModelCollider",
-          "__guid": "9270a307-8f99-4496-9498-44344f8f7746",
-          "__enabled": true,
-          "Flags": 0,
-          "ColliderFlags": 0,
-          "Elasticity": null,
-          "Friction": null,
-          "IsTrigger": false,
-          "Model": {
-            "Id": "d0cdf91c-90ab-419d-92d9-017c4ad4eea2",
-            "Path": "vechicle/m1128s/stryker_m1128_merge_.vmdl"
-          },
-          "OnComponentDestroy": null,
-          "OnComponentDisabled": null,
-          "OnComponentEnabled": null,
-          "OnComponentFixedUpdate": null,
-          "OnComponentStart": null,
-          "OnComponentUpdate": null,
-          "OnObjectTriggerEnter": null,
-          "OnObjectTriggerExit": null,
-          "OnTriggerEnter": null,
-          "OnTriggerExit": null,
-          "RollingResistance": null,
-          "Static": true,
-          "Surface": null,
-          "SurfaceVelocity": "0,0,0"
-        }
-      ],
-      "Children": []
-    },
-    {
       "__guid": "4d11f2e9-df0a-41cf-91fd-cc8796c6c6e8",
       "__version": 2,
       "Flags": 0,
@@ -4711,6 +4612,137 @@
       "OwnerTransfer": 1,
       "Components": [],
       "Children": []
+    },
+    {
+      "__guid": "b0268bc6-1cdf-490e-a186-b1001b06f311",
+      "__version": 2,
+      "Flags": 0,
+      "Name": "sk_east_apc_btr82",
+      "Position": "291.750397,2485.45874,0.39739719",
+      "Rotation": "0,0,0.57983917,0.814730883",
+      "Scale": "1.20000005,1.20000005,1.20000005",
+      "Tags": "",
+      "Enabled": true,
+      "NetworkMode": 2,
+      "NetworkFlags": 0,
+      "NetworkOrphaned": 0,
+      "NetworkTransmit": true,
+      "OwnerTransfer": 1,
+      "Components": [
+        {
+          "__type": "Sandbox.Prop",
+          "__guid": "2a93a7fc-514a-4ac3-bf74-3dc4a028d94f",
+          "__enabled": true,
+          "Flags": 0,
+          "BodyGroups": 18446744073709551615,
+          "Health": 0,
+          "IsStatic": false,
+          "MaterialGroup": null,
+          "Model": {
+            "Id": "f18026a3-b893-4a17-9aad-787b3babd36a",
+            "Path": "models/vigilantexgspy/sk_east_apc_btr82/sk_east_apc_btr82.vmdl"
+          },
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "OnGibsCreated": null,
+          "OnPropBreak": null,
+          "OnPropTakeDamage": null,
+          "StartAsleep": false,
+          "Tint": "1,1,1,1"
+        },
+        {
+          "__type": "Sandbox.SkinnedModelRenderer",
+          "__guid": "989a9cde-0414-4b47-9b1f-8041eb13ebff",
+          "__enabled": true,
+          "Flags": 0,
+          "Animation": {
+            "Graph": null,
+            "Parameters": {}
+          },
+          "AnimationGraph": null,
+          "BodyGroups": 18446744073709551615,
+          "BoneMergeTarget": null,
+          "CreateAttachments": false,
+          "CreateBoneObjects": false,
+          "DeformationMode": "Normal",
+          "LightmapOffset": null,
+          "LodOverride": null,
+          "LowDetailAnimation": false,
+          "MaterialGroup": null,
+          "MaterialOverride": null,
+          "Materials": null,
+          "Model": {
+            "Id": "f18026a3-b893-4a17-9aad-787b3babd36a",
+            "Path": "models/vigilantexgspy/sk_east_apc_btr82/sk_east_apc_btr82.vmdl"
+          },
+          "Morphs": {},
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "Parameters": {},
+          "PlaybackRate": 1,
+          "RenderOptions": {
+            "GameLayer": true,
+            "OverlayLayer": false,
+            "BloomLayer": false,
+            "AfterUILayer": false
+          },
+          "RenderType": "On",
+          "Sequence": {
+            "Name": null,
+            "Looping": true,
+            "Blending": false
+          },
+          "Tint": "1,1,1,1",
+          "UseAnimGraph": true
+        },
+        {
+          "__type": "Sandbox.ModelPhysics",
+          "__guid": "40753a1e-4fc2-4e12-a538-dd4f587ce1a5",
+          "__enabled": true,
+          "Flags": 0,
+          "Bodies": [],
+          "IgnoreRoot": false,
+          "Joints": [],
+          "LocalParts": false,
+          "Locking": {
+            "X": false,
+            "Y": false,
+            "Z": false,
+            "Pitch": false,
+            "Yaw": false,
+            "Roll": false
+          },
+          "Model": {
+            "Id": "f18026a3-b893-4a17-9aad-787b3babd36a",
+            "Path": "models/vigilantexgspy/sk_east_apc_btr82/sk_east_apc_btr82.vmdl"
+          },
+          "MotionEnabled": true,
+          "OnComponentDestroy": null,
+          "OnComponentDisabled": null,
+          "OnComponentEnabled": null,
+          "OnComponentFixedUpdate": null,
+          "OnComponentStart": null,
+          "OnComponentUpdate": null,
+          "PhysicsWereCreated": false,
+          "Renderer": {
+            "_type": "component",
+            "component_id": "989a9cde-0414-4b47-9b1f-8041eb13ebff",
+            "go": "b0268bc6-1cdf-490e-a186-b1001b06f311",
+            "component_type": "SkinnedModelRenderer"
+          },
+          "RigidbodyFlags": 0,
+          "StartAsleep": false
+        }
+      ],
+      "Children": []
     }
   ],
   "SceneProperties": {
@@ -4755,8 +4787,9 @@
   "Title": null,
   "Description": null,
   "__references": [
-    "mapperskai.stryker_m1128_merge_#27068",
-    "sourceengine.sand#204523"
+    "lwrs.btr82#3123",
+    "sourceengine.sand#204523",
+    "stakan.sand#123904"
   ],
   "__version": 3
 }

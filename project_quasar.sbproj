@@ -1,12 +1,12 @@
 {
   "Title": "PROJECT QUASAR",
   "Type": "game",
-  "Org": "local",
+  "Org": "quasarstudios",
   "OrgTitle": null,
   "Ident": "project_quasar",
   "Schema": 1,
   "IncludeSourceFiles": false,
-  "Resources": null,
+  "Resources": "scenes/intro.scene\nroadtool2/resources/profiles/asphalt.road\nroadtool2/materials/sidewalk.vmat\nroadtool2/materials/crossingstrip.vmat\nroadtool2/materials/linewhite.vmat\ngear/weapons/mp5.weapon\nui/logo_1.png\ngear/weapons/m4a1.weapon\nui/logo_2.png\nroadtool2/materials/concrete.vmat\nscenes/test_range.scene\n*.vmat\n*.road\n*.sound\n*.exr\n*.ies\n*.jpeg\n*.jpg\n*.pfm\n*.png\n*.svg\n*.tga\n*.webp\n*.terrain\n*.obj\n*.vmdl\n*.shader\n*.raw\n*.vphys\n*.props\n*.prefab\n*.bridg\n*.park\n*.scene\n*.input\n*.eventactions\n*.eventdef\n*.txt\n*.vdf",
   "PublishUsedAssetsOnly": true,
   "PackageReferences": [],
   "EditorReferences": null,
@@ -28,7 +28,7 @@
     "PerMapRanking": false,
     "LeaderboardType": "None",
     "CsProjName": "",
-    "StartupScene": "scenes/menu.scene",
+    "StartupScene": "scenes/intro.scene",
     "ControlModes": {
       "Keyboard": false,
       "VR": false,
@@ -42,6 +42,18 @@
       "ShowChangeMap": false,
       "DefaultMap": null,
       "MapTarget": null
-    }
+    },
+    "RecommendedMinPlayers": 0,
+    "RecommendedMaxPlayers": 0,
+    "Coop": false,
+    "Versus": false,
+    "WorkshopTags": [
+      "Action",
+      "Adventure",
+      "Roleplay",
+      "Simulation",
+      "Social"
+    ],
+    "WorkshopId": 3855325324
   }
 }
